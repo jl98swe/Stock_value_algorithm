@@ -688,6 +688,7 @@ EKTA-B.ST,2026-11-25,2026-11-25,confirmed,0.7837,0.57397,0.94,SEK,Yahoo EPS Esti
 EKTA-B.ST,2026-11-25,2026-11-25,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-11-15
 EKTA-B.ST,2026-11-25,2026-11-25,confirmed,0.8589,0.74,0.98047,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-11-22
 EKTA-B.ST,2026-11-25,2026-11-25,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-11-22
+EKTA-B.ST,2027-02-25,2027-02-25,confirmed,,,,,,False,Börskollen / rapportkalender,2026-11-28
 EMBRAC-B.ST,2026-11-11,2026-11-11,confirmed,0.6245,0.5,0.69349,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-09-15
 EMBRAC-B.ST,2026-11-11,2026-11-11,confirmed,,,,,,False,Börskollen / rapportkalender,2026-10-10
 EMBRAC-B.ST,2026-11-11,2026-11-11,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-10-11
@@ -886,6 +887,7 @@ HANZA.ST,2027-02-23,2027-02-23,confirmed,,,,,,False,MFN / bolagets rapportkalend
 HANZA.ST,2027-02-23,2027-02-23,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-11-08
 HANZA.ST,2027-02-23,2027-02-23,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-11-15
 HANZA.ST,2027-02-23,2027-02-23,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-11-22
+HANZA.ST,2027-02-23,2027-02-23,confirmed,,,,,,False,Börskollen / rapportkalender,2026-11-28
 HEXA-B.ST,2026-10-23,2026-10-23,confirmed,0.07276,0.07,0.08,EUR,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-09-15
 HEXA-B.ST,2026-10-23,2026-10-23,confirmed,,,,,,False,Börskollen / rapportkalender,2026-09-19
 HEXA-B.ST,2026-10-23,2026-10-23,confirmed,0.07276,0.07,0.08,EUR,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-09-20
@@ -1600,6 +1602,7 @@ SFAST.ST,2026-11-12,2026-11-12,confirmed,,,,,,False,MFN / bolagets rapportkalend
 SFAST.ST,2026-11-12,2026-11-12,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-11-08
 SFAST.ST,2027-02-25,2027-02-25,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-11-15
 SFAST.ST,2027-02-25,2027-02-25,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-11-22
+SFAST.ST,2027-02-25,2027-02-25,confirmed,,,,,,False,Börskollen / rapportkalender,2026-11-28
 SHB-A.ST,2026-10-21,2026-10-21,confirmed,2.90219,2.9,2.90438,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-09-15
 SHB-A.ST,2026-10-21,2026-10-21,confirmed,,,,,,False,Börskollen / rapportkalender,2026-09-17
 SHB-A.ST,2026-10-21,2026-10-21,confirmed,2.90219,2.9,2.90438,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-09-20
@@ -1897,3 +1900,4 @@ ZZ-B.ST,2026-11-17,2026-11-17,confirmed,,,,,,False,MFN / bolagets rapportkalende
 ZZ-B.ST,2026-11-17,2026-11-17,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-11-08
 ZZ-B.ST,2026-11-17,2026-11-17,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-11-15
 ZZ-B.ST,2027-02-25,2027-02-25,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-11-22
+ZZ-B.ST,2027-02-25,2027-02-25,confirmed,,,,,,False,Börskollen / rapportkalender,2026-11-28
