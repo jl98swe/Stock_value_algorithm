@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-30",
   "counts": {},
   "missing_historical_dates": [
     {
@@ -663,12 +663,42 @@
       "report_period": "2023-Q2"
     }
   ],
-  "missing_upcoming_tickers": [
-    "EKTA-B.ST",
-    "LUMI.ST",
-    "SECT-B.ST"
-  ],
+  "missing_upcoming_tickers": [],
   "calendar_source_conflicts": [
+    {
+      "ticker": "FOI-B.ST",
+      "observations": [
+        {
+          "source": "Yahoo Finance / calendarEvents",
+          "date": "2027-02-04"
+        },
+        {
+          "source": "Börskollen / rapportkalender",
+          "date": "2027-02-09"
+        },
+        {
+          "source": "MFN / bolagets rapportkalender",
+          "date": "2027-02-09"
+        }
+      ]
+    },
+    {
+      "ticker": "INDT.ST",
+      "observations": [
+        {
+          "source": "Börskollen / rapportkalender",
+          "date": "2027-01-27"
+        },
+        {
+          "source": "MFN / bolagets rapportkalender",
+          "date": "2027-01-27"
+        },
+        {
+          "source": "Yahoo Finance / calendarEvents",
+          "date": "2027-01-28"
+        }
+      ]
+    },
     {
       "ticker": "NDA-SE.ST",
       "observations": [
@@ -677,8 +707,46 @@
           "date": "2027-01-28"
         },
         {
+          "source": "Yahoo Finance / calendarEvents",
+          "date": "2027-01-28"
+        },
+        {
           "source": "MFN / bolagets rapportkalender",
           "date": "2027-02-02"
+        }
+      ]
+    },
+    {
+      "ticker": "PACT.ST",
+      "observations": [
+        {
+          "source": "Yahoo Finance / calendarEvents",
+          "date": "2027-02-12"
+        },
+        {
+          "source": "Börskollen / rapportkalender",
+          "date": "2027-02-16"
+        },
+        {
+          "source": "MFN / bolagets rapportkalender",
+          "date": "2027-02-16"
+        }
+      ]
+    },
+    {
+      "ticker": "TREL-B.ST",
+      "observations": [
+        {
+          "source": "Yahoo Finance / calendarEvents",
+          "date": "2027-01-28"
+        },
+        {
+          "source": "Börskollen / rapportkalender",
+          "date": "2027-01-29"
+        },
+        {
+          "source": "MFN / bolagets rapportkalender",
+          "date": "2027-01-29"
         }
       ]
     }
