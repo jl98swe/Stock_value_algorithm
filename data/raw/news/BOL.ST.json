@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-11-28T01:28:35+01:00",
+  "generated_at": "2026-12-01T08:38:44+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/boliden",
   "items": [
+    {
+      "ticker": "BOL.ST",
+      "company": "Boliden",
+      "published_at": "2026-11-30T13:33:46+01:00",
+      "title": "Invitation to presentation of Boliden's guidance 2027",
+      "link": "https://mfn.se/cis/a/boliden/invitation-to-presentation-of-bolidens-guidance-2027-84877d7c",
+      "source": "MFN",
+      "summary": "Invitation to presentation of Boliden's guidance 2027 2026-11-30 13:33:46 Boliden will announce guidance for 2027 on Tuesday December 8, at 07:30 (CET) and invites to a press and analyst conference on the same day at 09:00. The presentation can be followed via webcast and telephone. To participate via the webcast, please use the link below: https://boliden.videosync.fi/2026-12-08-35uisff8n3 To participate in the telephone conference, please register 5 minutes before the opening of the conference via the link below. After the registration you will be provided with phone number and a conference ID to access the conference. If you wish to ask a ",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "guidance"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:guidance",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "8bc1096d25afd079"
+    },
     {
       "ticker": "BOL.ST",
       "company": "Boliden",

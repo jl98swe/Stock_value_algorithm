@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-11-28T01:30:54+01:00",
+  "generated_at": "2026-12-01T08:40:46+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/pandox",
   "items": [
+    {
+      "ticker": "PNDX-B.ST",
+      "company": "Pandox AB (publ)",
+      "published_at": "2026-11-30T17:05:00+01:00",
+      "title": "Pandox har slutfört tidigare offentliggjord avyttring av sju hotellfastigheter i Danmark och Sverige",
+      "link": "https://mfn.se/a/pandox/pandox-har-slutfort-tidigare-offentliggjord-avyttring-av-sju-hotellfastigheter-i-danmark-och-sverige",
+      "source": "MFN",
+      "summary": "Pandox har slutfört tidigare offentliggjord avyttring av sju hotellfastigheter i Danmark och Sverige 2026-11-30 17:05:00 Pandox har slutfört de två tidigare kommunicerade transaktionerna avseende fem hotellfastigheter i Danmark (slutfört den 30 november) och två hotellfastigheter i Sverige (slutfört den 31 oktober), med totalt 1 248 rum i affärssegment Hyresavtal. Det sammanlagda underliggande fastighetsvärdet uppgår till cirka 2 100 MSEK före avdrag för uppskjuten skatt. De sju hotellfastigheterna genererade tillsammans ett årligt driftnetto om motsvarande cirka 130 MSEK. För mer information, se pressmeddelandet från 22 oktober när avyttring",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "a3a09c96eace6332"
+    },
     {
       "ticker": "PNDX-B.ST",
       "company": "Pandox AB (publ)",

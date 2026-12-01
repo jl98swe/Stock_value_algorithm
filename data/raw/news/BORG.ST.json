@@ -1,6 +1,29 @@
 {
-  "generated_at": "2026-11-28T01:28:38+01:00",
+  "generated_at": "2026-12-01T08:38:47+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/bjorn-borg",
-  "items": []
+  "items": [
+    {
+      "ticker": "BORG.ST",
+      "company": "Björn Borg",
+      "published_at": "2026-11-30T08:00:00+01:00",
+      "title": "Daniel Grohman appointed CEO and Emma Bengtsson Deputy CEO of Björn Borg AB",
+      "link": "https://mfn.se/a/bjorn-borg/daniel-grohman-appointed-ceo-and-emma-bengtsson-deputy-ceo-of-bjorn-borg-ab",
+      "source": "MFN",
+      "summary": "Daniel Grohman appointed CEO and Emma Bengtsson Deputy CEO of Björn Borg AB 2026-11-30 08:00:00 The Board of Directors of Björn Borg AB has appointed Daniel Grohman as the new CEO and Emma Bengtsson as Deputy CEO. With a strong brand, a unique corporate culture and high ambitions for the future, Björn Borg is now entering its next phase of development. Daniel and Emma have both played important roles in the company's successful development, combining strong commercial drive with a genuine passion for the brand, its products and its people. With their complementary expertise and shared ambition, they will lead Björn Borg towards new successes,",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "leadership_major"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:leadership_major",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "40a4ce5bc9756f21"
+    }
+  ]
 }

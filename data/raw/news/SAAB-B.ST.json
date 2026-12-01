@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-11-28T01:30:57+01:00",
+  "generated_at": "2026-12-01T08:40:50+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/saab",
   "items": [
+    {
+      "ticker": "SAAB-B.ST",
+      "company": "Saab AB (publ)",
+      "published_at": "2026-11-28T16:45:00+01:00",
+      "title": "Saab receives order from Ukraine for Giraffe 1X",
+      "link": "https://mfn.se/cis/a/saab/saab-receives-order-from-ukraine-for-giraffe-1x-3deaf8e1",
+      "source": "MFN",
+      "summary": "Saab receives order from Ukraine for Giraffe 1X 2026-11-28 16:45:00 Saab has signed a contract and received an order from the Ministry of Defence of Ukraine for Giraffe 1X systems for the Ukrainian Armed Forces. The order value amounts to EUR 450 million and deliveries will take place during 2027. \"I am truly proud that Sweden and Saab can offer the Giraffe 1X radar system to Ukraine. The system provides advanced air surveillance capabilities and will strengthen the country's ability to detect, track and classify a wide range of airborne threats. This will enhance situational awareness and support more effective air defence operations, says M",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "order"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material_commercial:order",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "61a1343da36f826c"
+    },
     {
       "ticker": "SAAB-B.ST",
       "company": "Saab AB (publ)",

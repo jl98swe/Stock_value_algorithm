@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-11-28T01:31:03+01:00",
+  "generated_at": "2026-12-01T08:40:57+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/nordnet",
   "items": [
+    {
+      "ticker": "SAVE.ST",
+      "company": "Nordnet AB (publ)",
+      "published_at": "2026-12-01T07:30:00+01:00",
+      "title": "Fondsstatistikk november: Nordnet-kundene flytter fra rente til aksjer - indeksfondene dominerer kjøpslisten",
+      "link": "https://mfn.se/cis/a/nordnet/fondsstatistikk-november-nordnet-kundene-flytter-fra-rente-til-aksjer-indeksfondene-dominerer-kjopslisten-404e7d35",
+      "source": "MFN",
+      "summary": "Fondsstatistikk november: Nordnet-kundene flytter fra rente til aksjer - indeksfondene dominerer kjøpslisten 2026-12-01 07:30:00 Etter en oktober preget av flukt til likviditet, vendte fondskundene hos Nordnet tilbake til aksjemarkedet i november. Hele topp 10 på kjøpslisten består av aksjefond, og åtte av dem er indeksfond. Samtidig fortsetter nedsalget i høyrente- og kredittfond - og nå havner også likviditetsfond på salgslisten. Indeksfondene dominerer kjøpslisten Nordnet Global Indeks er tilbake på toppen. Hele åtte av de ti mest kjøpte fondene indeksfond. Ingen rente- eller likviditetsfond er å finne på topp 10, og Holberg Likviditet, so",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "capital"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:capital",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "b5d7d86785bf4305"
+    },
     {
       "ticker": "SAVE.ST",
       "company": "Nordnet AB (publ)",
