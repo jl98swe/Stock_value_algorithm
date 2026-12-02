@@ -953,33 +953,38 @@
     "anchor": "2026-11-17",
     "completed": [
       0,
-      7
+      7,
+      14
     ]
   },
   "NIBE-B.ST|2026-Q3": {
     "anchor": "2026-11-17",
     "completed": [
       0,
-      7
+      7,
+      14
     ]
   },
   "ZZ-B.ST|2026-Q3": {
     "anchor": "2026-11-17",
     "completed": [
       0,
-      7
+      7,
+      14
     ]
   },
   "EKTA-B.ST|2026-Q4": {
     "anchor": "2026-11-25",
     "completed": [
-      0
+      0,
+      7
     ]
   },
   "SECT-B.ST|2026-Q4": {
     "anchor": "2026-11-25",
     "completed": [
-      0
+      0,
+      7
     ]
   }
 }
