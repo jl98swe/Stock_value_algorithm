@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-01T08:39:44+01:00",
+  "generated_at": "2026-12-02T15:25:37+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/hms-networks",
   "items": [
+    {
+      "ticker": "HMS.ST",
+      "company": "HMS Networks AB (publ)",
+      "published_at": "2026-12-01T10:38:22+01:00",
+      "title": "Update: HMS Networks når bestämmande inflytande över Robot S.A. och fortsätter förvärvet av resterande aktier",
+      "link": "https://mfn.se/one/a/hms-networks/update-hms-networks-nar-bestammande-inflytande-over-robot-s-a-och-fortsatter-forvarvet-av-resterande-aktier-6ddd6094",
+      "source": "MFN",
+      "summary": "Update: HMS Networks når bestämmande inflytande över Robot S.A. och fortsätter förvärvet av resterande aktier 2026-12-01 10:38:22 Som tidigare kommunicerats har HMS Networks lämnat ett offentligt uppköpserbjudande avseende samtliga aktier i Robot S.A., en väletablerad leverantör av sensorer, rumsregulatorer och fastighetsstyrsystem, med särskild inriktning på hotell. HMS Networks har nu förvärvat mer än 80 procent av aktierna och har därmed bestämmande inflytande över bolaget. HMS Networks kommer nu fortsätta med de återstående stegen i förvärvsprocessen och förväntar sig att nå ett ägande om 100 procent under det första kvartalet 2027. För y",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "1b71c839afd78419"
+    },
+    {
+      "ticker": "HMS.ST",
+      "company": "HMS Networks AB (publ)",
+      "published_at": "2026-12-01T10:15:49+01:00",
+      "title": "HMS Networks når bestämmande inflytande över Robot S.A. och fortsätter förvärvet av resterande aktier",
+      "link": "https://mfn.se/one/a/hms-networks/hms-networks-nar-bestammande-inflytande-over-robot-s-a-och-fortsatter-forvarvet-av-resterande-aktier-1061a32c",
+      "source": "MFN",
+      "summary": "HMS Networks når bestämmande inflytande över Robot S.A. och fortsätter förvärvet av resterande aktier 2026-12-01 10:15:49 Som tidigare kommunicerats har HMS Networks lämnat ett offentligt uppköpserbjudande avseende samtliga aktier i Robot S.A., en väletablerad leverantör av sensorer, rumsregulatorer och fastighetsstyrsystem, med särskild inriktning på hotell. HMS Networks har nu förvärvat mer än 80 procent av aktierna och har därmed bestämmande inflytande över bolaget. HMS Networks kommer nu fortsätta med de återstående stegen i förvärvsprocessen och förväntar sig att nå ett ägande om 100 procent under det första kvartalet 2027. Källa GlobeNe",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "0d0e9ed5abfc5097"
+    },
     {
       "ticker": "HMS.ST",
       "company": "HMS Networks AB (publ)",

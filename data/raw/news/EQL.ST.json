@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-01T08:39:23+01:00",
+  "generated_at": "2026-12-02T15:25:11+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/eql-pharma",
   "items": [
+    {
+      "ticker": "EQL.ST",
+      "company": "EQL Pharma",
+      "published_at": "2026-12-01T09:07:10+01:00",
+      "title": "EQL Pharma: Mellozzan® has gained marketing approval in The United Arab Emirates (UAE)",
+      "link": "https://mfn.se/cis/a/eql-pharma/eql-pharma-mellozzan-r-has-gained-marketing-approval-in-the-united-arab-emirates-uae-ca3d269c",
+      "source": "MFN",
+      "summary": "EQL Pharma: Mellozzan® has gained marketing approval in The United Arab Emirates (UAE) 2026-12-01 09:07:10 EQL has received its first non-European Marketing Authorization. Mellozzan tablets of 3mg and 5mg have been approved in the UAE. The product will be provided to patients by EQL's distribution partner Pharmalink. Furthermore , an application for the oral solution has been submitted in the UAE, and applications of Mellozzan tablets in additional GCC countries are planned over the coming months, with launches expected to follow sequentially, subject to regulatory approval. The GCC (Gulf Cooperation Council) consists of UAE, Saudi Arabia, Ku",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "regulatory"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:regulatory",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "0a9576fde8a9dd24"
+    },
     {
       "ticker": "EQL.ST",
       "company": "EQL Pharma",

@@ -1,6 +1,29 @@
 {
-  "generated_at": "2026-12-01T08:40:08+01:00",
+  "generated_at": "2026-12-02T15:26:05+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/lagercrantz-group",
-  "items": []
+  "items": [
+    {
+      "ticker": "LAGR-B.ST",
+      "company": "Lagercrantz Group AB (publ)",
+      "published_at": "2026-12-01T15:15:00+01:00",
+      "title": "Lagercrantz förvärvar EKV GmbH",
+      "link": "https://mfn.se/a/lagercrantz-group/lagercrantz-forvarvar-ekv-gmbh",
+      "source": "MFN",
+      "summary": "Lagercrantz förvärvar EKV GmbH 2026-12-01 15:15:00 Lagercrantz har i dag förvärvat samtliga aktier i EKV GmbH (Elektro-Komponenten Vertrieb GmbH), en ledande tysk nischleverantör av elektromekaniska komponenter med säte i Bretzenheim. EKV har en årlig omsättning på cirka 9 miljoner euro med god lönsamhet. EKV utvecklar och levererar produkter för tillverkning av apparatskåp, styrsystem och industriell eldistribution, bland annat flexibla kopparförbindare, strömskenesystem, isolatorer, DIN-skenor, kabelkanaler och tillbehör. Bolaget har långvariga relationer med kunder och leverantörer och är väl positionerat inom tillväxtsegment som elektrifi",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "273212413ff0ce44"
+    }
+  ]
 }

@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-01T08:40:21+01:00",
+  "generated_at": "2026-12-02T15:26:22+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/munters-group",
   "items": [
+    {
+      "ticker": "MTRS.ST",
+      "company": "Munters Group AB (publ)",
+      "published_at": "2026-12-02T05:00:00+01:00",
+      "title": "Munters förvärvar Exergenics - adderar mjukvara för energieffektiv kylning",
+      "link": "https://mfn.se/cis/a/munters-group/munters-forvarvar-exergenics-adderar-mjukvara-for-energieffektiv-kylning-18de3e21",
+      "source": "MFN",
+      "summary": "Munters förvärvar Exergenics - adderar mjukvara för energieffektiv kylning 2026-12-02 05:00:00 Munters Group, en global ledare inom klimatlösningar för verksamhetskritiska applikationer, har ingått avtal om att förvärva Exergenics Pty Ltd, ett tillväxtbolag som utvecklar AI-baserad programvara för optimering av kylvattenanläggningar inom industri, kommersiella fastigheter och datacenter. Exergenics blir en del av Munters affärsområde Data Center Technologies (DCT). Förvärvet ger Munters ett nytt digitalt eftermarknadserbjudande som kan ge betydande effektivitetsvinster för kylningskunder, stärka värdeerbjudandet för Munters produkter och bidr",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "0fe8adb9b8335d26"
+    },
     {
       "ticker": "MTRS.ST",
       "company": "Munters Group AB (publ)",

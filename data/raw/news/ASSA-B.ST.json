@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-01T08:38:16+01:00",
+  "generated_at": "2026-12-02T15:23:53+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/assa-abloy",
   "items": [
+    {
+      "ticker": "ASSA-B.ST",
+      "company": "Assa Abloy",
+      "published_at": "2026-12-02T08:05:00+01:00",
+      "title": "ASSA ABLOY förvärvar Rocky Mountain Hardware i USA",
+      "link": "https://mfn.se/cis/a/assa-abloy/assa-abloy-forvarvar-rocky-mountain-hardware-i-usa-a64638c0",
+      "source": "MFN",
+      "summary": "ASSA ABLOY förvärvar Rocky Mountain Hardware i USA 2026-12-02 08:05:00 ASSA ABLOY har förvärvat Rocky Mountain Hardware, en amerikansk tillverkare av handgjorda, skräddarsydda beslag och tillbehör i brons avsedda för lyxmarknaden. \"Det är med glädje jag välkomnar Rocky Mountain Hardware till ASSA ABLOY. Detta förvärv ligger i linje med vår strategi att stärka vår position på mogna marknader genom att tillföra kompletterande produkter och lösningar till vår kärnverksamhet\", säger Nico Delvaux, VD och koncernchef ASSA ABLOY. \"Rocky Mountain Hardware tillför exceptionellt hantverk och designexpertis till vår portfölj av exklusiva lås\", säger Luc",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "ffad34740fe8630c"
+    },
+    {
+      "ticker": "ASSA-B.ST",
+      "company": "Assa Abloy",
+      "published_at": "2026-12-02T08:00:00+01:00",
+      "title": "ASSA ABLOY's förvärv av Gunnebo Entrance Control genomfört",
+      "link": "https://mfn.se/cis/a/assa-abloy/assa-abloys-forvarv-av-gunnebo-entrance-control-genomfort-9522c012",
+      "source": "MFN",
+      "summary": "ASSA ABLOY's förvärv av Gunnebo Entrance Control genomfört 2026-12-02 08:00:00 ASSA ABLOY har genomfört förvärvet av Gunnebo Entrance Control, ett internationellt företag inom produkter för entrékontroll såsom höghastighetsgrindar, grindar för kollektivtrafik och säkerhetskaruselldörrar. Förvärvet annonserades den 3 augusti, 2026. Bolaget, grundat 1995 och med anor från 1764, har cirka 670 anställda. Bolaget har huvudkontor i Maresfield, Storbritannien med produktionsanläggningar i Europa, USA och Asien. Gunnebo Entrance Control kommer att bli en del av business segment Pedestrian i division Entrance Systems. Försäljningen 2025 uppgick till c",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "01919041ec00d132"
+    },
     {
       "ticker": "ASSA-B.ST",
       "company": "Assa Abloy",

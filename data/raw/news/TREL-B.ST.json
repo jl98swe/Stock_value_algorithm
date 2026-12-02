@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-01T08:41:31+01:00",
+  "generated_at": "2026-12-02T15:27:35+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/trelleborg",
   "items": [
+    {
+      "ticker": "TREL-B.ST",
+      "company": "Trelleborg AB (publ)",
+      "published_at": "2026-12-01T19:45:00+01:00",
+      "title": "Trelleborgs förvärv av Cascade är slutfört",
+      "link": "https://mfn.se/a/trelleborg/trelleborgs-forvarv-av-cascade-ar-slutfort",
+      "source": "MFN",
+      "summary": "Trelleborgs förvärv av Cascade är slutfört 2026-12-01 19:45:00 Trelleborgkoncernen har slutfört förvärvet av Cascade Gasket and Manufacturing Company Inc. med säte i Auburn utanför Seattle, Washington, USA. Företaget är specialiserat på avancerade lösningar inom kritiska tätningar och komponenter för flygplan. Dessa används för att säkerställa korrekt installation och säkring av utrustning och olika system. Cascade grundades för 80 år sedan och är en etablerad leverantör av originalutrustning till ledande flygplanstillverkare. Företaget har även en stark närvaro på eftermarknaden. Produktutveckling och tillverkning sker i en toppmodern anlägg",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "13cf2d492794918e"
+    },
     {
       "ticker": "TREL-B.ST",
       "company": "Trelleborg AB (publ)",

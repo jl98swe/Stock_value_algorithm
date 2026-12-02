@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-01T08:40:09+01:00",
+  "generated_at": "2026-12-02T15:26:08+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/lifco",
   "items": [
+    {
+      "ticker": "LIFCO-B.ST",
+      "company": "Lifco AB (publ)",
+      "published_at": "2026-12-02T15:05:00+01:00",
+      "title": "Lifco förvärvar EKL i Tyskland",
+      "link": "https://mfn.se/a/lifco/lifco-forvarvar-ekl-i-tyskland",
+      "source": "MFN",
+      "summary": "Lifco förvärvar EKL i Tyskland 2026-12-02 15:05:00 Lifco har tecknat avtal om att förvärva samtliga aktier i det tyska bolaget EKL AG . EKL är en nischad leverantör av kundanpassade kyllösningar för elektronikkomponenter. EKL omsatte cirka 13,5 MEUR 2025. Bolaget är baserat i Leutkirch i Tyskland och har 40 anställda. EKL kommer att konsolideras i affärsområdet Systems Solutions, division Contract Manufacturing. Konsolidering beräknas ske i fjärde kvartalet 2026. Förvärvet kommer inte att ha någon väsentlig effekt på Lifcos resultat och finansiella ställning under 2026. Läs mer på ekl-ag.de . För mer information kontakta gärna: Per Waldemarso",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "3e34711f5d1e3486"
+    },
     {
       "ticker": "LIFCO-B.ST",
       "company": "Lifco AB (publ)",
