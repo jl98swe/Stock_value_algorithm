@@ -1,7 +1,161 @@
 {
-  "generated_at": "2026-12-02T15:27:53+01:00",
+  "generated_at": "2026-12-03T20:00:24+01:00",
   "description": "Osäkra MFN-poster som inte visas automatiskt som N.",
   "items": [
+    {
+      "ticker": "VOLV-A.ST",
+      "company": "AB Volvo (publ)",
+      "published_at": "2026-12-03T18:00:00+01:00",
+      "title": "AB Volvo: Volvokoncernen inviger ny nordamerikansk fabrik för tunga lastbilar i Monterrey",
+      "link": "https://mfn.se/cis/a/volvo/ab-volvo-volvokoncernen-inviger-ny-nordamerikansk-fabrik-for-tunga-lastbilar-i-monterrey-692705df",
+      "source": "MFN",
+      "summary": "AB Volvo: Volvokoncernen inviger ny nordamerikansk fabrik för tunga lastbilar i Monterrey 2026-12-03 18:00:00 Volvokoncernens ledning samlades i dag tillsammans med medarbetare och regionala företrädare för att fira invigningen av koncernens nya toppmoderna fabrik för tillverkning av tunga lastbilar i Monterrey, Mexiko. Fabriken kommer att komplettera koncernens produktion i USA och tillföra kapacitet för att stödja både Volvo Lastvagnars och Mack Trucks tillväxtplaner i Nordamerika samt försäljningen av Mack-lastbilar i Latinamerika. Monterrey har ett välutvecklat ekosystem för leverantörer och produktion som kommer att komplettera verksamhe",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "60c5fd36af507463"
+    },
+    {
+      "ticker": "ZZ-B.ST",
+      "company": "Zinzino AB (publ)",
+      "published_at": "2026-12-03T10:00:00+01:00",
+      "title": "ZINZINO AB (PUBL.): PRELIMINÄR FÖRSÄLJNINGSRAPPORT NOVEMBER 2026",
+      "link": "https://mfn.se/cis/a/zinzino/zinzino-ab-publ-preliminar-forsaljningsrapport-november-2026-c2956d41",
+      "source": "MFN",
+      "summary": "ZINZINO AB (PUBL.): PRELIMINÄR FÖRSÄLJNINGSRAPPORT NOVEMBER 2026 2026-12-03 10:00:00 Zinzinos totala intäkter ökade med 12% jämfört med föregående år. Intäkterna för Zinzinos försäljningsmarknader i november 2026 ökade med 12% och uppgick till 418,7 (374,6) mSEK. Faun Pharmas externa försäljning ökade med 32% och uppgick till 5,8 (4,4) mSEK. Sammanlagt ökade koncernen intäkterna med 12% till 424,5 (379,0) mSEK jämfört med föregående år. Koncernens ackumulerade försäljning januari - november 2026 ökade med 18% till 3 552,4 (3 007,4) mSEK. Intäkterna fördelade sig enligt följande: Regioner,MSEK 26-Nov 25-Nov Förändring Ack 2026 Ack 2025 Förändr",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "5e2226e9ca99c69b"
+    },
+    {
+      "ticker": "WALL-B.ST",
+      "company": "Wallenstam AB (publ)",
+      "published_at": "2026-12-03T08:40:00+01:00",
+      "title": "WALLENSTAM: Morris Law tar mer plats hos Wallenstam i Kvarteret Victoria",
+      "link": "https://mfn.se/cis/a/wallenstam/wallenstam-morris-law-tar-mer-plats-hos-wallenstam-i-kvarteret-victoria-8498b42d",
+      "source": "MFN",
+      "summary": "WALLENSTAM: Morris Law tar mer plats hos Wallenstam i Kvarteret Victoria 2026-12-03 08:40:00 Den affärsjuridiska byrån Morris Law utökar sin kommande etablering på Södra Larmgatan 11 med ytterligare en våning och hyr därmed samtliga kontorsplan på adressen. Utökningen sker i samband med att Morris Law går samman med fastighets- och entreprenadrättsbyrån Allié. Inför inflyttningen i januari förvandlas lokalerna rejält. En tidigare gård blir en invändig ljusgård under ett glasat tak och en ny spiraltrappa binder samman våningsplanen. Samtidigt tar takterrass och generösa gemensamma ytor form och bildar tillsammans med arbetsplatserna en lokal u",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "ba70e83bcba0940e"
+    },
+    {
+      "ticker": "SAVE.ST",
+      "company": "Nordnet AB (publ)",
+      "published_at": "2026-12-03T08:30:00+01:00",
+      "title": "Nordnet: Månadsstatistik november",
+      "link": "https://mfn.se/cis/a/nordnet/nordnet-manadsstatistik-november-d2809e18",
+      "source": "MFN",
+      "summary": "Nordnet: Månadsstatistik november 2026-12-03 08:30:00 I november gjordes 5 955 700 avslut i marknadsnoterade finansiella instrument av Nordnets kunder, vilket motsvarar 283 500 avslut per börsdag. Nya kunder uppgick i november till 30 200 och den årliga kundtillväxten är 12,4 procent. Det totala antalet kunder uppgick i slutet av november till 2 623 000. Nettosparandet i november var 9,8 miljarder SEK och det totala nettosparandet under 2026 är 97,9 miljarder SEK. Sparkapitalet den sista november var 1 451 miljarder SEK och utlåningen 33,5 miljarder SEK. November Oktober Förändring November Förändring 2026 ¹ 2026 en månad 2025 ett år Kunder o",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "32a38dfb354ee545"
+    },
+    {
+      "ticker": "TEL2-B.ST",
+      "company": "Tele2 AB (publ)",
+      "published_at": "2026-12-03T07:30:00+01:00",
+      "title": "Tele2 AB: Tele2 får femte raka A-betyget från CDP",
+      "link": "https://mfn.se/cis/a/tele2/tele2-ab-tele2-far-femte-raka-a-betyget-fran-cdp-f8573878",
+      "source": "MFN",
+      "summary": "Tele2 AB: Tele2 får femte raka A-betyget från CDP 2026-12-03 07:30:00 Den globala miljöorganisationen CDP placerar Tele2 AB (Nasdaq Stockholm: TEL2 A och TEL2 B) på sin A-lista för klimat för femte året i rad. Tele2 är ett av bara två svenska bolag som har fått A för klimat varje år sedan 2022, och ett av omkring 100 bolag i hela världen. \"Ett A från CDP får man inte bara för fina ambitioner utan för faktiska framsteg. Fem raka A är ett fantastiskt kvitto på att Tele2 är en utmanare även inom hållbarhet och driver branschen i rätt riktning. Idag är vi stolta och glada, och imorgon fortsätter arbetet mot vårt sjätte raka A\", säger Johan Gustaf",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "4dff3b270b3bf585"
+    },
+    {
+      "ticker": "NDA-SE.ST",
+      "company": "Nordea Bank Abp",
+      "published_at": "2026-12-02T16:20:00+01:00",
+      "title": "NOBA Bank Group AB (publ) har framgångsrikt emitterat Additional Tier 1-obligationer",
+      "link": "https://mfn.se/a/noba/noba-bank-group-ab-publ-har-framgangsrikt-emitterat-additional-tier-1-obligationer-2",
+      "source": "MFN",
+      "summary": "NOBA Bank Group AB (publ) har framgångsrikt emitterat Additional Tier 1-obligationer 2026-12-02 16:20:00 NOBA Bank Group AB (publ) (\"NOBA\") har framgångsrikt emitterat SEK 200m och NOK 300m Additional Tier 1-obligationer (\"AT1\"). AT1-obligationerna har en evig löptid med en första inlösenrätt efter fem år och en rörlig ränta om STIBOR tre månader + 3,35 % samt NIBOR tre månader + 3,40 %. Obligationerna kommer tas upp till handel på Nasdaq Stockholm. Likviddag för emissionen kommer att vara den 9 december 2026. I transaktionen var Nordea och Danske Bank joint lead managers. För mer information, kontakta gärna: Arash Bigloo, Head of Treasury ar",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "d6db441e15808baa"
+    },
+    {
+      "ticker": "SECT-B.ST",
+      "company": "Sectra AB (publ)",
+      "published_at": "2026-12-02T15:35:00+01:00",
+      "title": "Sectra visar bildkopplad granskning av AI-utkast i Sectra Reporting för effektivare arbetsflöden",
+      "link": "https://mfn.se/cis/a/sectra/sectra-visar-bildkopplad-granskning-av-ai-utkast-i-sectra-reporting-for-effektivare-arbetsfloden-45d238fe",
+      "source": "MFN",
+      "summary": "Sectra visar bildkopplad granskning av AI-utkast i Sectra Reporting för effektivare arbetsflöden 2026-12-02 15:35:00 Linköping - 2 december, 2026 - Det internationella medicinteknik- och cybersäkerhetsföretaget Sectra (STO: SECT B) ger en tidig inblick i hur radiologer inom sitt befintliga arbetsflöde skulle kunna granska, verifiera och justera utkast till fynd som tagits fram av visuella språkmodeller (VLM). Forskningsprototypen, som inte är kommersiellt tillgänglig, visas i monter #8119 på den internationella radiologimässan RSNA 2026. Radiologens roll i svarsskrivningen skulle i allt högre grad kunna skifta från att skriva till att granska",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "c8bb7c2f096c2555"
+    },
     {
       "ticker": "EQT.ST",
       "company": "EQT",
