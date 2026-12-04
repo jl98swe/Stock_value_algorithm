@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03",
+  "checked_at": "2026-12-04",
   "counts": {},
   "missing_historical_dates": [
     {
@@ -663,7 +663,9 @@
       "report_period": "2023-Q2"
     }
   ],
-  "missing_upcoming_tickers": [],
+  "missing_upcoming_tickers": [
+    "CLAS-B.ST"
+  ],
   "calendar_source_conflicts": [
     {
       "ticker": "FOI-B.ST",
