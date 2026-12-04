@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-03T19:57:51+01:00",
+  "generated_at": "2026-12-05T00:48:51+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/fabege",
   "items": [
+    {
+      "ticker": "FABG.ST",
+      "company": "Fabege",
+      "published_at": "2026-12-03T20:10:51+01:00",
+      "title": "Fabege sells Hörnan 1 to the City of Solna",
+      "link": "https://mfn.se/cis/a/fabege/fabege-sells-hornan-1-to-the-city-of-solna-10f68c49",
+      "source": "MFN",
+      "summary": "Fabege sells Hörnan 1 to the City of Solna 2026-12-03 20:10:51 Fabege has signed an agreement to sell Hörnan 1. The property will become the City of Solna's new City Hall, bringing more of the City's operations together under one roof. Completion is expected to take place in 2028. \"Our discussions with the City of Solna regarding the acquisition of Hörnan 1 for its new City Hall have resulted in a positive outcome. We are pleased to be able to contribute to providing the City with a well-located and representative City Hall. At the same time, the transaction strengthens Fabege's balance sheet and creates capacity for future investments,\" comm",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "1ed27a8a9de58ffe"
+    },
     {
       "ticker": "FABG.ST",
       "company": "Fabege",

@@ -1,7 +1,95 @@
 {
-  "generated_at": "2026-12-03T20:00:24+01:00",
+  "generated_at": "2026-12-05T00:51:38+01:00",
   "description": "Osäkra MFN-poster som inte visas automatiskt som N.",
   "items": [
+    {
+      "ticker": "ATT.ST",
+      "company": "Attendo",
+      "published_at": "2026-12-04T13:00:00+01:00",
+      "title": "Attendo opens new nursing home in Seinäjoki, Finland",
+      "link": "https://mfn.se/a/attendo/attendo-opens-new-nursing-home-in-seinajoki-finland",
+      "source": "MFN",
+      "summary": "Attendo opens new nursing home in Seinäjoki, Finland 2026-12-04 13:00:00 Attendo is opening Metsätuuli, a new nursing home in Seinäjoki, Finland, in December 2026. Located in the Hyllykallio area, the home will have room for 44 residents with different care and support needs. Metsätuuli will be a new nursing home with 44 apartments in total: 28 for residents who need round-the-clock care and 16 for residents who live more independently with home care or other support tailored to their needs. The shared spaces include two lounges with dining areas and a communal kitchen. The home also has a sauna. The courtyard has a terrace with raised planti",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "d345fc1f4f607e98"
+    },
+    {
+      "ticker": "AZN.ST",
+      "company": "AstraZeneca",
+      "published_at": "2026-12-04T08:06:55+01:00",
+      "title": "AstraZeneca: Tagrisso plus chemotherapy demonstrated unprecedented landmark survival in EGFR-mutated advanced lung cancer with more than 40% of patients alive at five years",
+      "link": "https://mfn.se/cis/a/astrazeneca/astrazeneca-tagrisso-plus-chemotherapy-demonstrated-unprecedented-landmark-survival-in-egfr-mutated-advanced-lung-cancer-with-more-than-40-of-patients-alive-at-five-years-0eebbc2e",
+      "source": "MFN",
+      "summary": "AstraZeneca: Tagrisso plus chemotherapy demonstrated unprecedented landmark survival in EGFR-mutated advanced lung cancer with more than 40% of patients alive at five years 2026-12-04 08:06:55 Data reinforce Tagrisso plus chemotherapy as the 1st-line standard of care and Tagrisso as backbone therapy across EGFRm lung cancer Updated exploratory results from the FLAURA2 Phase III trial showed AstraZeneca's Tagrisso (osimertinib) in combination with platinum-pemetrexed chemotherapy demonstrated sustained, clinically meaningful overall survival (OS) benefit that has continued to improve with longer follow-up at five years compared to Tagrisso mon",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "27f355f8de6748ec"
+    },
+    {
+      "ticker": "SAVE.ST",
+      "company": "Nordnet AB (publ)",
+      "published_at": "2026-12-04T07:30:00+01:00",
+      "title": "Yksityissijoittajien marraskuu - Vahva lisäsijoitusten kuukausi globaalin tekoälysektorin ja ETF-rahastoennätyksen johdolla",
+      "link": "https://mfn.se/cis/a/nordnet/yksityissijoittajien-marraskuu-vahva-lisasijoitusten-kuukausi-globaalin-tekoalysektorin-ja-etf-rahastoennatyksen-johdolla-6339219b",
+      "source": "MFN",
+      "summary": "Yksityissijoittajien marraskuu - Vahva lisäsijoitusten kuukausi globaalin tekoälysektorin ja ETF-rahastoennätyksen johdolla 2026-12-04 07:30:00 Helsingin pörssin yleisindeksi laski marraskuussa noin prosentin. Kuukauden alkupuolisko oli vaisu, mutta viimeinen viikko muodostui markkinoilla vahvaksi. Suomalaiset yksityissijoittajat kevensivät sijoituksiaan kotimaisissa pörssiosakkeissa. Ulkomaisia pörssiosakkeita lisättiin Nvidian ja Anthropicin johdolla. ETF-sijoitukset tekivät ennätyksen ja kuukausisäästämistä rahastoihin jatkettiin vakaasti. Koko Helsingin pörssin euromääräinen vaihto nousi vuodentakaisesta marraskuusta jopa 42,7 prosenttia.",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "22a098393609bd93"
+    },
+    {
+      "ticker": "FABG.ST",
+      "company": "Fabege",
+      "published_at": "2026-12-03T20:10:51+01:00",
+      "title": "Fabege säljer fastigheten Hörnan 1 till Solna Stad",
+      "link": "https://mfn.se/cis/a/fabege/fabege-saljer-fastigheten-hornan-1-till-solna-stad-aec5ebc9",
+      "source": "MFN",
+      "summary": "Fabege säljer fastigheten Hörnan 1 till Solna Stad 2026-12-03 20:10:51 Fabege har tecknat avtal om försäljning av fastigheten Hörnan 1. Fastigheten ska bli Solnas nya stadshus och ge plats för fler av stadens verksamheter under samma tak. Tillträde beräknas ske under 2028. - Våra diskussioner med Solna stad om att köpa Hörnan 1 för att etablera sitt nya stadshus har lett till ett positivt resultat. Vi är glada över att kunna bidra till att staden får ett välbeläget och representativt stadshus. Samtidigt stärker affären Fabeges balansräkning och skapar utrymme för kommande investeringar, kommenterar Bent Oustad, vd och koncernchef för Fabege. ",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "contract"
+      ],
+      "relevance": "review",
+      "relevance_reason": "commercial_needs_materiality_review:contract",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "1c7ccc2201269881"
+    },
     {
       "ticker": "VOLV-A.ST",
       "company": "AB Volvo (publ)",

@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-03T19:58:32+01:00",
+  "generated_at": "2026-12-05T00:49:33+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/lifco",
   "items": [
+    {
+      "ticker": "LIFCO-B.ST",
+      "company": "Lifco AB (publ)",
+      "published_at": "2026-12-04T08:00:00+01:00",
+      "title": "Lifco förvärvar Propipe Group i Storbritannien",
+      "link": "https://mfn.se/a/lifco/lifco-forvarvar-propipe-group-i-storbritannien",
+      "source": "MFN",
+      "summary": "Lifco förvärvar Propipe Group i Storbritannien 2026-12-04 08:00:00 Lifco har tecknat avtal om att förvärva samtliga aktier i det brittiska bolaget Propipe Ltd . Propipe Group utvecklar och tillverkar produkter för rengöring, underhåll och säker drift av rörledningar. Propipe Group omsatte cirka 13,1 MGBP 2025. Bolaget är baserat i Hartlepool, Storbritannien och Halifax, Kanada och har 77 anställda. Propipe Group kommer att konsolideras i affärsområdet Systems Solutions, divisionen Infrastructure Products. Konsolidering beräknas ske i fjärde kvartalet 2026. Förvärvet kommer inte att ha någon väsentlig effekt på Lifcos resultat eller finansiell",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "d5fbc98a20254251"
+    },
     {
       "ticker": "LIFCO-B.ST",
       "company": "Lifco AB (publ)",

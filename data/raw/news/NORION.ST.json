@@ -1,8 +1,74 @@
 {
-  "generated_at": "2026-12-03T19:59:03+01:00",
+  "generated_at": "2026-12-05T00:50:10+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/norion-bank",
   "items": [
+    {
+      "ticker": "NORION.ST",
+      "company": "Norion Bank AB (publ)",
+      "published_at": "2026-12-04T08:05:00+01:00",
+      "title": "Norion Bank AB påbörjar ett nytt aktieåterköpsprogram om högst 500 MSEK",
+      "link": "https://mfn.se/a/norion-bank/norion-bank-ab-paborjar-ett-nytt-aktieaterkopsprogram-om-hogst-500-msek-2",
+      "source": "MFN",
+      "summary": "Norion Bank AB påbörjar ett nytt aktieåterköpsprogram om högst 500 MSEK 2026-12-04 08:05:00 Styrelsen i Norion Bank har, med stöd av bemyndigandet från årsstämman den 5 maj 2026 och i enlighet med tidigare kommunicerad avsikt att inleda återköp efter att NPL-försäljningen slutförts, beslutat att initiera ett nytt aktieåterköpsprogram av egna aktier om högst cirka 500 MSEK. Syftet med återköpsprogrammet är att i linje med Norion Banks utdelningspolicy skifta tillbaka överskottskapital relativt kapitaltäckningsmålet till aktieägarna och anpassa bankens kapitalstruktur. Återköpsprogrammet förväntas påbörjas den 4 december 2026. Förvärv av egna a",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "2d19fd68068e0eb6"
+    },
+    {
+      "ticker": "NORION.ST",
+      "company": "Norion Bank AB (publ)",
+      "published_at": "2026-12-04T08:00:00+01:00",
+      "title": "Norion Bank completes sale of NPL portfolio",
+      "link": "https://mfn.se/a/norion-bank/norion-bank-completes-sale-of-npl-portfolio",
+      "source": "MFN",
+      "summary": "Norion Bank completes sale of NPL portfolio 2026-12-04 08:00:00 On 3 August 2026, Norion Bank AB (“Norion Bank”) announced it had entered into an agreement to sell a portfolio of non-performing loans (NPL) to subsidiaries of Brocc Finance AB. All conditions for the transaction have been fulfilled and the transaction has now been completed. The portfolio comprises overdue receivables in Sweden, Norway and Finland and amounts to a gross value of approximately SEK 6.2 billion. The purchase price for the portfolio amounts to approximately SEK 2.6 billion, which exceeds the book value of approximately SEK 2.5 billion. The completion of the transac",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "contract"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material_commercial:contract",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "11c9dad0d2cd09e8"
+    },
+    {
+      "ticker": "NORION.ST",
+      "company": "Norion Bank AB (publ)",
+      "published_at": "2026-12-04T08:00:00+01:00",
+      "title": "Norion Bank har slutfört avyttringen av NPL-portfölj",
+      "link": "https://mfn.se/a/norion-bank/norion-bank-har-slutfort-avyttringen-av-npl-portfolj",
+      "source": "MFN",
+      "summary": "Norion Bank har slutfört avyttringen av NPL-portfölj 2026-12-04 08:00:00 Den 3 augusti 2026 offentliggjorde Norion Bank AB (”Norion Bank”) att avtal hade ingåtts om att avyttra en NPL-portfölj till dotterbolag till Brocc Finance AB. Samtliga villkor för transaktionen har uppfyllts och transaktionen har nu slutförts. Portföljen omfattar förfallna fordringar i Sverige, Norge och Finland med ett bruttovärde om cirka 6,2 MDSEK. Köpeskillingen uppgår till cirka 2,6 MDSEK, vilket överstiger portföljens bokförda värde om cirka 2,5 MDSEK. Avyttringen förväntas inte medföra några materiella resultatmässiga effekter för Norion Bank. Genom transaktionen",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "5cf1b2eaa2190524"
+    },
     {
       "ticker": "NORION.ST",
       "company": "Norion Bank AB (publ)",
