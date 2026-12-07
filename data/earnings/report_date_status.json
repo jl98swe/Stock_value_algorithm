@@ -1,6 +1,8 @@
 {
-  "checked_at": "2026-12-04",
-  "counts": {},
+  "checked_at": "2026-12-07",
+  "counts": {
+    "manual_date_preserved": 1
+  },
   "missing_historical_dates": [
     {
       "ticker": "EAST.ST",
@@ -663,27 +665,8 @@
       "report_period": "2023-Q2"
     }
   ],
-  "missing_upcoming_tickers": [
-    "CLAS-B.ST"
-  ],
+  "missing_upcoming_tickers": [],
   "calendar_source_conflicts": [
-    {
-      "ticker": "FOI-B.ST",
-      "observations": [
-        {
-          "source": "Yahoo Finance / calendarEvents",
-          "date": "2027-02-04"
-        },
-        {
-          "source": "Börskollen / rapportkalender",
-          "date": "2027-02-09"
-        },
-        {
-          "source": "MFN / bolagets rapportkalender",
-          "date": "2027-02-09"
-        }
-      ]
-    },
     {
       "ticker": "INDT.ST",
       "observations": [
