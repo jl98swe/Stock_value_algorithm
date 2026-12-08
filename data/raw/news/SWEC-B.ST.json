@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-05T00:51:10+01:00",
+  "generated_at": "2026-12-08T06:40:21+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/sweco",
   "items": [
+    {
+      "ticker": "SWEC-B.ST",
+      "company": "Sweco AB (publ)",
+      "published_at": "2026-12-07T11:00:00+01:00",
+      "title": "SWECO: Fredrik Wallner utsedd till ny vd och koncernchef för Sweco AB",
+      "link": "https://mfn.se/cis/a/sweco/sweco-fredrik-wallner-utsedd-till-ny-vd-och-koncernchef-for-sweco-ab-763de2bc",
+      "source": "MFN",
+      "summary": "SWECO: Fredrik Wallner utsedd till ny vd och koncernchef för Sweco AB 2026-12-07 11:00:00 Swecos styrelse har utsett Fredrik Wallner till ny vd och koncernchef. Fredrik Wallner har 28 år inom Sweco bakom sig, varav det senaste året som vd för den svenska verksamheten. Nu axlar han rollen som ledare för Europas största och mest lönsamma arkitektur- och teknikkonsultbolag med 23 000 medarbetare och cirka 32 miljarder kronor i omsättning (2025). Han efterträder Åsa Bergman som lämnar Sweco efter 35 år i bolaget, vilket tidigare kommunicerats. Fredrik Wallner tillträder som vd och koncernchef den 18 februari 2027. Rekryteringen av ny vd för Sweco",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "leadership_major"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:leadership_major",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "68ff76d61ef6828d"
+    },
     {
       "ticker": "SWEC-B.ST",
       "company": "Sweco AB (publ)",
