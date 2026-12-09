@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-08T06:39:52+01:00",
+  "generated_at": "2026-12-09T03:30:50+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/saab",
   "items": [
+    {
+      "ticker": "SAAB-B.ST",
+      "company": "Saab AB (publ)",
+      "published_at": "2026-12-08T19:30:00+01:00",
+      "title": "Saab signs contract for continued live training support with U.S. Marine Corps",
+      "link": "https://mfn.se/cis/a/saab/saab-signs-contract-for-continued-live-training-support-with-u-s-marine-corps-45971014",
+      "source": "MFN",
+      "summary": "Saab signs contract for continued live training support with U.S. Marine Corps 2026-12-08 19:30:00 Saab has signed a long-term contract to sustain, modernise, and support operations for the U.S. Marine Corps Tactical Instrumentation System (MCTIS). MCTIS is the live training capability that enables Marines to train in realistic, data-driven combat environments. The contract has a potential value of up to USD $291.6 million, and the contract period is 2027 to 2031. Saab has not yet received an order relating to the new contract. This single-award Indefinite-Delivery/Indefinite-Quantity (IDIQ) contract ensures the Marine Corps can continue leve",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "order"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material_commercial:order",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "1b949ae46a09d5ae"
+    },
     {
       "ticker": "SAAB-B.ST",
       "company": "Saab AB (publ)",

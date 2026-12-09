@@ -1,6 +1,29 @@
 {
-  "generated_at": "2026-12-08T06:37:56+01:00",
+  "generated_at": "2026-12-09T03:28:24+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/biogaia",
-  "items": []
+  "items": [
+    {
+      "ticker": "BIOG-B.ST",
+      "company": "BioGaia",
+      "published_at": "2026-12-08T08:00:00+01:00",
+      "title": "BioGaia presenterar finansiella mål",
+      "link": "https://mfn.se/cis/a/biogaia/biogaia-presenterar-finansiella-mal-10d9692b",
+      "source": "MFN",
+      "summary": "BioGaia presenterar finansiella mål 2026-12-08 08:00:00 BioGaia AB (Nasdaq: BIOG) arrangerar idag en kapitalmarknadsdag i London, där bolagsledningen kommer att ge en uppdatering om bolagets strategi och presentera uppdaterade finansiella mål som stödjer ambitionen om hållbar och lönsam tillväxt. De finansiella målen speglar BioGaias fortsatta fokus på att växa snabbare än den underliggande marknaden för probiotiska kosttillskott, samtidigt som bolaget investerar i forskning, innovation och kommersiell kapacitet för att stödja långsiktig tillväxt. Vår lönsamma tillväxt ligger i linje med BioGaias övergripande strategi, som bygger på tre områd",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "guidance"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:guidance",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "52f6d4345b8bb82c"
+    }
+  ]
 }

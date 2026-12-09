@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-08T06:39:11+01:00",
+  "generated_at": "2026-12-09T03:29:58+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/inwido",
   "items": [
+    {
+      "ticker": "INWI.ST",
+      "company": "Inwido AB (publ)",
+      "published_at": "2026-12-08T18:16:00+01:00",
+      "title": "Inwido uppdaterar sina finansiella mål",
+      "link": "https://mfn.se/a/inwido/inwido-uppdaterar-sina-finansiella-mal",
+      "source": "MFN",
+      "summary": "Inwido uppdaterar sina finansiella mål 2026-12-08 18:16:00 Inwidos styrelse har beslutat att uppdatera koncernens finansiella mål. De nya målen speglar koncernens fortsatta utveckling och ambitioner samt skapar en tydligare koppling till de operativa nyckeltal som används för att styra och följa upp verksamheten. De tidigare finansiella målen fastställdes 2021. Sedan dess har marknadsläget försämrats väsentligt, samtidigt som Inwido har fortsatt att utvecklas framgångsrikt. Uppdaterade finansiella mål: Tillväxt: Årlig omsättningstillväxt om 10 procent, vilket ersätter det tidigare målet om en omsättning på 20 miljarder SEK år 2030. Lönsamhet:",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "guidance"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:guidance",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "8a09b28b38234c1d"
+    },
     {
       "ticker": "INWI.ST",
       "company": "Inwido AB (publ)",

@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-08T06:40:02+01:00",
+  "generated_at": "2026-12-09T03:31:04+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/sectra",
   "items": [
+    {
+      "ticker": "SECT-B.ST",
+      "company": "Sectra AB (publ)",
+      "published_at": "2026-12-08T08:35:00+01:00",
+      "title": "Sectra goes live across NHS Scotland, supporting more efficient diagnostics for 5.5 million people",
+      "link": "https://mfn.se/cis/a/sectra/sectra-goes-live-across-nhs-scotland-supporting-more-efficient-diagnostics-for-5-5-million-people-5011fcfe",
+      "source": "MFN",
+      "summary": "Sectra goes live across NHS Scotland, supporting more efficient diagnostics for 5.5 million people 2026-12-08 08:35:00 Linköping, Sweden - December 8, 2026 - International medical imaging IT and cybersecurity company Sectra (STO: SECT B) announces that all 15 NHS boards covered by Scotland's national imaging agreement have gone live with Sectra's enterprise imaging solution as a cloud service, Sectra One Cloud, for radiology and breast imaging. With everyone working in one national system, radiology teams can share examinations across board boundaries, so patients benefit from the radiology expertise of the whole country, not only their local",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "contract"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material_commercial:contract",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "396810be45a371cb"
+    },
     {
       "ticker": "SECT-B.ST",
       "company": "Sectra AB (publ)",

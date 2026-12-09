@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-08T06:39:07+01:00",
+  "generated_at": "2026-12-09T03:29:53+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/intrum",
   "items": [
+    {
+      "ticker": "INTRUM.ST",
+      "company": "Intrum AB (publ)",
+      "published_at": "2026-12-08T12:00:00+01:00",
+      "title": "Intrum vinner servicinguppdrag för nordisk NPL-portfölj om 6,2 miljarder kronor",
+      "link": "https://mfn.se/a/intrum/intrum-vinner-servicinguppdrag-for-nordisk-npl-portfolj-om-6-2-miljarder-kronor",
+      "source": "MFN",
+      "summary": "Intrum vinner servicinguppdrag för nordisk NPL-portfölj om 6,2 miljarder kronor 2026-12-08 12:00:00 Intrum, Europas ledande leverantör av kredithanteringstjänster, har fått servicinguppdraget för en nordisk portfölj av förfallna fordringar om 6,2 miljarder kronor som Brocc Finance AB (”Brocc”) har förvärvat från Norion Bank AB. Portföljen omfattar mer än 500 000 enskilda exponeringar i Sverige, Norge och Finland. Uppdraget stärker Intrums servicingverksamhet i Norden. Intrum hanterar redan idag hela portföljen i Norge samt delar av portföljen i Sverige och Finland, och kommer nu att ta över ansvaret för den klart övervägande delen av de åters",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "175eb0edb3318d04"
+    },
     {
       "ticker": "INTRUM.ST",
       "company": "Intrum AB (publ)",

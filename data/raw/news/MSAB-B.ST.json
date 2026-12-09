@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-08T06:39:26+01:00",
+  "generated_at": "2026-12-09T03:30:18+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/micro-systemation",
   "items": [
+    {
+      "ticker": "MSAB-B.ST",
+      "company": "Micro Systemation AB (publ)",
+      "published_at": "2026-12-08T15:35:00+01:00",
+      "title": "MSAB tecknar avtal värt 20,8 miljoner kronor med amerikansk försvarsorganisation",
+      "link": "https://mfn.se/a/micro-systemation/msab-tecknar-avtal-vart-20-8-miljoner-kronor-med-amerikansk-forsvarsorganisation",
+      "source": "MFN",
+      "summary": "MSAB tecknar avtal värt 20,8 miljoner kronor med amerikansk försvarsorganisation 2026-12-08 15:35:00 MSAB (Micro Systemation AB, publ), en global ledare inom digital forensik, har tecknat ett betydande avtal värt 20,8 miljoner kronor med en amerikansk försvarsorganisation. Kontraktet omfattar förnyelse av programvarulicenser för XRY och XAMN, MSAB:s branschledande lösningar för utvinning och analys av data från mobila enheter. Avtalet inkluderar även omfattande programvarusupport och gäller under en period av ett år. ”Denna förnyelse speglar den långvariga relationen vi har byggt upp med våra amerikanska försvarskunder och den roll som XRY oc",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "contract"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material_commercial:contract",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "2644a1f5f172a763"
+    },
     {
       "ticker": "MSAB-B.ST",
       "company": "Micro Systemation AB (publ)",

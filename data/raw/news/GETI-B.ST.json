@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-08T06:38:46+01:00",
+  "generated_at": "2026-12-09T03:29:27+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/getinge",
   "items": [
+    {
+      "ticker": "GETI-B.ST",
+      "company": "Getinge AB (publ)",
+      "published_at": "2026-12-08T14:00:00+01:00",
+      "title": "Getinge stärker sitt erbjudande inom hjärt- och kärlstöd på den amerikanska marknaden med Cardiosave II aortaballongpump",
+      "link": "https://mfn.se/cis/a/getinge/getinge-starker-sitt-erbjudande-inom-hjart-och-karlstod-pa-den-amerikanska-marknaden-med-cardiosave-ii-aortaballongpump-9a1553ee",
+      "source": "MFN",
+      "summary": "Getinge stärker sitt erbjudande inom hjärt- och kärlstöd på den amerikanska marknaden med Cardiosave II aortaballongpump 2026-12-08 14:00:00 Getinge meddelar idag att den amerikanska läkemedels- och livsmedelsmyndigheten FDA (Food and Drug Administration) har beviljat 510(k)-godkännande för Cardiosave II, ett system för aortaballongpump (IABP), på den amerikanska marknaden. Cardiosave II ger tillfälligt mekaniskt cirkulationsstöd till vuxna patienter och är avsett att användas vid akut kranskärlssyndrom, hjärtkirurgiska och andra kirurgiska ingrepp samt vid komplikationer till följd av hjärtsvikt. \"Detta 510(k)-godkännande är en viktig milsto",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "regulatory"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:regulatory",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "28859e71f59ca273"
+    },
     {
       "ticker": "GETI-B.ST",
       "company": "Getinge AB (publ)",

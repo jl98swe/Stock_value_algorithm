@@ -1,6 +1,29 @@
 {
-  "generated_at": "2026-12-08T06:38:45+01:00",
+  "generated_at": "2026-12-09T03:29:24+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/genovis",
-  "items": []
+  "items": [
+    {
+      "ticker": "GENO.ST",
+      "company": "Genovis AB (publ.)",
+      "published_at": "2026-12-08T13:05:00+01:00",
+      "title": "Kommuniké från extra bolagsstämma i Genovis AB (publ)",
+      "link": "https://mfn.se/a/genovis/kommunike-fran-extra-bolagsstamma-i-genovis-ab-publ",
+      "source": "MFN",
+      "summary": "Kommuniké från extra bolagsstämma i Genovis AB (publ) 2026-12-08 13:05:00 Genovis AB (publ), org.nr 556574-5345 (”Bolaget”), höll extra bolagsstämma idag tisdagen den 8 december 2026 i Bolagets lokaler på Karl Johans väg 104, Kävlinge. Nedan följer en sammanfattning av de beslut som fattades vid stämman. Samtliga beslut fattades med erforderlig majoritet och i enlighet med de förslag som framgick av kallelsen. Beslut om bemyndigande för styrelsen att besluta om återköp och överlåtelse av egna aktier Stämman beslutade att bemyndiga styrelsen att, vid ett eller flera tillfällen, under tiden fram till nästkommande årsstämma, besluta om förvärv o",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "9e9a58edc3a95a2c"
+    }
+  ]
 }

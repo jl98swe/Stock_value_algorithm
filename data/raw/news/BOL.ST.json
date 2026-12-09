@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-08T06:37:57+01:00",
+  "generated_at": "2026-12-09T03:28:27+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/boliden",
   "items": [
+    {
+      "ticker": "BOL.ST",
+      "company": "Boliden",
+      "published_at": "2026-12-08T07:30:00+01:00",
+      "title": "Boliden guidance 2027",
+      "link": "https://mfn.se/cis/a/boliden/boliden-guidance-2027-aba9a275",
+      "source": "MFN",
+      "summary": "Boliden guidance 2027 2026-12-08 07:30:00 Boliden announces full-year 2027 guidance for grades and milled volume at mining units, planned maintenance at smelters, capital expenditure, as well as complementary guidance for Q4 2026. \"Slightly higher base metal grades as well as increased milled volume at our mining units is a good foundation for 2027. On the smelter side, we have higher planned maintenance than average but we look forward to increased production at Odda and having Rönnskär's new tankhouse fully operational,\" says Mikael Staffas, President and CEO. 2027 outlook Mines · Slightly higher grades · Higher base metal grades · Lower pr",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "guidance"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:guidance",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "903d2b31570383ed"
+    },
     {
       "ticker": "BOL.ST",
       "company": "Boliden",
