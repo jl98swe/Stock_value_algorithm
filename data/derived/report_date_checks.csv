@@ -576,3 +576,5 @@ checked_at,ticker,report_period,milestones,old_date,new_date,status,detail
 2026-12-02,SECT-B.ST,2026-Q4,7,2026-11-25,2026-11-25,calendar_date_preserved,MFN / bolagets rapportkalender
 2026-12-02,ZZ-B.ST,2026-Q3,14,2026-11-17,2026-11-17,calendar_date_preserved,MFN / bolagets rapportkalender
 2026-12-07,CLAS-B.ST,2026-Q4,0,2026-12-03,,manual_date_preserved,
+2026-12-09,EKTA-B.ST,2026-Q4,14,2026-11-25,2026-11-25,calendar_date_preserved,MFN / bolagets rapportkalender
+2026-12-09,SECT-B.ST,2026-Q4,14,2026-11-25,2026-11-25,calendar_date_preserved,MFN / bolagets rapportkalender
