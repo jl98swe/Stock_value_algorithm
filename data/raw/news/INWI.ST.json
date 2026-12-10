@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-09T03:29:58+01:00",
+  "generated_at": "2026-12-10T07:46:24+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/inwido",
   "items": [
+    {
+      "ticker": "INWI.ST",
+      "company": "Inwido AB (publ)",
+      "published_at": "2026-12-09T08:00:00+01:00",
+      "title": "Summary of Inwido's Capital Markets Day 2026",
+      "link": "https://mfn.se/a/inwido/summary-of-inwidos-capital-markets-day-2026",
+      "source": "MFN",
+      "summary": "Summary of Inwido's Capital Markets Day 2026 2026-12-09 08:00:00 At its Capital Markets Day in Stockholm on December 9, Inwido provides an update on the Group’s strategy, financial ambitions and priorities for continued profitable growth. In connection with the event, Inwido is updating three of its four financial targets to better reflect the Group’s strategic direction, current market conditions and financial framework. The previous financial targets have been in place since 2021. Since then, market conditions have deteriorated significantly, while Inwido has continued to perform well. The new financial targets are more closely aligned with",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "guidance"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:guidance",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "ccb6aacad1b73775"
+    },
     {
       "ticker": "INWI.ST",
       "company": "Inwido AB (publ)",

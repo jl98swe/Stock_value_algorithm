@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-09T03:31:09+01:00",
+  "generated_at": "2026-12-10T07:47:24+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/stenhus-fastigheter",
   "items": [
+    {
+      "ticker": "SFAST.ST",
+      "company": "Stenhus Fastigheter i Norden AB (publ)",
+      "published_at": "2026-12-10T07:45:00+01:00",
+      "title": "Stenhus Fastigheter fortsätter växa i Stockholm med förvärvet av en lager- och lättindustrifastighet i Vallentuna för 98 MSEK",
+      "link": "https://mfn.se/a/stenhus-fastigheter/stenhus-fastigheter-fortsatter-vaxa-i-stockholm-med-forvarvet-av-en-lager-och-lattindustrifastighet-i-vallentuna-for-98-msek",
+      "source": "MFN",
+      "summary": "Stenhus Fastigheter fortsätter växa i Stockholm med förvärvet av en lager- och lättindustrifastighet i Vallentuna för 98 MSEK 2026-12-10 07:45:00 Stenhus Fastigheter i Norden AB (publ) (”Stenhus” eller ”Bolaget”) har via en bolagsaffär förvärvat fastigheten Foderby 2:4 i Vallentuna, norr om Stockholm, av en privat ägare till ett fastighetsvärde om ca 98 MSEK före marknadsmässigt avdrag för latent skatt. Tillträde skedde 9 december 2026. Fastigheten Foderby 2:4 är belägen på Stängselbodavägen i Vallentuna och tillhör segmentet lager/lättindustri/logistik, med en uthyrningsbar area om cirka 14 200 kvm på en tomt om ca 36 000 kvm. Fastigheten är",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "92f4f799c42629ce"
+    },
     {
       "ticker": "SFAST.ST",
       "company": "Stenhus Fastigheter i Norden AB (publ)",

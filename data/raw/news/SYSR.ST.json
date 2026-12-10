@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-09T03:31:25+01:00",
+  "generated_at": "2026-12-10T07:47:41+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/systemair",
   "items": [
+    {
+      "ticker": "SYSR.ST",
+      "company": "Systemair AB (publ)",
+      "published_at": "2026-12-10T07:10:00+01:00",
+      "title": "Systemair AB: Systemair secures SEK 30 million order for Indian semiconductor facility",
+      "link": "https://mfn.se/cis/a/systemair/systemair-ab-systemair-secures-sek-30-million-order-for-indian-semiconductor-facility-c87101a9",
+      "source": "MFN",
+      "summary": "Systemair AB: Systemair secures SEK 30 million order for Indian semiconductor facility 2026-12-10 07:10:00 Skinnskatteberg, Sweden, December 10, 2026 - Systemair (NASDAQ Stockholm: SYSR) has received an order worth approximately SEK 30 million from CG Semi in India for ventilation for a new semiconductor facility in Sanand, Gujarat. CG Semi Private Limited (CG Semi) is building its second advanced semiconductor assembly and testing facility in Sanand, Gujarat, India. The facility will provide outsourced semiconductor assembly, testing, marking and packaging (ATMP/OSAT). Together, the company's two facilities will have a combined production ca",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "order"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material_commercial:order",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "5fc98d43fc7e6465"
+    },
     {
       "ticker": "SYSR.ST",
       "company": "Systemair AB (publ)",

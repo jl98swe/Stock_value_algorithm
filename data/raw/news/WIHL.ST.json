@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-09T03:31:47+01:00",
+  "generated_at": "2026-12-10T07:48:02+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/wihlborgs-fastigheter",
   "items": [
+    {
+      "ticker": "WIHL.ST",
+      "company": "Wihlborgs Fastigheter AB (publ)",
+      "published_at": "2026-12-09T07:30:00+01:00",
+      "title": "Wihlborgs Fastigheter AB: Wihlborgs hyr ut 1 700 kvadratmeter nyproduktion i Malmöområdet till proffsbutik",
+      "link": "https://mfn.se/cis/a/wihlborgs-fastigheter/wihlborgs-fastigheter-ab-wihlborgs-hyr-ut-1-700-kvadratmeter-nyproduktion-i-malmoomradet-till-proffsbutik-30898429",
+      "source": "MFN",
+      "summary": "Wihlborgs Fastigheter AB: Wihlborgs hyr ut 1 700 kvadratmeter nyproduktion i Malmöområdet till proffsbutik 2026-12-09 07:30:00 Wihlborgs har tecknat ett tioårigt avtal med Jicon Works om 1 700 kvadratmeter i Sunnanå 12:26. Fastigheten, som står klar i september 2027, är därmed uthyrd till 70 procent. Wihlborgs förvärvade fastigheten Sunnanå 12:26 vid gränsen mellan östra Malmö och Burlöv i december 2022 i syfte att utveckla en modern och flexibel verksamhetsfastighet med plats för flera hyresgäster. Nu uppförs en byggnad om 4 000 kvadratmeter som består av fyra lokaler med en kombination av lager och kontor. Tidigare i år blev det klart att A",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "f5f96fd0aa78dcc0"
+    },
     {
       "ticker": "WIHL.ST",
       "company": "Wihlborgs Fastigheter AB (publ)",

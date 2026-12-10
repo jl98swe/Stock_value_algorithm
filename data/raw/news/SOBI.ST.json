@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-09T03:31:16+01:00",
+  "generated_at": "2026-12-10T07:47:31+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/swedish-orphan-biovitrum",
   "items": [
+    {
+      "ticker": "SOBI.ST",
+      "company": "Swedish Orphan Biovitrum AB (publ)",
+      "published_at": "2026-12-09T18:30:00+01:00",
+      "title": "Swedish Orphan Biovitrum AB: Sobi enters strategic partnership with Ribo with USD 100 million upfront to advance six siRNA programmes in haematology, nephrology and cardiometabolic diseases",
+      "link": "https://mfn.se/cis/a/swedish-orphan-biovitrum/swedish-orphan-biovitrum-ab-sobi-enters-strategic-partnership-with-ribo-with-usd-100-million-upfront-to-advance-six-sirna-programmes-in-haematology-nephrology-and-cardiometabolic-diseases-4354e088",
+      "source": "MFN",
+      "summary": "Swedish Orphan Biovitrum AB: Sobi enters strategic partnership with Ribo with USD 100 million upfront to advance six siRNA programmes in haematology, nephrology and cardiometabolic diseases 2026-12-09 18:30:00 Swedish Orphan Biovitrum AB (publ) (Sobi®) (STO: SOBI) has entered into an exclusive option and licence agreement with Suzhou Ribo Life Science Co., Ltd. (06938.HK) and its subsidiary Ribocure Pharmaceuticals AB (together `Ribo'). Built on Ribo's proprietary siRNA platform, the agreement gives Sobi early access to programmes within its three core therapeutic areas of haematology, nephrology and cardiometabolic disease. Ribo grants Sobi ",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "contract"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material_commercial:contract",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "184007354c85f0ac"
+    },
     {
       "ticker": "SOBI.ST",
       "company": "Swedish Orphan Biovitrum AB (publ)",

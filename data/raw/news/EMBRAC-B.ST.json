@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-09T03:29:08+01:00",
+  "generated_at": "2026-12-10T07:45:41+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/embracer-group",
   "items": [
+    {
+      "ticker": "EMBRAC-B.ST",
+      "company": "Embracer",
+      "published_at": "2026-12-09T21:45:00+01:00",
+      "title": "DECA Group förvärvar BitLife och en portfölj av etablerade spel från Stillfront",
+      "link": "https://mfn.se/a/embracer-group/deca-group-forvarvar-bitlife-och-en-portfolj-av-etablerade-spel-fran-stillfront",
+      "source": "MFN",
+      "summary": "DECA Group förvärvar BitLife och en portfölj av etablerade spel från Stillfront 2026-12-09 21:45:00 Embracer Group AB (”Embracer Group”) har, genom DECA Games (”DECA”), ett dotterbolag till DECA Group, avtalat om att förvärva en portfölj av etablerade mobil- och onlinespel från Stillfront Group AB (publ) (”Stillfront”). Portföljen inkluderar BitLife samt Home Design Makeover, Battle Pirates, War Commander och GemStone IV. Köpeskillingen är 30 MUSD och transaktionen förväntas slutföras senast den 31 december 2026. Med förväntade synergier beräknas den förvärvade portföljen inom 30 till 36 månader ha genererat ett nettokassaflöde som motsvarar ",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "33a070e7f4ab266f"
+    },
     {
       "ticker": "EMBRAC-B.ST",
       "company": "Embracer",

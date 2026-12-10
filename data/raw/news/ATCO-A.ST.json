@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-09T03:27:55+01:00",
+  "generated_at": "2026-12-10T07:44:35+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/atlas-copco",
   "items": [
+    {
+      "ticker": "ATCO-A.ST",
+      "company": "Atlas Copco A",
+      "published_at": "2026-12-09T08:30:00+01:00",
+      "title": "Sydkoreanskt vakuumventilföretag har blivit del av Atlas Copco Group",
+      "link": "https://mfn.se/cis/a/atlas-copco/sydkoreanskt-vakuumventilforetag-har-blivit-del-av-atlas-copco-group-51c81786",
+      "source": "MFN",
+      "summary": "Sydkoreanskt vakuumventilföretag har blivit del av Atlas Copco Group 2026-12-09 08:30:00 Nacka den 9 december, 2026: Det har tidigare kommunicerats att Novasen Co., Ltd. (\"Novasen\"), ett sydkoreanskt företag som utvecklar och tillverkar tryckkontrollventiler för halvledarindustrin och industrin för platta bildskärmar, ska bli del av Atlas Copco Group. Förvärvet har nu slutförts. Novasen har sitt säte i Busan, Sydkorea, och har även verksamhet i Kina. Företaget utvecklar och tillverkar avancerade tryckkontrollventiler och därtill relaterade lösningar . Dessa används vid produktion av halvledare och platta bildskärmar. Köpeskillingen redovisas ",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "db00c5d3aeb6d6a6"
+    },
     {
       "ticker": "ATCO-A.ST",
       "company": "Atlas Copco A",
