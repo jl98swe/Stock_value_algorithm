@@ -1999,6 +1999,7 @@ SYSR.ST,2026-04-30,,2026-10-26,quarterlyDilutedEPS,0.83,SEK,Yahoo Finance / quar
 SYSR.ST,2026-04-30,2026-06-10,2026-10-26,reportedEPS,0.97,SEK,Yahoo Finance / Reported EPS
 SYSR.ST,2026-07-31,,2026-10-26,quarterlyDilutedEPS,1.1,SEK,Yahoo Finance / quarterlyDilutedEPS
 SYSR.ST,2026-07-31,2026-08-27,2026-10-26,reportedEPS,1.15,SEK,Yahoo Finance / Reported EPS
+SYSR.ST,2026-10-31,2026-12-10,2026-12-10,manualDilutedEPS,0.98,SEK,"Systemair Q2 2026/27 pp. 1, 11, 17 | https://group.systemair.com/files/Main/22134/4434985/systemair_interim-report_q2.pdf"
 TEL2-B.ST,2023-09-30,2023-10-18,2026-10-26,reportedEPS,1.58,SEK,Yahoo Finance / Reported EPS
 TEL2-B.ST,2024-03-31,2024-04-18,2026-10-26,reportedEPS,1.42,SEK,Yahoo Finance / Reported EPS
 TEL2-B.ST,2024-06-30,2024-07-17,2026-10-26,reportedEPS,1.43,SEK,Yahoo Finance / Reported EPS
