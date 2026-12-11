@@ -1,6 +1,29 @@
 {
-  "generated_at": "2026-12-10T07:47:12+01:00",
+  "generated_at": "2026-12-11T09:28:58+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/sagax",
-  "items": []
+  "items": [
+    {
+      "ticker": "SAGA-A.ST",
+      "company": "AB Sagax (publ)",
+      "published_at": "2026-12-10T13:30:00+01:00",
+      "title": "SAGAX INVESTS SEK 1,030 MILLION",
+      "link": "https://mfn.se/a/sagax/sagax-invests-sek-1-030-million",
+      "source": "MFN",
+      "summary": "SAGAX INVESTS SEK 1,030 MILLION 2026-12-10 13:30:00 Sagax has acquired 16 properties through 3 separate transactions for the equivalent of SEK 1,030 million. The properties comprise 178,700 square metres of land and 79,200 square metres of lettable area, mainly consisting of premises for warehousing and light industrial purposes. The annual rental income amounts to the equivalent of SEK 90 million. The occupancy rate is 98% and the average remaining lease term is 3.4 years. Closing has taken place for acquisitions totalling SEK 405 million. The remaining acquisition is expected to close in the second quarter of 2027. The acquisitions will be ",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "01bb31dc38d2404d"
+    }
+  ]
 }

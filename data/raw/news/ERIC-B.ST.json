@@ -1,6 +1,29 @@
 {
-  "generated_at": "2026-12-10T07:45:49+01:00",
+  "generated_at": "2026-12-11T09:27:38+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/ericsson",
-  "items": []
+  "items": [
+    {
+      "ticker": "ERIC-B.ST",
+      "company": "Ericsson B",
+      "published_at": "2026-12-10T14:00:00+01:00",
+      "title": "Swisscom Group and Ericsson expand strategic partnership from Switzerland to Italy",
+      "link": "https://mfn.se/cis/a/ericsson/swisscom-group-and-ericsson-expand-strategic-partnership-from-switzerland-to-italy-e393de6c",
+      "source": "MFN",
+      "summary": "Swisscom Group and Ericsson expand strategic partnership from Switzerland to Italy 2026-12-10 14:00:00 Swisscom Group and Ericsson have built a highly successful strategic partnership for more than 10 years. This partnership will continue and expand into Italy Fastweb appoints Ericsson as an additional radio access network (RAN) supplier in Italy, while Ericsson will remain Swisscom's sole Core and RAN and continue modernizing its networks The partnership will advance 5G Standalone, automation, and energy efficiency, paving the way for an autonomous network and the next generation of mobile technology Ericsson (NASDAQ: ERIC) and Swisscom Grou",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "partnership"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material_commercial:partnership",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "73aff4b46df177ed"
+    }
+  ]
 }

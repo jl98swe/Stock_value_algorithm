@@ -1,7 +1,139 @@
 {
-  "generated_at": "2026-12-10T07:48:03+01:00",
+  "generated_at": "2026-12-11T09:29:42+01:00",
   "description": "Osäkra MFN-poster som inte visas automatiskt som N.",
   "items": [
+    {
+      "ticker": "AXFO.ST",
+      "company": "Axfood",
+      "published_at": "2026-12-11T08:30:00+01:00",
+      "title": "Carl Östring new General Counsel at Axfood",
+      "link": "https://mfn.se/cis/a/axfood/carl-ostring-new-general-counsel-at-axfood-e0161c12",
+      "source": "MFN",
+      "summary": "Carl Östring new General Counsel at Axfood 2026-12-11 08:30:00 Carl Östring has been appointed General Counsel of Axfood. Carl joins Axfood from Scan Sverige AB, part of Lantmännen, where he heads the company's legal function. Axfood has appointed Carl Östring as General Counsel, a role that will report to Axfood's CFO. Carl has more than 25 years of experience in business law from law firms in Stockholm and Moscow, as well as serving as General Counsel at the investment company AB Traction, and most recently at Scan Sverige AB. Carl also has extensive board experience across a range of industries. \"I am very pleased to welcome Carl to Axfood",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "baf28bad1aa86f74"
+    },
+    {
+      "ticker": "MYCR.ST",
+      "company": "Mycronic AB (publ)",
+      "published_at": "2026-12-11T08:00:00+01:00",
+      "title": "Mycronic erhåller order på en SLX-maskritare",
+      "link": "https://mfn.se/a/mycronic/mycronic-erhaller-order-pa-en-slx-maskritare-30",
+      "source": "MFN",
+      "summary": "Mycronic erhåller order på en SLX-maskritare 2026-12-11 08:00:00 Mycronic AB (publ) har erhållit en order på en SLX-maskritare från en befintlig kund i Asien. Ordervärdet ligger i intervallet 7-9 MUSD. Systemet är planerat att levereras under det fjärde kvartalet 2027. Den laserbaserade maskritaren SLX möter en stigande efterfrågan på fotomasker till halvledarindustrin, samt ett ersättnings- och moderniseringsbehov. Fotomasker tillverkade av laserbaserade maskritare är mycket viktiga och står för en majoritet av alla producerade fotomasker för halvledartillverkning. SLX är en modern och energisnål maskritare baserad på samma teknologi som Myc",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "order"
+      ],
+      "relevance": "review",
+      "relevance_reason": "commercial_needs_materiality_review:order",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "d243c53509488be1"
+    },
+    {
+      "ticker": "PEAB-B.ST",
+      "company": "Peab AB (publ)",
+      "published_at": "2026-12-11T08:00:00+01:00",
+      "title": "Peab bygger om på Hudiksvalls sjukhus",
+      "link": "https://mfn.se/cis/a/peab/peab-bygger-om-pa-hudiksvalls-sjukhus-441b0c6f",
+      "source": "MFN",
+      "summary": "Peab bygger om på Hudiksvalls sjukhus 2026-12-11 08:00:00 Peab har fått uppdraget att genomföra en omfattande ombyggnation av Hus 10 på Hudiksvalls sjukhusområde. Beställare är Region Gävleborg och kontraktssumman uppgår till 119 miljoner svenska kronor. Projektet omfattar en genomgripande modernisering av byggnaden. På de översta våningsplanen skapas en ny ögonmottagning samtidigt som flera våningsplan genomgår totalrenovering. De nedre planen byggs om för att ge plats åt en ny entré. Utöver den invändiga ombyggnationen förnyas byggnadens tekniska system, inklusive ventilation, vatten- och avloppsstammar samt elanläggning. Utvändigt genomför",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "9230cd1e442a3b2b"
+    },
+    {
+      "ticker": "BAHN-B.ST",
+      "company": "Bahnhof",
+      "published_at": "2026-12-10T18:30:00+01:00",
+      "title": "Bahnhof AB (publ) har ansökt om avnotering och avser att kalla till extra bolagsstämma",
+      "link": "https://mfn.se/cis/a/bahnhof/bahnhof-ab-publ-har-ansokt-om-avnotering-och-avser-att-kalla-till-extra-bolagsstamma-03d7f430",
+      "source": "MFN",
+      "summary": "Bahnhof AB (publ) har ansökt om avnotering och avser att kalla till extra bolagsstämma 2026-12-10 18:30:00 Den 6 november 2026 offentliggjorde Telenor Sverige AB (\" Telenor \") ett ovillkorat budpliktserbjudande till aktieägarna i Bahnhof AB (publ) (\" Bahnhof \" respektive \" Erbjudandet \"). Den 8 december 2026 offentliggjorde Telenor att Erbjudandet har accepterats i sådan utsträckning att Telenor kommer bli ägare till cirka 95,8 procent av det totala antalet aktier och cirka 98,8 procent av det totala antalet röster i Bahnhof vid redovisning av likvid enligt Erbjudandet. Telenor har förlängt acceptfristen ytterligare till den 18 december 2026 ",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "603c062ee30a2b35"
+    },
+    {
+      "ticker": "SAVE.ST",
+      "company": "Nordnet AB (publ)",
+      "published_at": "2026-12-10T11:00:00+01:00",
+      "title": "Nordnet dumper prisen på Global Indeks-fondet",
+      "link": "https://mfn.se/cis/a/nordnet/nordnet-dumper-prisen-pa-global-indeks-fondet-de5c91ff",
+      "source": "MFN",
+      "summary": "Nordnet dumper prisen på Global Indeks-fondet 2026-12-10 11:00:00 Nordnet Global Indeks vil nå koste 0,10 % i året, ned fra 0,19 %. Det gjør fondet til Norges billigste indeksfond. Prisen gjelder automatisk for alle eksisterende og nye kunder fra 11. desember. Dermed blir det enda billigere å spare bredt i hele verden, i et fond som for mange er selve grunnmuren i langsiktig sparing. - Vi halverer prisen på det globale indeksfondet vårt, uten kompliserte vilkår rundt maks sparebeløp eller tidsbegrensninger. Vi har nå Norges billigste globale indeksfond, der du kan spare uten beløpsgrense på alle kontotyper, uten å bekymre deg for at prisen sk",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "2de9c9c139288994"
+    },
+    {
+      "ticker": "INTRUM.ST",
+      "company": "Intrum AB (publ)",
+      "published_at": "2026-12-10T09:18:00+01:00",
+      "title": "Intrum offentliggör utfallet av återköpserbjudandena avseende utestående seniora säkerställda utbytesobligationer utgivna av Intrum Investments and Financing AB",
+      "link": "https://mfn.se/a/intrum/intrum-offentliggor-utfallet-av-aterkopserbjudandena-avseende-utestaende-seniora-sakerstallda-utbytesobligationer-utgivna-av-intrum-investments-and-financing-ab-5",
+      "source": "MFN",
+      "summary": "Intrum offentliggör utfallet av återköpserbjudandena avseende utestående seniora säkerställda utbytesobligationer utgivna av Intrum Investments and Financing AB 2026-12-10 09:18:00 EJ FÖR OFFENTLIGGÖRANDE, PUBLICERING ELLER DISTRIBUTION I, TILL ELLER TILL NÅGON PERSON SOM ÄR BOSATT ELLER UPPEHÅLLER SIG I USA INKLUSIVE DESS TERRITORIER (INKLUSIVE PUERTO RICO, U.S. VIRGIN ISLANDS, GUAM, AMERICAN SAMOA, WAKE ISLAND OCH NORTHERN MARIANA ISLANDS), NÅGON AV DESS DELSTATER OCH DISTRICT OF COLOMBIA (\"USA\") ELLER NÅGON AMERIKANSK MEDBORGARE (ENLIGT DEFINITIONEN I REGULATION S I USA'S SECURITIES ACT FRÅN 1933 (\"SECURITIES ACT\") (VARJE SÅDAN PERSON EN \"",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "8da4e5dc4656a035"
+    },
     {
       "ticker": "PEAB-B.ST",
       "company": "Peab AB (publ)",

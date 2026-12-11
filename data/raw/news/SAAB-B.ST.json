@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-10T07:47:08+01:00",
+  "generated_at": "2026-12-11T09:28:54+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/saab",
   "items": [
+    {
+      "ticker": "SAAB-B.ST",
+      "company": "Saab AB (publ)",
+      "published_at": "2026-12-11T08:00:00+01:00",
+      "title": "Saab receives order for UTAAS sight and fire control system",
+      "link": "https://mfn.se/cis/a/saab/saab-receives-order-for-utaas-sight-and-fire-control-system-a133401a",
+      "source": "MFN",
+      "summary": "Saab receives order for UTAAS sight and fire control system 2026-12-11 08:00:00 Saab has received an order from BAE Systems for the sight and fire control system UTAAS (Universal Tank and Anti-Aircraft System). The order value is approximately SEK 2.9 billion. The deliveries will take place 2028-2032. Saab's UTAAS is developed for BAE Systems' Combat Vehicle 90 (CV90), providing crews with an integrated sight and fire control capability that combines advanced targeting and weapon-control functions in a modular system. \"The increasing global demand for the CV90 underscores its proven capabilities and reliability on the battlefield. Our long-st",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "order"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material_commercial:order",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "4f68256c1eafb12b"
+    },
     {
       "ticker": "SAAB-B.ST",
       "company": "Saab AB (publ)",

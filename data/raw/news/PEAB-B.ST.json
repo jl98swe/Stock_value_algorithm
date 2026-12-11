@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-10T07:46:58+01:00",
+  "generated_at": "2026-12-11T09:28:44+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/peab",
   "items": [
+    {
+      "ticker": "PEAB-B.ST",
+      "company": "Peab AB (publ)",
+      "published_at": "2026-12-11T08:00:00+01:00",
+      "title": "Peab rebuilds Hudiksvall Hospital building",
+      "link": "https://mfn.se/cis/a/peab/peab-rebuilds-hudiksvall-hospital-building-c6f55d5b",
+      "source": "MFN",
+      "summary": "Peab rebuilds Hudiksvall Hospital building 2026-12-11 08:00:00 Peab has been commissioned to carry out an extensive renovation of Building 10 on the Hudiksvall Hospital grounds. The customer is Region Gävleborg and the contract is worth SEK 119 million. The project entails a complete modernization of the building. The top floors will contain a new eye clinic and several other floors will be completely renovated. The lower floors will be rebuilt to make room for a new entrance. In addition to the interior renovation, the building's technical systems will be updated, including ventilation, water and sewage pipelines as well as the electrical sy",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "contract"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material_commercial:contract",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "b0760295d006ac3b"
+    },
     {
       "ticker": "PEAB-B.ST",
       "company": "Peab AB (publ)",
