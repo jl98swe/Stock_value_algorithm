@@ -1,7 +1,8 @@
 {
-  "checked_at": "2026-12-09",
+  "checked_at": "2026-12-11",
   "counts": {
-    "calendar_date_preserved": 2
+    "manual_date_preserved": 1,
+    "calendar_date_preserved": 1
   },
   "missing_historical_dates": [
     {
@@ -665,7 +666,9 @@
       "report_period": "2023-Q2"
     }
   ],
-  "missing_upcoming_tickers": [],
+  "missing_upcoming_tickers": [
+    "SYSR.ST"
+  ],
   "calendar_source_conflicts": [
     {
       "ticker": "INDT.ST",

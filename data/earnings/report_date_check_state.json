@@ -992,6 +992,13 @@
   "CLAS-B.ST|2026-Q4": {
     "anchor": "2026-12-03",
     "completed": [
+      0,
+      7
+    ]
+  },
+  "SYSR.ST|2026-Q4": {
+    "anchor": "2026-12-10",
+    "completed": [
       0
     ]
   }
