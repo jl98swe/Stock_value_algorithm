@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-11T09:27:41+01:00",
+  "generated_at": "2026-12-12T09:42:46+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/evolution",
   "items": [
+    {
+      "ticker": "EVO.ST",
+      "company": "Evolution",
+      "published_at": "2026-12-11T16:20:00+01:00",
+      "title": "Evolution AB (publ) announces revised capital allocation framework",
+      "link": "https://mfn.se/a/evolution/evolution-ab-publ-announces-revised-capital-allocation-framework",
+      "source": "MFN",
+      "summary": "Evolution AB (publ) announces revised capital allocation framework 2026-12-11 16:20:00 The Board of Directors of Evolution AB (publ) (“Evolution”) has adopted a revised capital allocation framework setting out its priorities for the use of capital. The revised framework states that share repurchases, instead of dividends, are the preferred mechanism for returning excess cash to shareholders. Capital Allocation Framework The purpose The purpose of the Capital Allocation Framework is to provide clarity and guidance on the Board's strategic priorities for the allocation of the Company's capital. The framework supports disciplined and transparent",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "guidance"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:guidance",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "6c14b45f36ca4ee5"
+    },
     {
       "ticker": "EVO.ST",
       "company": "Evolution",

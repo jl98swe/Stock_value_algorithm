@@ -1,7 +1,51 @@
 {
-  "generated_at": "2026-12-11T09:29:42+01:00",
+  "generated_at": "2026-12-12T09:44:54+01:00",
   "description": "Osäkra MFN-poster som inte visas automatiskt som N.",
   "items": [
+    {
+      "ticker": "EVO.ST",
+      "company": "Evolution",
+      "published_at": "2026-12-11T16:20:00+01:00",
+      "title": "Evolution AB (publ) offentliggör reviderat kapitalallokeringsramverk",
+      "link": "https://mfn.se/a/evolution/evolution-ab-publ-offentliggor-reviderat-kapitalallokeringsramverk",
+      "source": "MFN",
+      "summary": "Evolution AB (publ) offentliggör reviderat kapitalallokeringsramverk 2026-12-11 16:20:00 Styrelsen för Evolution AB (publ) (”Evolution”) har antagit ett reviderat kapitalallokeringsramverk som anger dess prioriteringar för användningen av kapital. Det reviderade ramverket anger att aktieåterköp, i stället för utdelningar, är den föredragna metoden för att distribuera likviditetsöverskott till aktieägarna. Kapitalallokeringsramverk Syftet Syftet med Kapitalallokeringsramverket är att tydliggöra och ge vägledning om styrelsens strategiska prioriteringar för allokeringen av Bolagets kapital. Ramverket främjar ett disciplinerat och transparent be",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "125b920db135da9f"
+    },
+    {
+      "ticker": "FABG.ST",
+      "company": "Fabege",
+      "published_at": "2026-12-11T09:30:00+01:00",
+      "title": "Coop förlänger med Fabege i Solna Business Park",
+      "link": "https://mfn.se/cis/a/fabege/coop-forlanger-med-fabege-i-solna-business-park-a439184a",
+      "source": "MFN",
+      "summary": "Coop förlänger med Fabege i Solna Business Park 2026-12-11 09:30:00 Fabege och Coop Sverige AB har tecknat avtal om en förlängning av Coops befintliga hyresavtal i Solna Business Park. Avtalet omfattar cirka 10 800 kvadratmeter och löper till och med 2036. I samband med förlängningen kommer lokalerna att moderniseras och anpassas efter Coops verksamhet. Coop har varit en del av Solna Business Park i över 20 år och väljer nu att fortsätta sin verksamhet i området. Det nya avtalet innebär en förlängning med 7,5 år. - Vi är väldigt glada över att Coop väljer att stanna kvar hos oss. Det är ett fint kvitto på vårt långsiktiga samarbete och på Sol",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "contract"
+      ],
+      "relevance": "review",
+      "relevance_reason": "commercial_needs_materiality_review:contract",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "a70ac162da2e1ce2"
+    },
     {
       "ticker": "AXFO.ST",
       "company": "Axfood",
