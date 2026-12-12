@@ -1,9 +1,6 @@
 {
-  "checked_at": "2026-12-11",
-  "counts": {
-    "manual_date_preserved": 1,
-    "calendar_date_preserved": 1
-  },
+  "checked_at": "2026-12-12",
+  "counts": {},
   "missing_historical_dates": [
     {
       "ticker": "EAST.ST",
