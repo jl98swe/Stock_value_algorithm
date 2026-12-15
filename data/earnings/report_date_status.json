@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-12",
+  "checked_at": "2026-12-15",
   "counts": {},
   "missing_historical_dates": [
     {
@@ -663,9 +663,7 @@
       "report_period": "2023-Q2"
     }
   ],
-  "missing_upcoming_tickers": [
-    "SYSR.ST"
-  ],
+  "missing_upcoming_tickers": [],
   "calendar_source_conflicts": [
     {
       "ticker": "INDT.ST",
