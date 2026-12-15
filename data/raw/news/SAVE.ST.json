@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-12T09:43:59+01:00",
+  "generated_at": "2026-12-15T14:18:56+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/nordnet",
   "items": [
+    {
+      "ticker": "SAVE.ST",
+      "company": "Nordnet AB (publ)",
+      "published_at": "2026-12-14T10:00:00+01:00",
+      "title": "Nordnet acquires analytics platform Börsdata",
+      "link": "https://mfn.se/cis/a/nordnet/nordnet-acquires-analytics-platform-borsdata-afc567d8",
+      "source": "MFN",
+      "summary": "Nordnet acquires analytics platform Börsdata 2026-12-14 10:00:00 Nordnet has agreed to acquire Börsdata, the equity research and analytics platform, from Modular Finance. The acquisition strengthens Nordnet's offering of financial data and stock analysis for retail investors. Börsdata is one of the Nordic region's leading platforms for fundamental and technical stock analysis. The service collects and structures financial history, key ratios, company reports, and valuation data for all listed companies in Sweden, Norway, Denmark, and Finland - approximately 1,700 companies in total. This is complemented by data on global companies, sourced fr",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "e53103f741d12cdb"
+    },
     {
       "ticker": "SAVE.ST",
       "company": "Nordnet AB (publ)",

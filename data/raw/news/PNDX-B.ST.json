@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-12T09:43:53+01:00",
+  "generated_at": "2026-12-15T14:18:46+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/pandox",
   "items": [
+    {
+      "ticker": "PNDX-B.ST",
+      "company": "Pandox AB (publ)",
+      "published_at": "2026-12-15T12:30:00+01:00",
+      "title": "Pandox har slutfört tidigare kommunicerad avyttring av Scandic Alvik",
+      "link": "https://mfn.se/a/pandox/pandox-har-slutfort-tidigare-kommunicerad-avyttring-av-scandic-alvik",
+      "source": "MFN",
+      "summary": "Pandox har slutfört tidigare kommunicerad avyttring av Scandic Alvik 2026-12-15 12:30:00 Pandox har slutfört den tidigare kommunicerade avyttringen av Scandic Alvik i Stockholm med 330 rum i affärssegment Hyresavtal. Det sammanlagda underliggande fastighetsvärdet uppgår till 644 MSEK före avdrag för uppskjuten skatt. Hotellfastigheten genererade ett årligt driftnetto om motsvarande cirka 34 MSEK. För mer information, se pressmeddelandet från den 11 november när avyttringen offentliggjordes. FÖR MER INFORMATION Liia Nõu, vd, +46 (0) 8 506 205 50 Anneli Lindblom, CFO, +46 (0) 765 93 84 00 Anders Berg, SVP Head of Communications and IR, +46 (0) ",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "2a6a011d22884152"
+    },
     {
       "ticker": "PNDX-B.ST",
       "company": "Pandox AB (publ)",

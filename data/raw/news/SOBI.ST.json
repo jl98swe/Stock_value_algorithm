@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-12T09:44:28+01:00",
+  "generated_at": "2026-12-15T14:19:16+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/swedish-orphan-biovitrum",
   "items": [
+    {
+      "ticker": "SOBI.ST",
+      "company": "Swedish Orphan Biovitrum AB (publ)",
+      "published_at": "2026-12-13T16:45:00+01:00",
+      "title": "Swedish Orphan Biovitrum AB: Sobi utser Tolga Tanguler till ny vd och koncernchef",
+      "link": "https://mfn.se/cis/a/swedish-orphan-biovitrum/swedish-orphan-biovitrum-ab-sobi-utser-tolga-tanguler-till-ny-vd-och-koncernchef-e237077c",
+      "source": "MFN",
+      "summary": "Swedish Orphan Biovitrum AB: Sobi utser Tolga Tanguler till ny vd och koncernchef 2026-12-13 16:45:00 Med mer än 25 års erfarenhet av globalt ledarskap inom biopharma kommer Tolga Tanguler att leda Sobi i den fortsatta utvecklingen av bolagets pipeline av innovativa terapier och driva bolagets nästa tillväxtfas. Swedish Orphan Biovitrum AB (publ) (Sobi®) meddelar idag att Tolga Tanguler utsetts till vd och koncernchef. Han förväntas tillträda tjänsten omkring den 11 januari 2027. Tolga Tanguler efterträder Guido Oelkers, som varit vd och koncernchef sedan 2017. Under Tolgas ledning kommer Sobi att fortsätta fokusera på att driva utvecklingen ",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "leadership_major"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:leadership_major",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "00fef793cb3f218b"
+    },
     {
       "ticker": "SOBI.ST",
       "company": "Swedish Orphan Biovitrum AB (publ)",

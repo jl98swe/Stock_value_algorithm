@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-12T09:42:11+01:00",
+  "generated_at": "2026-12-15T14:16:39+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/bts-group",
   "items": [
+    {
+      "ticker": "BTS-B.ST",
+      "company": "BTS Group",
+      "published_at": "2026-12-14T08:00:00+01:00",
+      "title": "BTS Group expects significant increase in AI enablement and implementation revenue in Q1 2027",
+      "link": "https://mfn.se/one/a/bts-group/bts-group-expects-significant-increase-in-ai-enablement-and-implementation-revenue-in-q1-2027-da0fb95d",
+      "source": "MFN",
+      "summary": "BTS Group expects significant increase in AI enablement and implementation revenue in Q1 2027 2026-12-14 08:00:00 BTS Group AB (publ) is seeing a significant increase in order intake for its AI enablement and implementation services from a range of clients. Based on orders received, BTS expects revenue from AI enablement and implementation services to exceed 23 MUSD in the first quarter of 2027, compared with 6 MUSD in the first quarter of 2026 – an increase of more than 17 MUSD. For reference, the Group's total revenue in the first quarter of 2026 amounted to approximately 64 MUSD. In addition, BTS continues to benefit from internal AI innov",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "order"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material_commercial:order",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "66d6d4e9b5da6870"
+    },
     {
       "ticker": "BTS-B.ST",
       "company": "BTS Group",

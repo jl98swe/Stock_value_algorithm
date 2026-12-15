@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-12T09:41:49+01:00",
+  "generated_at": "2026-12-15T14:16:16+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/astrazeneca",
   "items": [
+    {
+      "ticker": "AZN.ST",
+      "company": "AstraZeneca",
+      "published_at": "2026-12-15T08:06:45+01:00",
+      "title": "AstraZeneca to acquire Rhythm Pharmaceuticals, expanding its rare disease platform to rare obesity",
+      "link": "https://mfn.se/cis/a/astrazeneca/astrazeneca-to-acquire-rhythm-pharmaceuticals-expanding-its-rare-disease-platform-to-rare-obesity-5d0061b5",
+      "source": "MFN",
+      "summary": "AstraZeneca to acquire Rhythm Pharmaceuticals, expanding its rare disease platform to rare obesity 2026-12-15 08:06:45 AstraZeneca will pay approximately $10.1 billion in cash upfront and a contingent value right (CVR) entitling holders to a potential payment of approximately $ 1.1 billion Rhythm has pioneered in MC4R pathway diseases that cause rare obesity and is advancing additional next-generation agonists offering potential expansion across existing and new indications in the neuroendocrine field Acquisition adds sustainable, multi-billion dollar revenue opportunity, powered by Alexion, AstraZeneca Rare Disease's global reach AstraZeneca",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "bfa99d1606044b87"
+    },
     {
       "ticker": "AZN.ST",
       "company": "AstraZeneca",

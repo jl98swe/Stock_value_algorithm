@@ -1,6 +1,29 @@
 {
-  "generated_at": "2026-12-12T09:41:43+01:00",
+  "generated_at": "2026-12-15T14:16:06+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/atrium-ljungberg",
-  "items": []
+  "items": [
+    {
+      "ticker": "ATRLJ-B.ST",
+      "company": "Atrium Ljungberg",
+      "published_at": "2026-12-15T07:30:00+01:00",
+      "title": "Atrium Ljungberg sells residential development rights in Sickla to Besqab",
+      "link": "https://mfn.se/a/atrium-ljungberg/atrium-ljungberg-sells-residential-development-rights-in-sickla-to-besqab",
+      "source": "MFN",
+      "summary": "Atrium Ljungberg sells residential development rights in Sickla to Besqab 2026-12-15 07:30:00 Atrium Ljungberg has signed an agreement to sell residential development rights at Nobelberget in Sickla to Besqab AB. The transaction comprises approximately 4,900 sq m of light gross floor area (GFA). The sale marks the first step in the company's new strategic direction, under which residential development rights will be sold to other developers to increase its focus on commercial property development. – We have an extensive investment portfolio and see significant opportunities in our core business of developing properties for long-term ownership",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "contract"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material_commercial:contract",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "79e01b18d20734ff"
+    }
+  ]
 }
