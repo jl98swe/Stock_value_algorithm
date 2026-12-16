@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-15T14:16:47+01:00",
+  "generated_at": "2026-12-16T08:59:01+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/cibus-real-estate",
   "items": [
+    {
+      "ticker": "CIBUS.ST",
+      "company": "Cibus Real Estate",
+      "published_at": "2026-12-16T07:30:00+01:00",
+      "title": "Cibus förvärvar tre fastigheter för 9,6 MEUR i Norge och Belgien",
+      "link": "https://mfn.se/beq/a/cibus-real-estate/cibus-forvarvar-tre-fastigheter-for-9-6-meur-i-norge-och-belgien-0d3538f5",
+      "source": "MFN",
+      "summary": "Cibus förvärvar tre fastigheter för 9,6 MEUR i Norge och Belgien 2026-12-16 07:30:00 Cibus Real Estate AB (publ) (\"Cibus\") har i två separata transaktioner förvärvat två fastigheter i Norge och en fastighet i Belgien. Investeringen uppgår till 9,6 MEUR och den årliga hyresintäkten är 0,7 MEUR. Fastigheterna, som har en total uthyrningsbar yta om 4 853 kvm, är fullt uthyrda till dagligvaruaktörerna Rema 1000 i Norge samt Delhaize i Belgien. Genomsnittlig återstående kontraktslängd är 10,4 år. Ett tillträde genomfördes den 15 december och ett genomförs den 17 december. De norska fastigheterna ligger i Porsgrunn, sydväst om Oslo, och i Bardu i N",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "49e266aeedfc1919"
+    },
     {
       "ticker": "CIBUS.ST",
       "company": "Cibus Real Estate",

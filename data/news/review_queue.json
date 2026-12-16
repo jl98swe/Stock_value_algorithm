@@ -1,7 +1,51 @@
 {
-  "generated_at": "2026-12-15T14:19:49+01:00",
+  "generated_at": "2026-12-16T09:01:54+01:00",
   "description": "Osäkra MFN-poster som inte visas automatiskt som N.",
   "items": [
+    {
+      "ticker": "PEAB-B.ST",
+      "company": "Peab AB (publ)",
+      "published_at": "2026-12-16T08:00:00+01:00",
+      "title": "Peab bygger ut Lillevik reningsverk",
+      "link": "https://mfn.se/cis/a/peab/peab-bygger-ut-lillevik-reningsverk-fc68a92a",
+      "source": "MFN",
+      "summary": "Peab bygger ut Lillevik reningsverk 2026-12-16 08:00:00 Peab har fått uppdraget att bygga ut Lillevik reningsverk i Larvik. Beställare är Larviks kommun och kontraktssumman uppgår till 210 miljoner norska kronor, vilket motsvarar 220 miljoner svenska kronor. Uppdraget omfattar en cirka 2 400 kvadratmeter stor utbyggnad som ska inrymma flera nya reningsprocesser. Projektet inkluderar även grundläggningsarbeten, tekniska installationer, nya vägar samt utveckling av utemiljöer. Reningsverket byggs ut för att möta skärpta reningskrav och framtida kapacitetsbehov. Arbetet kommer att genomföras medan den befintliga anläggningen är i drift. - Det hä",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "7acedef2b60de444"
+    },
+    {
+      "ticker": "EQT.ST",
+      "company": "EQT",
+      "published_at": "2026-12-16T07:30:00+01:00",
+      "title": "EQT broadens access to some of Europe's most innovative tech companies for individual investors, with new vehicle investing alongside Scaleup Europe Fund",
+      "link": "https://mfn.se/cis/a/eqt/eqt-broadens-access-to-some-of-europes-most-innovative-tech-companies-for-individual-investors-with-new-vehicle-investing-alongside-scaleup-europe-fund-f641dff5",
+      "source": "MFN",
+      "summary": "EQT broadens access to some of Europe's most innovative tech companies for individual investors, with new vehicle investing alongside Scaleup Europe Fund 2026-12-16 07:30:00 \"SEF ELTIF\" will invest alongside the EQT-managed Scaleup Europe Fund, initiated by the EU Commission and leading European institutional investors The launch marks another step in mobilising European capital to help close the region's funding gap, allowing eligible individual investors to participate in backing homegrown companies within DeepTech, AI Applications and Life Sciences, to scale globally To date, the Scaleup Europe Fund has backed nine companies; ICEYE, Lovabl",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "b7cdd7211b99a12b"
+    },
     {
       "ticker": "ALLEI.ST",
       "company": "Alleima",

@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-15T14:16:41+01:00",
+  "generated_at": "2026-12-16T08:58:54+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/castellum",
   "items": [
+    {
+      "ticker": "CAST.ST",
+      "company": "Castellum",
+      "published_at": "2026-12-16T07:30:00+01:00",
+      "title": "Castellum säljer fastigheter för 2 297 mkr",
+      "link": "https://mfn.se/a/castellum/castellum-saljer-fastigheter-for-2-297-mkr",
+      "source": "MFN",
+      "summary": "Castellum säljer fastigheter för 2 297 mkr 2026-12-16 07:30:00 Castellum har genom fyra separata transaktioner tecknat avtal om att avyttra totalt nio fastigheter i Stockholm, Köpenhamn och Jönköping till ett sammanlagt underliggande fastighetsvärde om 2 297 mkr. Försäljningarna omfattar en kontors- och hotellfastighet i Hagastaden, Stockholm med Convendum och Blique by Nobis som hyresgäster, mark för planerad bostadsutveckling i Veddesta, Järfälla kommun, handelsfastigheter i Jönköping samt kontorsfastigheter i Brøndby, Glostrup och Søborg i Köpenhamnsområdet. Fastigheternas totala uthyrningsbara area uppgår till cirka 85 400 kvm. Per den 30",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "cfd914d02d049a6e"
+    },
     {
       "ticker": "CAST.ST",
       "company": "Castellum",

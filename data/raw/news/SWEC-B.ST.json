@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-15T14:19:19+01:00",
+  "generated_at": "2026-12-16T09:01:25+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/sweco",
   "items": [
+    {
+      "ticker": "SWEC-B.ST",
+      "company": "Sweco AB (publ)",
+      "published_at": "2026-12-16T08:30:00+01:00",
+      "title": "SWECO: Sweco förvärvar finskt konsultföretag inom den byggda miljön",
+      "link": "https://mfn.se/cis/a/sweco/sweco-sweco-forvarvar-finskt-konsultforetag-inom-den-byggda-miljon-79f14827",
+      "source": "MFN",
+      "summary": "SWECO: Sweco förvärvar finskt konsultföretag inom den byggda miljön 2026-12-16 08:30:00 Sweco har tecknat avtal om att förvärva FCG Rakennettu Ympäristö Oy, ett planerings- och konsultföretag med cirka 300 anställda på 15 orter runtom i Finland. Förvärvet kommer att stärka Swecos ställning i Finland inom områdena energi och infrastruktur, stads- och regionplanering, miljö och vatten samt den byggda miljön i stort. FCG Rakennettu Ympäristö Oy, ett dotterföretag till Finnish Consulting Group FCG , tillhandahåller experttjänster inom markanvändning och miljö, infrastruktur och byggande. Förvärvet omfattar GeoPro Consulting Oy, ett helägt dotterf",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "4434cf51161f6824"
+    },
     {
       "ticker": "SWEC-B.ST",
       "company": "Sweco AB (publ)",

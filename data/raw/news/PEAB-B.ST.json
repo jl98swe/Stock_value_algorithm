@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-15T14:18:38+01:00",
+  "generated_at": "2026-12-16T09:00:50+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/peab",
   "items": [
+    {
+      "ticker": "PEAB-B.ST",
+      "company": "Peab AB (publ)",
+      "published_at": "2026-12-16T08:00:00+01:00",
+      "title": "Peab expands the Lillevik Wastewater Treatment Plant",
+      "link": "https://mfn.se/cis/a/peab/peab-expands-the-lillevik-wastewater-treatment-plant-7c8e0492",
+      "source": "MFN",
+      "summary": "Peab expands the Lillevik Wastewater Treatment Plant 2026-12-16 08:00:00 Peab has been commissioned to expand the Lillevik Wastewater Treatment Plant in Larvik. The customer is Larvik Municipality and the contract is worth NOK 210 million, which corresponds to SEK 220 million. The project comprises an approximately 2,400 m2 expansion that will contain several new treatment processes. The project also includes foundation work, technical installations, new roads and developing outdoor environments. The plant is being expanded to meet stricter treatment requirements and future capacity needs. The work will be carried out while the plant continue",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "contract"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material_commercial:contract",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "1e85487992affe3c"
+    },
     {
       "ticker": "PEAB-B.ST",
       "company": "Peab AB (publ)",
