@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-16T09:00:53+01:00",
+  "generated_at": "2026-12-17T00:26:12+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/pandox",
   "items": [
+    {
+      "ticker": "PNDX-B.ST",
+      "company": "Pandox AB (publ)",
+      "published_at": "2026-12-16T15:00:00+01:00",
+      "title": "Pandox avyttrar hotellfastighet i Oslo för 675 MNOK",
+      "link": "https://mfn.se/a/pandox/pandox-avyttrar-hotellfastighet-i-oslo-for-675-mnok",
+      "source": "MFN",
+      "summary": "Pandox avyttrar hotellfastighet i Oslo för 675 MNOK 2026-12-16 15:00:00 Pandox har ingått avtal om att avyttra Scandic Solli i Oslo till Storebrand Livsforsikring. Hotellfastigheten har 226 rum och ingår i affärssegmentet Hyresavtal. Köpeskillingen baseras på ett underliggande fastighetsvärde om 675 MNOK före uppskjuten skatt, vilket är högre än bokfört värde både per 30 september 2025 och per 30 september 2026. Frånträde förväntas ske i december 2026. ”Vi har genom ett målmedvetet aktivt ägande skapat betydande värden i fastigheten. Nu tar en ny långsiktig ägare vid. För oss frigör affären kapital som kan användas till att sänka skuldsättnin",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "5a0e7bbdd749a5b0"
+    },
     {
       "ticker": "PNDX-B.ST",
       "company": "Pandox AB (publ)",

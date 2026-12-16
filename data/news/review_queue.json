@@ -1,7 +1,29 @@
 {
-  "generated_at": "2026-12-16T09:01:54+01:00",
+  "generated_at": "2026-12-17T00:27:06+01:00",
   "description": "Osäkra MFN-poster som inte visas automatiskt som N.",
   "items": [
+    {
+      "ticker": "ATT.ST",
+      "company": "Attendo",
+      "published_at": "2026-12-16T11:00:00+01:00",
+      "title": "Attendo advances to Nasdaq Stockholm’s Large Cap segment",
+      "link": "https://mfn.se/a/attendo/attendo-advances-to-nasdaq-stockholms-large-cap-segment",
+      "source": "MFN",
+      "summary": "Attendo advances to Nasdaq Stockholm’s Large Cap segment 2026-12-16 11:00:00 Attendo AB (publ) will move from the Mid Cap to the Large Cap segment on Nasdaq Stockholm following Nasdaq’s annual review of the Nordic market capitalization segments. The change will take effect on 4 January 2027. Since its listing in November 2015, Attendo has strengthened its position as the leading care provider in the Nordic region. The company continues to develop its operations with a focus on quality, profitability and long-term sustainable growth. “The move to Large Cap reflects the strong progress Attendo has made over the past few years and the trust plac",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "b5b4f4421c2c59a9"
+    },
     {
       "ticker": "PEAB-B.ST",
       "company": "Peab AB (publ)",
