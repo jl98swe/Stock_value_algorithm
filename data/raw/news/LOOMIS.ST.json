@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-17T00:25:45+01:00",
+  "generated_at": "2026-12-17T22:08:35+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/loomis",
   "items": [
+    {
+      "ticker": "LOOMIS.ST",
+      "company": "Loomis AB (publ)",
+      "published_at": "2026-12-17T14:30:00+01:00",
+      "title": "Loomis AB: Loomis stärker erbjudandet inom automatiserade tjänster genom förvärv i Spanien",
+      "link": "https://mfn.se/cis/a/loomis/loomis-ab-loomis-starker-erbjudandet-inom-automatiserade-tjanster-genom-forvarv-i-spanien-cdb9546e",
+      "source": "MFN",
+      "summary": "Loomis AB: Loomis stärker erbjudandet inom automatiserade tjänster genom förvärv i Spanien 2026-12-17 14:30:00 Loomis har ingått ett avtal om att förvärva Agetic Soluciones och Bigmatic Servicios från ISM Consulting Group. Förvärven stärker Loomis erbjudande inom Automated Solutions i Spanien genom att utöka den tekniska servicekapaciteten för uttagsautomater, kontanthanteringsutrustning och IT-infrastruktur. Det initiala sammanlagda företagsvärdet uppgår till 12,6 MEUR på kassa- och skuldfri basis, med tillägg för en eventuell tilläggsköpeskilling. Agrupación Gestora Entornos Tecnologías Informatica Comunicaciones, S.L.U (\"Agetic Soluciones\"",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "de28db7916e6b316"
+    },
     {
       "ticker": "LOOMIS.ST",
       "company": "Loomis AB (publ)",

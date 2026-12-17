@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-17T00:25:23+01:00",
+  "generated_at": "2026-12-17T22:08:11+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/hexatronic-group",
   "items": [
+    {
+      "ticker": "HTRO.ST",
+      "company": "Hexatronic Group AB (publ)",
+      "published_at": "2026-12-17T15:00:00+01:00",
+      "title": "Hexatronic förstärker koncernledningen",
+      "link": "https://mfn.se/a/hexatronic-group/hexatronic-forstarker-koncernledningen",
+      "source": "MFN",
+      "summary": "Hexatronic förstärker koncernledningen 2026-12-17 15:00:00 Hexatronic Group AB (publ) har utsett Christian Johansson till tillförordnad CFO för koncernen och Oscar Wärme till permanent President för affärsområdet Data Center, som han lett på tillförordnad basis sedan augusti 2026. Axel Lindberg utses samtidigt till Chief Corporate Development Officer, en ny roll i koncernledningen, med ansvar för förvärv och affärsutveckling. Christian Johansson efterträder Pernilla Lindén, som sedan den 1 november 2026 leder affärsområdet Fiber Solutions. Samtliga utnämningar träder i kraft den 1 januari 2027. ”Christian tillför lång erfarenhet som CFO i int",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "3d21172ff2ea25d8"
+    },
     {
       "ticker": "HTRO.ST",
       "company": "Hexatronic Group AB (publ)",

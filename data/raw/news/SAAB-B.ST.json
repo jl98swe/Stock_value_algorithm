@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-17T00:26:16+01:00",
+  "generated_at": "2026-12-17T22:09:10+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/saab",
   "items": [
+    {
+      "ticker": "SAAB-B.ST",
+      "company": "Saab AB (publ)",
+      "published_at": "2026-12-17T14:00:00+01:00",
+      "title": "Saab to provide short-range air defence capability to Moldova",
+      "link": "https://mfn.se/cis/a/saab/saab-to-provide-short-range-air-defence-capability-to-moldova-d067ed0d",
+      "source": "MFN",
+      "summary": "Saab to provide short-range air defence capability to Moldova 2026-12-17 14:00:00 Saab has signed a contract with the Estonian Centre for Defence Investments for the supply of short-range air defence systems to the Republic of Moldova. The order value is approximately SEK 300 million with deliveries over the coming years. The procurement is financed through the European Peace Facility, an EU instrument supporting international security and stability. The agreement will contribute to strengthening Moldova's air defence capabilities and ability to protect its airspace against airborne threats. The procurement is managed by the Estonian Centre f",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "order"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material_commercial:order",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "bbceb90dae54cf23"
+    },
     {
       "ticker": "SAAB-B.ST",
       "company": "Saab AB (publ)",

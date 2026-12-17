@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-17T00:25:53+01:00",
+  "generated_at": "2026-12-17T22:08:45+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/mycronic",
   "items": [
+    {
+      "ticker": "MYCR.ST",
+      "company": "Mycronic AB (publ)",
+      "published_at": "2026-12-17T08:00:00+01:00",
+      "title": "Mycronic receives second order for a Prexision 8000 Evo",
+      "link": "https://mfn.se/a/mycronic/mycronic-receives-second-order-for-a-prexision-8000-evo",
+      "source": "MFN",
+      "summary": "Mycronic receives second order for a Prexision 8000 Evo 2026-12-17 08:00:00 Mycronic AB (publ) has received the second order for a Prexision 8000 Evo from an existing customer in Asia. The order value is in the range of USD 48-52 million. Delivery of the system is planned for the second quarter of 2028. Prexision 8000 Evo is Mycronic’s most advanced mask writer for displays. The system improves the resolution and critical image quality specifications, compared to its predecessor, Prexision 800 Evo, while maintaining writing speed. “This order, together with the positive feedback we have received since the first Prexision 8000 Evo went into pr",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "order"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material_commercial:order",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "41595480d4acf66e"
+    },
     {
       "ticker": "MYCR.ST",
       "company": "Mycronic AB (publ)",

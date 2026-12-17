@@ -1,7 +1,161 @@
 {
-  "generated_at": "2026-12-17T00:27:06+01:00",
+  "generated_at": "2026-12-17T22:10:07+01:00",
   "description": "Osäkra MFN-poster som inte visas automatiskt som N.",
   "items": [
+    {
+      "ticker": "BAHN-B.ST",
+      "company": "Bahnhof",
+      "published_at": "2026-12-17T15:15:00+01:00",
+      "title": "Nasdaq har beslutat om avnotering av Bahnhof AB (publ) och sista dagen för handel i Bahnhofs B-aktie blir den 30 december 2026",
+      "link": "https://mfn.se/cis/a/bahnhof/nasdaq-har-beslutat-om-avnotering-av-bahnhof-ab-publ-och-sista-dagen-for-handel-i-bahnhofs-b-aktie-blir-den-30-december-2026-21b2fbb3",
+      "source": "MFN",
+      "summary": "Nasdaq har beslutat om avnotering av Bahnhof AB (publ) och sista dagen för handel i Bahnhofs B-aktie blir den 30 december 2026 2026-12-17 15:15:00 Den 6 november 2026 offentliggjorde Telenor Sverige AB (\" Telenor \") ett ovillkorat budpliktserbjudande till aktieägarna i Bahnhof AB (publ) (\" Bahnhof \" respektive \" Erbjudandet \"). Den 8 december 2026 offentliggjorde Telenor att Erbjudandet hade accepterats i sådan utsträckning att Telenor kommer bli ägare till cirka 95,8 procent av det totala antalet aktier och cirka 98,8 procent av det totala antalet röster i Bahnhof vid redovisning av likvid enligt Erbjudandet. Telenor meddelade även att Telen",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "244d079d280a9047"
+    },
+    {
+      "ticker": "HTRO.ST",
+      "company": "Hexatronic Group AB (publ)",
+      "published_at": "2026-12-17T15:00:00+01:00",
+      "title": "Hexatronic strengthens Group Management",
+      "link": "https://mfn.se/a/hexatronic-group/hexatronic-strengthens-group-management",
+      "source": "MFN",
+      "summary": "Hexatronic strengthens Group Management 2026-12-17 15:00:00 Hexatronic Group AB (publ) has appointed Christian Johansson as interim Group CFO and Oscar Wärme as permanent President of the Data Center business area, which he has led on an interim basis since August 2026. Axel Lindberg has also been appointed Chief Corporate Development Officer, a new role within Group Management, with responsibility for acquisitions and business development. Christian Johansson succeeds Pernilla Lindén, who has been leading the Fiber Solutions business area since 1 November 2026. All appointments will take effect on 1 January 2027. \"Christian brings extensive ",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "2bb993597c54527f"
+    },
+    {
+      "ticker": "SAAB-B.ST",
+      "company": "Saab AB (publ)",
+      "published_at": "2026-12-17T14:00:00+01:00",
+      "title": "Saab får order på korträckviddigt luftvärn till Moldavien",
+      "link": "https://mfn.se/cis/a/saab/saab-far-order-pa-kortrackviddigt-luftvarn-till-moldavien-2366725d",
+      "source": "MFN",
+      "summary": "Saab får order på korträckviddigt luftvärn till Moldavien 2026-12-17 14:00:00 Saab har tecknat avtal med Estlands myndighet för försvarsinvesteringar om leverans av korträckviddig luftvärnsförmåga till Moldavien. Ordervärdet är cirka 300 miljoner kronor och leveranserna kommer att ske under de kommande åren. Anskaffningen finansieras genom den europeiska fredsfaciliteten (EPF), en EU-finansierad fond med syftet att stärka internationell säkerhet och stabilitet. Leveranserna kommer att stärka Moldaviens luftvärnsförmåga och landets förmåga att skydda sitt luftrum mot hot från luften. Anskaffningen sker genom den estländska myndigheten för förs",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "order"
+      ],
+      "relevance": "review",
+      "relevance_reason": "commercial_needs_materiality_review:order",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "0df603471b51672b"
+    },
+    {
+      "ticker": "SAVE.ST",
+      "company": "Nordnet AB (publ)",
+      "published_at": "2026-12-17T10:00:00+01:00",
+      "title": "Nordnet først i Norden med å gjøre autonom aksjehandel mulig via AI - åpner betatest for kunder",
+      "link": "https://mfn.se/cis/a/nordnet/nordnet-forst-i-norden-med-a-gjore-autonom-aksjehandel-mulig-via-ai-apner-betatest-for-kunder-d0057e9e",
+      "source": "MFN",
+      "summary": "Nordnet først i Norden med å gjøre autonom aksjehandel mulig via AI - åpner betatest for kunder 2026-12-17 10:00:00 Nå kan Nordnet-kunder handle aksjer direkte via AI. Nordnet lanserer i dag betaversjonen av Nordnet MCP (Model Context Protocol), som lar kundene koble Claude, ChatGPT eller andre AI-tjenester til Nordnet-kontoen, se beholdningen og legge inn ordrer, enten med egen godkjenning eller helt autonomt. Nordnet er først i Norden. En mindre gruppe kunder får teste først, før lansering for alle tidlig neste år. Mange private investorer bruker allerede AI i hverdagen, for eksempel til å sette seg inn i selskaper eller få oversikt over sp",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "9fd6ae0b5f3e3e74"
+    },
+    {
+      "ticker": "ABB.ST",
+      "company": "ABB",
+      "published_at": "2026-12-17T08:00:11+01:00",
+      "title": "Forskning om att omvandla koldioxid belönas med stort ABB-stipendium",
+      "link": "https://mfn.se/cis/a/abb/forskning-om-att-omvandla-koldioxid-belonas-med-stort-abb-stipendium-ae939de6",
+      "source": "MFN",
+      "summary": "Forskning om att omvandla koldioxid belönas med stort ABB-stipendium 2026-12-17 08:00:11 Yuguo Zhao, doktorand vid Linköpings universitet, tilldelas Gunnar Engströms ABB-stipendium 2026 Forskningen undersöker hur infångad koldioxid via katalysatorer kan omvandlas till användbara kemiska råvaror med hjälp av elektricitet Stipendiet på 200 000 kronor ska bland annat bidra till att ta forskningen från fundamentala studier till mer industriellt relevanta förhållanden Yuguo Zhao, doktorand i materialvetenskap vid Linköpings universitet, tilldelas Gunnar Engströms ABB-stipendium 2026 för sin forskning om elektrokemisk omvandling av koldioxid. Med h",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "47a9401c761e58fd"
+    },
+    {
+      "ticker": "PLAZ-B.ST",
+      "company": "Platzer Fastigheter Holding AB (publ)",
+      "published_at": "2026-12-17T08:00:00+01:00",
+      "title": "Platzer Fastigheter Holding AB (publ): Platzer får positivt planbesked för utveckling av Medicinareberget",
+      "link": "https://mfn.se/cis/a/platzer-fastigheter-holding/platzer-fastigheter-holding-ab-publ-platzer-far-positivt-planbesked-for-utveckling-av-medicinareberget-7c9e69fb",
+      "source": "MFN",
+      "summary": "Platzer Fastigheter Holding AB (publ): Platzer får positivt planbesked för utveckling av Medicinareberget 2026-12-17 08:00:00 Göteborgs Stad har gett positivt planbesked för Platzers fastigheter på Medicinareberget vid Sahlgrenska Universitetssjukhuset. Beskedet möjliggör fortsatt planering för utveckling av Odontologen, Hälsovetarbacken och Biotech Center, med bredare användningsmöjligheter och en utökad byggrätt för Odontologen om cirka 21 000 kvm BTA som målsättning. Ambitionen är att stärka Göteborgs position inom life science och bidra till en mer levande och integrerad stadsdel. Med utvecklingen av Sahlgrenska Life och Campus Medicinare",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "f9ffb84235c5be55"
+    },
+    {
+      "ticker": "MYCR.ST",
+      "company": "Mycronic AB (publ)",
+      "published_at": "2026-12-17T08:00:00+01:00",
+      "title": "Mycronic erhåller andra ordern på en Prexision 8000 Evo",
+      "link": "https://mfn.se/a/mycronic/mycronic-erhaller-andra-ordern-pa-en-prexision-8000-evo",
+      "source": "MFN",
+      "summary": "Mycronic erhåller andra ordern på en Prexision 8000 Evo 2026-12-17 08:00:00 Mycronic AB (publ) har erhållit den andra ordern på en Prexision 8000 Evo från en befintlig kund i Asien. Ordervärdet ligger i intervallet 48-52 MUSD. Systemet är planerat att levereras under det andra kvartalet 2028. Prexision 8000 Evo är Mycronics mest avancerade maskritare för bildskärmar. Systemet har bättre upplösning och kritiska kvalitetsspecifikationer jämfört med föregångaren Prexision 800 Evo, med bibehållen rithastighet. ”Denna order, tillsammans med den positiva respons vi har fått sedan den första Prexision 8000 Evo togs i produktion, understryker den väx",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "order"
+      ],
+      "relevance": "review",
+      "relevance_reason": "commercial_needs_materiality_review:order",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "8c69634a625ac36a"
+    },
     {
       "ticker": "ATT.ST",
       "company": "Attendo",
