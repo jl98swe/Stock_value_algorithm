@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-17T22:09:07+01:00",
+  "generated_at": "2026-12-18T22:06:02+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/rejlers",
   "items": [
+    {
+      "ticker": "REJL-B.ST",
+      "company": "Rejlers AB (publ)",
+      "published_at": "2026-12-18T08:00:00+01:00",
+      "title": "Multiconsult och Rejlers går vidare med fusionen efter att samtliga erforderliga godkännanden har erhållits, inklusive villkorat godkännande från Euronext Oslo Børs",
+      "link": "https://mfn.se/cis/a/rejlers/multiconsult-och-rejlers-gar-vidare-med-fusionen-efter-att-samtliga-erforderliga-godkannanden-har-erhallits-inklusive-villkorat-godkannande-fran-euronext-oslo-bors-9116e180",
+      "source": "MFN",
+      "summary": "Multiconsult och Rejlers går vidare med fusionen efter att samtliga erforderliga godkännanden har erhållits, inklusive villkorat godkännande från Euronext Oslo Børs 2026-12-18 08:00:00 Samtliga erforderliga godkännanden för den gränsöverskridande fusionen mellan Rejlers AB (publ) (\" Rejlers \") och Multiconsult ASA (\" Multiconsult \") (\" Fusionen \"), som offentliggjordes den 7 september 2026 och godkändes av respektive bolags extra bolagsstämma den 19 oktober 2026, har erhållits. Euronext Oslo Børs har lämnat villkorat godkännande av sekundärnoteringen av det Sammanslagna Bolagets (såsom definierat nedan) aktier av serie B på Euronext Oslo Børs",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "regulatory"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:regulatory",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "1a9167e6d6eb7dc6"
+    },
     {
       "ticker": "REJL-B.ST",
       "company": "Rejlers AB (publ)",

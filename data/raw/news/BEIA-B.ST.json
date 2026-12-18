@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-17T22:06:47+01:00",
+  "generated_at": "2026-12-18T22:03:48+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/beijer-alma",
   "items": [
+    {
+      "ticker": "BEIA-B.ST",
+      "company": "Beijer Alma",
+      "published_at": "2026-12-18T08:15:00+01:00",
+      "title": "Beijer Alma förvärvar Hindle Gears",
+      "link": "https://mfn.se/a/beijer-alma/beijer-alma-forvarvar-hindle-gears",
+      "source": "MFN",
+      "summary": "Beijer Alma förvärvar Hindle Gears 2026-12-18 08:15:00 Beijer Alma har tecknat avtal om att förvärva 100 procent av aktierna i Hindle Gears Holdings Limited och Techmotion Limited jämte dotterbolag (”Hindle Gears”). Hindle Gears är en brittisk tillverkare av växlar och relaterade komponenter. Bolaget kommer efter förvärvet att ingå i Beijer Components. Hindle Gears är en ledande brittisk tillverkare av växlar, kugghjul, axlar, växellådor och relaterade komponenter. Bolaget är beläget i Bradford, Storbritannien, samt har även en produktionsanläggning i Yantai, Kina. Hindle Gears har 157 anställda omsätter cirka 18 MGBP med god lönsamhet. För y",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "f7b353cbad3cbde3"
+    },
     {
       "ticker": "BEIA-B.ST",
       "company": "Beijer Alma",

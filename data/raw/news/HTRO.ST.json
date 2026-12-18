@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-17T22:08:11+01:00",
+  "generated_at": "2026-12-18T22:05:07+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/hexatronic-group",
   "items": [
+    {
+      "ticker": "HTRO.ST",
+      "company": "Hexatronic Group AB (publ)",
+      "published_at": "2026-12-18T17:31:00+01:00",
+      "title": "Hexatronic slutför förvärvet av NE Electrical Limited",
+      "link": "https://mfn.se/a/hexatronic-group/hexatronic-slutfor-forvarvet-av-ne-electrical-limited",
+      "source": "MFN",
+      "summary": "Hexatronic slutför förvärvet av NE Electrical Limited 2026-12-18 17:31:00 Hexatronic Group AB (publ) har genom sitt dotterbolag Impact Data Solutions Limited (”IDS”) slutfört förvärvet av NE Electrical Limited (”NE Electrical”) i Storbritannien. Genom förvärvet breddar IDS sitt erbjudande inom datacenters white space-miljöer med elinstallationstjänster, som kompletterar bolagets kärnverksamhet inom ICT-tjänster. NE Electrical kommer att ingå i affärsområdet Data Center. ”Förvärvet av NE Electrical är ett naturligt steg i att bredda vårt erbjudande inom datacenter. Genom att kombinera IDS kompetens inom ICT-infrastruktur med NE Electricals exp",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "f9258650a226f74c"
+    },
     {
       "ticker": "HTRO.ST",
       "company": "Hexatronic Group AB (publ)",

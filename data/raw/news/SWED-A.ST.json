@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-17T22:09:41+01:00",
+  "generated_at": "2026-12-18T22:06:38+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/swedbank",
   "items": [
+    {
+      "ticker": "SWED-A.ST",
+      "company": "Swedbank AB (publ)",
+      "published_at": "2026-12-18T08:00:00+01:00",
+      "title": "Swedbank ingår riskdelningsavtal med EIB-gruppen",
+      "link": "https://mfn.se/cis/a/swedbank/swedbank-ingar-riskdelningsavtal-med-eib-gruppen-ed502d57",
+      "source": "MFN",
+      "summary": "Swedbank ingår riskdelningsavtal med EIB-gruppen 2026-12-18 08:00:00 Swedbank har tecknat ett avtal om betydande risköverföring (Significant Risk Transfer, SRT) med Europeiska investeringsbanksgruppen. Överenskommelsen omfattar en portfölj av befintliga lån på nära 800 miljoner euro i Estland, Lettland och Litauen. Som en del av överenskommelsen kan Swedbank under tre år låna ut nära 1 miljard euro på förmånliga villkor till små och medelstora företag samt till projekt som bidrar till energieffektivisering och renovering av flerbostadshus i Baltikum. - Överenskommelsen stärker vår förmåga att stödja kunder i hela Baltikum och bidra till regio",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "contract"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material_commercial:contract",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "c4bcd1eb2574d4b2"
+    },
     {
       "ticker": "SWED-A.ST",
       "company": "Swedbank AB (publ)",

@@ -1,6 +1,29 @@
 {
-  "generated_at": "2026-12-17T22:09:03+01:00",
+  "generated_at": "2026-12-18T22:05:55+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/platzer-fastigheter-holding",
-  "items": []
+  "items": [
+    {
+      "ticker": "PLAZ-B.ST",
+      "company": "Platzer Fastigheter Holding AB (publ)",
+      "published_at": "2026-12-18T08:00:00+01:00",
+      "title": "Platzer Fastigheter Holding AB (publ): Samtliga villkor uppfyllda för Platzers kombinationsaffär med Göteborgs Hamn",
+      "link": "https://mfn.se/cis/a/platzer-fastigheter-holding/platzer-fastigheter-holding-ab-publ-samtliga-villkor-uppfyllda-for-platzers-kombinationsaffar-med-goteborgs-hamn-7690eac4",
+      "source": "MFN",
+      "summary": "Platzer Fastigheter Holding AB (publ): Samtliga villkor uppfyllda för Platzers kombinationsaffär med Göteborgs Hamn 2026-12-18 08:00:00 Göteborgs kommunfullmäktige har godkänt den kombinationsaffär mellan Platzer och Göteborgs Hamn som offentliggjordes den 31 mars 2026. Därmed är samtliga villkor uppfyllda. I affären avyttrar Platzer 61 000 kvm kontor samt mark- och vattenområden i Arendal till Göteborgs Hamn och förvärvar samtidigt en fullt uthyrd logistikbyggnad om 24 000 kvm. Tillträde och frånträde beräknas ske den 1 februari 2027. - Affären är positiv för båda parter. Den möjliggör Göteborgs Hamns framtida utveckling i direkt anslutning ",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "d74c7da62a8ec8a2"
+    }
+  ]
 }

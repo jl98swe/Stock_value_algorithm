@@ -1,7 +1,161 @@
 {
-  "generated_at": "2026-12-17T22:10:07+01:00",
+  "generated_at": "2026-12-18T22:07:02+01:00",
   "description": "Osäkra MFN-poster som inte visas automatiskt som N.",
   "items": [
+    {
+      "ticker": "SINT.ST",
+      "company": "SinterCast AB (publ)",
+      "published_at": "2026-12-18T17:27:00+01:00",
+      "title": "SinterCast offentliggör utfallet i de riktade emissionerna till Daimler Truck AG Dr Michael Salmens tillträde som styrelseledamot",
+      "link": "https://mfn.se/a/sintercast/sintercast-offentliggor-utfallet-i-de-riktade-emissionerna-till-daimler-truck-ag-dr-michael-salmens-tilltrade-som-styrelseledamot",
+      "source": "MFN",
+      "summary": "SinterCast offentliggör utfallet i de riktade emissionerna till Daimler Truck AG Dr Michael Salmens tillträde som styrelseledamot 2026-12-18 17:27:00 Pressmeddelande För omedelbar distribution [Stockholm, 18 december 2026] – SinterCast Aktiebolag, organisationsnummer 556233-6494 (”SinterCast” eller ”Bolaget”), meddelar idag att Daimler Truck AG har tecknat och tilldelats samtliga 785 300 stamaktier och 461 912 teckningsoptioner av serie TO1 i de riktade emissionerna. Emissionerna beslutades av styrelsen den 24 november 2026 och godkändes av den extra bolagsstämman den 18 december 2026. Aktierna har tecknats till en teckningskurs om 101,53 kro",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "ce909aa8e5daf805"
+    },
+    {
+      "ticker": "SINT.ST",
+      "company": "SinterCast AB (publ)",
+      "published_at": "2026-12-18T10:35:00+01:00",
+      "title": "SinterCast extra bolagsstämma",
+      "link": "https://mfn.se/a/sintercast/sintercast-extra-bolagsstamma-2022",
+      "source": "MFN",
+      "summary": "SinterCast extra bolagsstämma 2026-12-18 10:35:00 Pressmeddelande För omedelbar distribution [Stockholm, 18 december 2026] – SinterCast Aktiebolag höll under fredagen den 18 december 2026 extra bolagsstämma. Nedan följer en sammanfattning av de beslut som fattades. Besluten fattades i enlighet med i kallelsen framlagda förslag. Riktade emissioner av aktier och teckningsoptioner Stämman beslutade att godkänna styrelsens beslut av den 24 november 2026 om riktade emissioner av aktier och teckningsoptioner. Enligt beslutet ska 785 300 stamaktier emitteras, varigenom aktiekapitalet ökas med 787 811,28 kronor. Teckningskursen ska uppgå till 101,53 ",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "a2e825bd2f10df05"
+    },
+    {
+      "ticker": "WALL-B.ST",
+      "company": "Wallenstam AB (publ)",
+      "published_at": "2026-12-18T08:45:00+01:00",
+      "title": "WALLENSTAM: Wallenstam halverar energiförbrukningen i Ältafastigheter",
+      "link": "https://mfn.se/cis/a/wallenstam/wallenstam-wallenstam-halverar-energiforbrukningen-i-altafastigheter-63a83816",
+      "source": "MFN",
+      "summary": "WALLENSTAM: Wallenstam halverar energiförbrukningen i Ältafastigheter 2026-12-18 08:45:00 Wallenstams omfattande energieffektivisering av sex bostadsfastigheter i Älta, Nacka kommun, närmar sig färdigställande. Efter byte av 3 352 fönster och balkongdörrar, tilläggsisolering av vindar och installation av nya värmepumpar beräknas energianvändningen i det närmaste halveras. Samtidigt förbättras fastigheternas energiprestanda från energiklass E till C. De omfattande åtgärderna innebär en betydande förbättring av de befintliga bostadshusen. Enbart fönsterbytet och tilläggsisoleringen av vindarna beräknas minska energianvändningen med cirka 1,5 mi",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "f2e7c8db27bf93ad"
+    },
+    {
+      "ticker": "ATT.ST",
+      "company": "Attendo",
+      "published_at": "2026-12-18T08:30:00+01:00",
+      "title": "Attendo’s climate targets approved by the Science Based Targets initiative (SBTi)",
+      "link": "https://mfn.se/a/attendo/attendos-climate-targets-approved-by-the-science-based-targets-initiative-sbti",
+      "source": "MFN",
+      "summary": "Attendo’s climate targets approved by the Science Based Targets initiative (SBTi) 2026-12-18 08:30:00 The Science Based Targets initiative (SBTi) has validated and approved Attendo’s climate targets, confirming that they are science-based and aligned with the Paris Agreement’s goal of limiting global warming to 1.5°C. The targets include near-term targets for 2031 and 2036 and long-term targets to reach net-zero emissions by 2050. The new targets set a clearer direction and level of ambition for Attendo’s ongoing work to reduce its climate impact. Attendo’s climate targets cover the entire Attendo Group, including its care operations in Denma",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "contract"
+      ],
+      "relevance": "review",
+      "relevance_reason": "commercial_needs_materiality_review:contract",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "5217db8e72a2cd92"
+    },
+    {
+      "ticker": "ATT.ST",
+      "company": "Attendo",
+      "published_at": "2026-12-18T08:30:00+01:00",
+      "title": "Attendos klimatmål godkända av Science Based Targets initiative (SBTi)",
+      "link": "https://mfn.se/a/attendo/attendos-klimatmal-godkanda-av-science-based-targets-initiative-sbti",
+      "source": "MFN",
+      "summary": "Attendos klimatmål godkända av Science Based Targets initiative (SBTi) 2026-12-18 08:30:00 Attendos klimatmål har validerats och godkänts av SBTi. Det bekräftar att målen är vetenskapligt förankrade, och i linje med Parisavtalets 1,5-gradersmål. Målen omfattar kortsiktiga mål till 2031 och 2036, samt långsiktiga mål om netto-nollutsläpp till 2050. Med de nya målen på plats har Attendo förtydligat sin riktning och ambitionsnivå i det fortsatta arbetet med minskad klimatpåverkan. Attendos klimatmål omfattar hela koncernen med omsorgsverksamhet i Danmark, Finland och Sverige. - Jag är stolt över att vi idag kan kommunicera våra nya, vetenskaplig",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "9a501fdb9adbd97c"
+    },
+    {
+      "ticker": "MYCR.ST",
+      "company": "Mycronic AB (publ)",
+      "published_at": "2026-12-18T08:00:00+01:00",
+      "title": "Mycronic erhåller order på en SLX-maskritare",
+      "link": "https://mfn.se/a/mycronic/mycronic-erhaller-order-pa-en-slx-maskritare-31",
+      "source": "MFN",
+      "summary": "Mycronic erhåller order på en SLX-maskritare 2026-12-18 08:00:00 Mycronic AB (publ) har erhållit en order på en SLX-maskritare från en ny kund i Asien. Ordervärdet ligger i intervallet 7-9 MUSD. Systemet är planerat att levereras under det första kvartalet 2027. Den laserbaserade maskritaren SLX möter en stigande efterfrågan på fotomasker till halvledarindustrin, samt ett ersättnings- och moderniseringsbehov. Fotomasker tillverkade av laserbaserade maskritare är mycket viktiga och står för en majoritet av alla producerade fotomasker för halvledartillverkning. SLX är en modern och energisnål maskritare baserad på samma teknologi som Mycronics ",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "order"
+      ],
+      "relevance": "review",
+      "relevance_reason": "commercial_needs_materiality_review:order",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "65d32d9ea0d6e287"
+    },
+    {
+      "ticker": "SAVE.ST",
+      "company": "Nordnet AB (publ)",
+      "published_at": "2026-12-18T08:00:00+01:00",
+      "title": "Nordnet-kundene økte eksponeringen mot aksjer og fond i et år preget av krig, høye renter og KI-skepsis",
+      "link": "https://mfn.se/cis/a/nordnet/nordnet-kundene-okte-eksponeringen-mot-aksjer-og-fond-i-et-ar-preget-av-krig-hoye-renter-og-ki-skepsis-38629400",
+      "source": "MFN",
+      "summary": "Nordnet-kundene økte eksponeringen mot aksjer og fond i et år preget av krig, høye renter og KI-skepsis 2026-12-18 08:00:00 Nordnets kunder nettokjøpte både aksjer og fond i 2026, et år der et oljesjokk og den høyeste amerikanske tiårsrenten på to tiår satte markedene på prøve. - 2026 ble et år der to krefter dro i hver sin retning. Utbyggingen av kunstig intelligens løftet veksten, mens krigen i Midtøsten sendte oljeprisen, inflasjonen og rentene opp, sier Roger Berntsen, aksjeanalytiker i Nordnet. Renter og olje I slutten av februar brøt det ut krig i Midtøsten, og skipstrafikken gjennom Hormuzstredet ble strupet. Brent-oljen steg fra rundt",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "061350f09cee9f5d"
+    },
     {
       "ticker": "BAHN-B.ST",
       "company": "Bahnhof",

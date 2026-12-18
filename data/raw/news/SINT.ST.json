@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-17T22:09:33+01:00",
+  "generated_at": "2026-12-18T22:06:30+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/sintercast",
   "items": [
+    {
+      "ticker": "SINT.ST",
+      "company": "SinterCast AB (publ)",
+      "published_at": "2026-12-18T10:37:00+01:00",
+      "title": "SinterCast shareholders approve strategic investment by Daimler Truck",
+      "link": "https://mfn.se/a/sintercast/sintercast-shareholders-approve-strategic-investment-by-daimler-truck",
+      "source": "MFN",
+      "summary": "SinterCast shareholders approve strategic investment by Daimler Truck 2026-12-18 10:37:00 Press Release For Immediate Distribution SinterCast shareholders approved directed issues of shares and warrants to Daimler Truck AG Commercial agreement with Daimler Truck AG subsidiary Atlantis Foundries for CGI series production confirmed Installation of the first System 4000 Plus planned for early 2027 [Stockholm, 18 December 2026] – SinterCast shareholders approved the directed issues of shares and warrants to enable the strategic investment by Daimler Truck AG at the Extraordinary General Meeting held today in Stockholm. Daimler Truck AG will subsc",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "contract"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material_commercial:contract",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "d8772a2d2237deee"
+    },
+    {
+      "ticker": "SINT.ST",
+      "company": "SinterCast AB (publ)",
+      "published_at": "2026-12-18T10:37:00+01:00",
+      "title": "SinterCasts aktieägare godkänner Daimler Trucks strategiska investering",
+      "link": "https://mfn.se/a/sintercast/sintercasts-aktieagare-godkanner-daimler-trucks-strategiska-investering",
+      "source": "MFN",
+      "summary": "SinterCasts aktieägare godkänner Daimler Trucks strategiska investering 2026-12-18 10:37:00 Pressmeddelande För omedelbar distribution SinterCasts aktieägare godkände riktad emission av aktier och teckningsoptioner till Daimler Truck AG Kommersiellt avtal med Daimler Truck AG:s dotterbolag Atlantis Foundries om serieproduktion av CGI bekräftat Installation av det första System 4000 Plus planerad till början av 2027 [Stockholm, 18 december 2026] – Vid SinterCasts extra bolagsstämma i Stockholm godkände aktieägarna idag en riktad emission av aktier och teckningsoptioner för att möjliggöra Daimler Truck AG:s strategiska investering. Daimler Truc",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "capital"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:capital",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "2ea17159186a9e72"
+    },
     {
       "ticker": "SINT.ST",
       "company": "SinterCast AB (publ)",

@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-17T22:09:10+01:00",
+  "generated_at": "2026-12-18T22:06:05+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/saab",
   "items": [
+    {
+      "ticker": "SAAB-B.ST",
+      "company": "Saab AB (publ)",
+      "published_at": "2026-12-18T13:30:00+01:00",
+      "title": "Saab tecknar tilläggsavtal för Gripen till Brasilien",
+      "link": "https://mfn.se/cis/a/saab/saab-tecknar-tillaggsavtal-for-gripen-till-brasilien-b1e06833",
+      "source": "MFN",
+      "summary": "Saab tecknar tilläggsavtal för Gripen till Brasilien 2026-12-18 13:30:00 Saab har tecknat ett tilläggsavtal med Brasiliens regering inom ramen för Gripen-programmet. Det ursprungliga avtalet, som tecknades 2014, omfattade utveckling och produktion av 36 stridsflygplan av typen Gripen E/F, varav 28 ensitsiga Gripen E och 8 tvåsitsiga Gripen F. Tilläggsavtalet som tecknades i dag omfattar en beställning på ytterligare 16 Gripen E till ett ordervärde på cirka SEK 22,6 miljarder. Det innebär att det totala antalet flygplan ökar till 52 och att leveranserna pågår fram till 2036. - Tilläggsavtalet fördjupar Saabs strategiska partnerskap med Brasili",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "order"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material_commercial:order",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "3afbc1cc54799734"
+    },
     {
       "ticker": "SAAB-B.ST",
       "company": "Saab AB (publ)",
