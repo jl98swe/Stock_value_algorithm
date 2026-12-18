@@ -430,7 +430,7 @@
         { scale: true, position: 'right', axisPointer: { show: false },
           min: ({ min, max }) => min - Math.max(max - min, Math.abs(max) * 0.01, 1) * 32 / Math.max(60, state.chart.getHeight() * 0.53 - 64),
           max: ({ min, max }) => max + Math.max(max - min, Math.abs(max) * 0.01, 1) * 32 / Math.max(60, state.chart.getHeight() * 0.53 - 64),
-          axisLabel: { color: '#687684', fontSize: 10, formatter: (value) => fmt.format(value) }, splitLine: { show: false }, axisLine: { show: false }, axisTick: { show: false } },
+          axisLabel: { color: '#687684', fontSize: 10, showMinLabel: false, showMaxLabel: false, formatter: (value) => fmt.format(value) }, splitLine: { show: false }, axisLine: { show: false }, axisTick: { show: false } },
         { gridIndex: 1, min: 0, max: 100, interval: 25, position: 'right', axisPointer: { show: false }, axisLabel: { color: '#687684', fontSize: 10 }, splitLine: { show: false }, axisLine: { show: false }, axisTick: { show: false } },
         { gridIndex: 2, min: 0, max: 2, show: false, axisPointer: { show: false } }
       ],
