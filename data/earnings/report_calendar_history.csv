@@ -1466,6 +1466,7 @@ LUMI.ST,2026-11-04,2026-11-04,confirmed,0.28,0.21,0.35,USD,Yahoo EPS Estimate (d
 LUMI.ST,2026-11-04,2026-11-04,confirmed,0.28333,0.27,0.3,USD,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-10-18
 LUMI.ST,2026-11-05,2026-11-05,confirmed,,,,,,False,Börskollen / rapportkalender,2026-11-07
 LUMI.ST,2027-02-18,2027-02-18,confirmed,0.345,0.3,0.39,USD,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-11-29
+LUMI.ST,2027-02-18,2027-02-18,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-19
 MCAP.ST,2026-10-23,2026-10-23,confirmed,,,,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-09-15
 MCAP.ST,2026-10-23,2026-10-23,confirmed,,,,,,False,Börskollen / rapportkalender,2026-09-19
 MCAP.ST,2026-10-23,2026-10-23,confirmed,,,,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-09-20
