@@ -1,9 +1,6 @@
 {
-  "checked_at": "2026-12-17",
-  "counts": {
-    "manual_date_preserved": 1,
-    "calendar_date_preserved": 1
-  },
+  "checked_at": "2026-12-20",
+  "counts": {},
   "missing_historical_dates": [
     {
       "ticker": "EAST.ST",
@@ -668,23 +665,6 @@
   ],
   "missing_upcoming_tickers": [],
   "calendar_source_conflicts": [
-    {
-      "ticker": "INDT.ST",
-      "observations": [
-        {
-          "source": "Börskollen / rapportkalender",
-          "date": "2027-01-27"
-        },
-        {
-          "source": "MFN / bolagets rapportkalender",
-          "date": "2027-01-27"
-        },
-        {
-          "source": "Yahoo Finance / calendarEvents",
-          "date": "2027-01-28"
-        }
-      ]
-    },
     {
       "ticker": "NDA-SE.ST",
       "observations": [
