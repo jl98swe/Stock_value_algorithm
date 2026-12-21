@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-18T22:06:30+01:00",
+  "generated_at": "2026-12-22T00:34:34+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/sintercast",
   "items": [
+    {
+      "ticker": "SINT.ST",
+      "company": "SinterCast AB (publ)",
+      "published_at": "2026-12-21T11:00:00+01:00",
+      "title": "SinterCast förvärvar AMV Soluciones - Expanderar inom AI-baserad industriell programvara",
+      "link": "https://mfn.se/a/sintercast/sintercast-forvarvar-amv-soluciones-expanderar-inom-ai-baserad-industriell-programvara",
+      "source": "MFN",
+      "summary": "SinterCast förvärvar AMV Soluciones - Expanderar inom AI-baserad industriell programvara 2026-12-21 11:00:00 Pressmeddelande För omedelbar distribution Första strategiska förvärvet inom ramen för SinterCasts strategi för tillväxt och diversifiering SinterCasts produkterbjudande breddas till att omfatta industriell programvara och AI för metallindustrin, samtidigt som en plattform för integration av framtida förvärv etableras AMV är ett växande industriellt programvarubolag specialiserat på AI-driven dataanalys, metallurgisk processoptimering och produktionsstyrning, med internationell kundbas och skalbara återkommande intäkter Initialt förvär",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "920a0e2f05b69aba"
+    },
     {
       "ticker": "SINT.ST",
       "company": "SinterCast AB (publ)",

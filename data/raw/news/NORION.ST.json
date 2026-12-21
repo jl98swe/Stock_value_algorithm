@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-18T22:05:50+01:00",
+  "generated_at": "2026-12-22T00:33:34+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/norion-bank",
   "items": [
+    {
+      "ticker": "NORION.ST",
+      "company": "Norion Bank AB (publ)",
+      "published_at": "2026-12-21T08:30:00+01:00",
+      "title": "Norion Bank enters into a SEK 3.5 billion credit facility agreement with J.P. Morgan",
+      "link": "https://mfn.se/a/norion-bank/norion-bank-enters-into-a-sek-3-5-billion-credit-facility-agreement-with-j-p-morgan",
+      "source": "MFN",
+      "summary": "Norion Bank enters into a SEK 3.5 billion credit facility agreement with J.P. Morgan 2026-12-21 08:30:00 In line with Norion Bank’s strategy to diversify its funding sources, the bank has entered into an agreement with J.P. Morgan for a SEK 3.5 billion secured credit facility. The agreement establishes a new source of funding for Norion Bank, complementing its existing funding structure and enhancing its financial flexibility. The agreement has a five-year term and includes an option to increase the facility to SEK 6 billion. Martin Nossman, CEO Norion Bank, comments: – The agreement with J.P. Morgan marks an important step in our efforts to ",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "contract"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material_commercial:contract",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "b61c0378801ea2c5"
+    },
     {
       "ticker": "NORION.ST",
       "company": "Norion Bank AB (publ)",

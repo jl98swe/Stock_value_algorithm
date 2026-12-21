@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-18T22:05:23+01:00",
+  "generated_at": "2026-12-22T00:33:04+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/lagercrantz-group",
   "items": [
+    {
+      "ticker": "LAGR-B.ST",
+      "company": "Lagercrantz Group AB (publ)",
+      "published_at": "2026-12-21T17:15:00+01:00",
+      "title": "Lagercrantz förvärvar Advanced Machine Company AS",
+      "link": "https://mfn.se/a/lagercrantz-group/lagercrantz-forvarvar-advanced-machine-company-as",
+      "source": "MFN",
+      "summary": "Lagercrantz förvärvar Advanced Machine Company AS 2026-12-21 17:15:00 Lagercrantz Groups dotterbolag Nikodan Process Equipment A/S har i dag förvärvat 100 procent av aktierna i Advanced Machine Company AS (AMC). AMC konstruerar, tillverkar och levererar automationsutrustning till mejeri- och livsmedelsindustrin. AMC är lokaliserat i Hokksund, Norge och har ett brett sortiment av kundanpassade maskiner och eftermarknadsdelar. Kunderna finns huvudsakligen inom mejeri- och förpackningsindustrin i Norge och Sverige. Bolaget har sex anställda och en omsättning på drygt 15 miljoner NOK med god lönsamhet. AMC är ett tilläggsförvärv till Nikodan och ",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "c72882054410170f"
+    },
     {
       "ticker": "LAGR-B.ST",
       "company": "Lagercrantz Group AB (publ)",

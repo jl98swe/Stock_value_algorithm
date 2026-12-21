@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-18T22:05:59+01:00",
+  "generated_at": "2026-12-22T00:33:43+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/pandox",
   "items": [
+    {
+      "ticker": "PNDX-B.ST",
+      "company": "Pandox AB (publ)",
+      "published_at": "2026-12-21T12:00:00+01:00",
+      "title": "Pandox har ingått avtal om ny säkerställd finansiering om 10,6 miljarder kronor",
+      "link": "https://mfn.se/a/pandox/pandox-har-ingatt-avtal-om-ny-sakerstalld-finansiering-om-10-6-miljarder-kronor",
+      "source": "MFN",
+      "summary": "Pandox har ingått avtal om ny säkerställd finansiering om 10,6 miljarder kronor 2026-12-21 12:00:00 Pandox har ingått avtal om ny säkerställd finansiering med fem banker som ersätter tidigare icke säkerställd förvärvsfinansiering för Dalata Total kreditvolym uppgår till motsvarande 10,6 miljarder kronor, varav två tredjedelar i EUR och en tredjedel i GBP Genom refinansieringen ökar Pandox likviditetsreserv med motsvarande 3,1 miljarder kronor Den kapitalvägda genomsnittliga kreditmarginalen i de nya kreditfaciliteterna uppgår till 1,77 procent, jämfört med 2,50 procent för förvärvsfinansieringen ”Vi uppskattar det förtroende som både befintli",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "631be7434d221950"
+    },
     {
       "ticker": "PNDX-B.ST",
       "company": "Pandox AB (publ)",
