@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-22T00:35:06+01:00",
+  "generated_at": "2026-12-22T22:56:15+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/wihlborgs-fastigheter",
   "items": [
+    {
+      "ticker": "WIHL.ST",
+      "company": "Wihlborgs Fastigheter AB (publ)",
+      "published_at": "2026-12-22T08:30:00+01:00",
+      "title": "Wihlborgs Fastigheter AB: Wihlborgs avyttrar samhällsfastighet i Helsingborg",
+      "link": "https://mfn.se/cis/a/wihlborgs-fastigheter/wihlborgs-fastigheter-ab-wihlborgs-avyttrar-samhallsfastighet-i-helsingborg-aa45c1c5",
+      "source": "MFN",
+      "summary": "Wihlborgs Fastigheter AB: Wihlborgs avyttrar samhällsfastighet i Helsingborg 2026-12-22 08:30:00 Wihlborgs har tecknat avtal om att avyttra Polisen 5, som hyrs av Domstolsverket, och intilliggande obebyggda Polisen 7. Det underliggande fastighetsvärdet uppgår till 647 Mkr, vilket är två procent över bokfört värde. Hyresintäkterna för 2026 uppgår till 32,5 Mkr med ett prognosticerat driftsöverskott på 28,2 Mkr. Köpare är fastighetsbolaget Intea som tillträder 1 februari förutsatt myndighetsgodkännande. Polisen 5 ligger på Söder i centrala Helsingborg och har varit i Wihlborgs ägo sedan 2006. Mellan 2017 och 2019 byggdes den befintliga tingsrät",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "025b9e96078b997e"
+    },
     {
       "ticker": "WIHL.ST",
       "company": "Wihlborgs Fastigheter AB (publ)",

@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-22T00:34:38+01:00",
+  "generated_at": "2026-12-22T22:55:48+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/sweco",
   "items": [
+    {
+      "ticker": "SWEC-A.ST",
+      "company": "Sweco AB (publ)",
+      "published_at": "2026-12-22T08:00:00+01:00",
+      "title": "SWECO: Sweco awarded SEK 430 million contract by Sweden's electricity transmission system operator",
+      "link": "https://mfn.se/cis/a/sweco/sweco-sweco-awarded-sek-430-million-contract-by-swedens-electricity-transmission-system-operator-69a06039",
+      "source": "MFN",
+      "summary": "SWECO: Sweco awarded SEK 430 million contract by Sweden's electricity transmission system operator 2026-12-22 08:00:00 Svenska kraftnät, the operator of Sweden's national electricity transmission grid, has commissioned Sweco to design two new 400 kV power lines in northern Sweden. The contract has an order value of SEK 430 million for Sweco and runs from November 2026 to 2039. In this new project, Sweco will deliver design, geotechnical investigations and permitting for 340 kilometres of power lines replacing old lines in the Grundfors-Ramsele and Grundfors-Storfinnforsen transmission corridors. The aim is to improve the reliability of the el",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "order"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material_commercial:order",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "3bb30ddd61a952fb"
+    },
     {
       "ticker": "SWEC-A.ST",
       "company": "Sweco AB (publ)",

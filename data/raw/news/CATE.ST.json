@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-22T00:31:52+01:00",
+  "generated_at": "2026-12-22T22:53:28+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/catena",
   "items": [
+    {
+      "ticker": "CATE.ST",
+      "company": "Catena",
+      "published_at": "2026-12-22T08:00:00+01:00",
+      "title": "Fitch affirms Catena’s BBB credit rating with a stable outlook",
+      "link": "https://mfn.se/a/catena/fitch-affirms-catenas-bbb-credit-rating-with-a-stable-outlook",
+      "source": "MFN",
+      "summary": "Fitch affirms Catena’s BBB credit rating with a stable outlook 2026-12-22 08:00:00 The credit rating agency Fitch Ratings affirms Catena’s credit rating BBB with a stable outlook in its annual review. The rating reflects Catena’s large Nordic logistics property portfolio located in major transport corridors. Catena has also maintained its financial profile while expanding and diversifying geographically into Finland and Denmark. “We are pleased by the fact that Fitch affirms our credit rating. This is a testament to our ability to combine continued growth across the Nordics with strong financial discipline”, comments Magnus Thagg, CFO at Cate",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "guidance"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:guidance",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "8984cee6ed316c9c"
+    },
     {
       "ticker": "CATE.ST",
       "company": "Catena",

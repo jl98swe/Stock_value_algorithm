@@ -1,7 +1,117 @@
 {
-  "generated_at": "2026-12-22T00:35:07+01:00",
+  "generated_at": "2026-12-22T22:56:16+01:00",
   "description": "Osäkra MFN-poster som inte visas automatiskt som N.",
   "items": [
+    {
+      "ticker": "NIBE-B.ST",
+      "company": "NIBE Industrier AB (publ)",
+      "published_at": "2026-12-22T18:45:00+01:00",
+      "title": "NIBE Industrier ABs VD och koncernchef Gerteric Lindquist har hastigt avlidit",
+      "link": "https://mfn.se/a/nibe-industrier/nibe-industrier-abs-vd-och-koncernchef-gerteric-lindquist-har-hastigt-avlidit",
+      "source": "MFN",
+      "summary": "NIBE Industrier ABs VD och koncernchef Gerteric Lindquist har hastigt avlidit 2026-12-22 18:45:00 Det är med djup sorg som NIBE Industrier AB (publ) meddelar att bolagets mångårige verkställande direktör och koncernchef Gerteric Lindquist hastigt och oväntat har gått bort. Gerteric har varit en central del av NIBE och dess utveckling i drygt 40 års tid. Med ett starkt engagemang, en outtröttlig drivkraft och en tydlig tro på långsiktighet och människors förmåga har han varit med och utvecklat NIBE från ett mindre svenskt företag till en internationell värmeteknikkoncern. Gerterics ledarskap har präglat NIBE på djupet. För Gerteric har det all",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "a448e151db510365"
+    },
+    {
+      "ticker": "AZN.ST",
+      "company": "AstraZeneca",
+      "published_at": "2026-12-22T08:20:21+01:00",
+      "title": "AstraZeneca: Update on volrustomig clinical development programme",
+      "link": "https://mfn.se/cis/a/astrazeneca/astrazeneca-update-on-volrustomig-clinical-development-programme-19a60219",
+      "source": "MFN",
+      "summary": "AstraZeneca: Update on volrustomig clinical development programme 2026-12-22 08:20:21 AstraZeneca is discontinuing the clinical development programme for volrustomig, a PD-1 and CTLA-4 dual checkpoint inhibitor bispecific antibody. The volrustomig programme encompasses trials in several solid tumours, including Phase III trials in head and neck squamous cell carcinoma (HNSCC), cervical cancer, and mesothelioma. This decision enables AstraZeneca to prioritise other areas of the pipeline. Data from across the volrustomig clinical development programme informed the decision, including a recent prespecified futility analysis of the eVOLVE-HNSCC P",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "ef81d0912bf8f34f"
+    },
+    {
+      "ticker": "AZN.ST",
+      "company": "AstraZeneca",
+      "published_at": "2026-12-22T08:04:54+01:00",
+      "title": "AstraZeneca: Saphnelo LAVENDER Phase III trial met primary endpoint and all key secondary endpoints with statistically significant and highly clinically meaningful results in cutaneous lupus erythematosus",
+      "link": "https://mfn.se/cis/a/astrazeneca/astrazeneca-saphnelo-lavender-phase-iii-trial-met-primary-endpoint-and-all-key-secondary-endpoints-with-statistically-significant-and-highly-clinically-meaningful-results-in-cutaneous-lupus-erythematosus-0725bc9f",
+      "source": "MFN",
+      "summary": "AstraZeneca: Saphnelo LAVENDER Phase III trial met primary endpoint and all key secondary endpoints with statistically significant and highly clinically meaningful results in cutaneous lupus erythematosus 2026-12-22 08:04:54 Saphnelo is the only biologic to show positive results in both systemic lupus erythematosus and cutaneous lupus erythematosus. Positive high-level results from the Phase III LAVENDER trial in adults with chronic and/or subacute cutaneous lupus erythematosus (CLE) showed that Saphnelo (anifrolumab) demonstrated a statistically significant and highly clinically meaningful improvement in skin disease activity compared with p",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "c073ed77c884e783"
+    },
+    {
+      "ticker": "CATE.ST",
+      "company": "Catena",
+      "published_at": "2026-12-22T08:00:00+01:00",
+      "title": "Fitch bekräftar Catenas kreditbetyg BBB med stabila utsikter",
+      "link": "https://mfn.se/a/catena/fitch-bekraftar-catenas-kreditbetyg-bbb-med-stabila-utsikter",
+      "source": "MFN",
+      "summary": "Fitch bekräftar Catenas kreditbetyg BBB med stabila utsikter 2026-12-22 08:00:00 Kreditvärderingsinstitutet Fitch Ratings bekräftar Catenas kreditbetyg BBB med stabila utsikter i sin årliga översyn av bolaget. Betyget reflekterar Catenas stora nordiska portfölj med logistikfastigheter längs viktiga transportstråk. Under expansionen och den geografiska diversifieringen till Finland och Danmark har Catena dessutom bibehållit sin finansiella profil. - Vi är glada att Fitch bekräftar vårt kreditbetyg, det är ett fint kvitto på vår förmåga att förena fortsatt nordisk tillväxt med stark finansiell disciplin, kommenterar Magnus Thagg, ekonomi- och f",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "4652e3121da63170"
+    },
+    {
+      "ticker": "SWEC-A.ST",
+      "company": "Sweco AB (publ)",
+      "published_at": "2026-12-22T08:00:00+01:00",
+      "title": "SWECO: Sweco har tilldelats ett avtal värt 430 MSEK av Svenska Kraftnät",
+      "link": "https://mfn.se/cis/a/sweco/sweco-sweco-har-tilldelats-ett-avtal-vart-430-msek-av-svenska-kraftnat-b1db1e18",
+      "source": "MFN",
+      "summary": "SWECO: Sweco har tilldelats ett avtal värt 430 MSEK av Svenska Kraftnät 2026-12-22 08:00:00 Svenska kraftnät, operatören som driver Sveriges nationella transmissionsnät, har gett Sweco i uppdrag att utforma två nya 400 kV-kraftledningar i norra Sverige. Avtalet har ett ordervärde på 430 MSEK för Sweco och löper från november 2026 till 2039. I det nya projektet kommer Sweco att ansvara för projektering, geotekniska utredningar och tillståndshantering för 340 kilometer kraftledningar som ska ersätta gamla ledningar i överföringskorridorerna Grundfors-Ramsele och Grundfors-Storfinnforsen. Syftet är att stärka driftsäkerheten i elnätet och att ök",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "contract"
+      ],
+      "relevance": "review",
+      "relevance_reason": "commercial_needs_materiality_review:contract",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "33039b954cb6e659"
+    },
     {
       "ticker": "TREL-B.ST",
       "company": "Trelleborg AB (publ)",
