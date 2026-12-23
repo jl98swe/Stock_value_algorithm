@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-22T22:53:21+01:00",
+  "generated_at": "2026-12-23T22:54:29+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/bravida-holding",
   "items": [
+    {
+      "ticker": "BRAV.ST",
+      "company": "Bravida",
+      "published_at": "2026-12-23T07:30:00+01:00",
+      "title": "Bravida Holding AB: Bravida wins installation contract worth just over SEK 1.8 billion at a new data center in Sweden",
+      "link": "https://mfn.se/cis/a/bravida-holding/bravida-holding-ab-bravida-wins-installation-contract-worth-just-over-sek-1-8-billion-at-a-new-data-center-in-sweden-82d33422",
+      "source": "MFN",
+      "summary": "Bravida Holding AB: Bravida wins installation contract worth just over SEK 1.8 billion at a new data center in Sweden 2026-12-23 07:30:00 Bravida has signed another contract with atNorth to carry out all installations at atNorth's data center in Kista, Sweden. The order value is just over SEK 1.8 billion. Bravida's assignment includes all installation work and the entire construction contract (CSA). Bravida is the Principal Contractor, and the project will be led by the Bravida Group's PMO - Special Projects. \"We are proud of our strong customer relationship with atNorth and that we have now been entrusted to continue our collaboration on ano",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "order"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material_commercial:order",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "65bd3c35b94cf9b8"
+    },
+    {
+      "ticker": "BRAV.ST",
+      "company": "Bravida",
+      "published_at": "2026-12-23T07:30:00+01:00",
+      "title": "Bravida Holding AB: Bravida vinner installationsuppdrag på nytt datacenter i Sverige till ett ordervärde på drygt 1,8 miljarder SEK",
+      "link": "https://mfn.se/cis/a/bravida-holding/bravida-holding-ab-bravida-vinner-installationsuppdrag-pa-nytt-datacenter-i-sverige-till-ett-ordervarde-pa-drygt-1-8-miljarder-sek-15f24151",
+      "source": "MFN",
+      "summary": "Bravida Holding AB: Bravida vinner installationsuppdrag på nytt datacenter i Sverige till ett ordervärde på drygt 1,8 miljarder SEK 2026-12-23 07:30:00 Bravida tecknar ytterligare ett avtal med atNorth och får i uppdrag att utföra alla installationer på atNorths datacenter i Kista, Sverige. Ordervärdet uppgår till drygt 1,8 miljarder kronor. Bravidas uppdrag omfattar samtliga installationer och hela byggentreprenaden (CSA). Bravida är huvudentreprenör och projektet kommer att ledas av Bravidakoncernens affärsområde PMO - Special Projects. - Vi är stolta över vår goda kundrelation med atNorth och att vi nu får förtroendet att fortsätta vårt sa",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "contract"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material_commercial:contract",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "d0dc3c88b57452c8"
+    },
     {
       "ticker": "BRAV.ST",
       "company": "Bravida",

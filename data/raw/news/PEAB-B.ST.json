@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-22T22:55:10+01:00",
+  "generated_at": "2026-12-23T22:56:11+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/peab",
   "items": [
+    {
+      "ticker": "PEAB-B.ST",
+      "company": "Peab AB (publ)",
+      "published_at": "2026-12-23T08:00:00+01:00",
+      "title": "Peab rebuilds Highway 26/47 between Mullsjö and Slättäng",
+      "link": "https://mfn.se/cis/a/peab/peab-rebuilds-highway-26-47-between-mullsjo-and-slattang-4f5bbfde",
+      "source": "MFN",
+      "summary": "Peab rebuilds Highway 26/47 between Mullsjö and Slättäng 2026-12-23 08:00:00 Peab has been commissioned to rebuild Highway 26/47 between Mullsjö and Slättäng as well as build a new stretch of road. The customer is the Swedish Transport Administration and the contract is worth SEK 327 million. The project entails rebuilding the section of Highway 26/47 between Mullsjö and Slättäng and building a bypass east of Broholm. The stretch will become a safer road separated with a center guardrail. The project also includes construction of structures and private roads. In total the stretch will be about 15 kilometers, where around two kilometers will b",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "contract"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material_commercial:contract",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "2ebe13e72f6f68fb"
+    },
     {
       "ticker": "PEAB-B.ST",
       "company": "Peab AB (publ)",

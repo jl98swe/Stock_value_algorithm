@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-22T22:54:53+01:00",
+  "generated_at": "2026-12-23T22:55:56+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/munters-group",
   "items": [
+    {
+      "ticker": "MTRS.ST",
+      "company": "Munters Group AB (publ)",
+      "published_at": "2026-12-23T07:15:00+01:00",
+      "title": "Munters Group AB: Munters tecknar avtal om att avyttra affärsområdet FoodTech (Speria)",
+      "link": "https://mfn.se/cis/a/munters-group/munters-group-ab-munters-tecknar-avtal-om-att-avyttra-affarsomradet-foodtech-speria-7bd73d3b",
+      "source": "MFN",
+      "summary": "Munters Group AB: Munters tecknar avtal om att avyttra affärsområdet FoodTech (Speria) 2026-12-23 07:15:00 Stockholm, 23 december, 2026 - Munters Group AB (publ) (\"Munters\" eller \"Koncernen\") har ingått ett bindande avtal om att avyttra affärsområdet FoodTech (\"FoodTech\" eller \"Speria\") till Big Dutchman AG. Värdet på verksamheten uppgår till 2,7 miljarder kronor på kassa- och skuldfri basis. Avyttringen gör det möjligt för Munters att snabbare genomföra sin strategi med fokus på klimatkontroll. Samtidigt får Speria en ny ägare som kan stötta verksamheten i nästa tillväxtfas. Om Speria och avyttringen Avyttringen stärker Munters förmåga att i",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "d32bf33b9fcc912f"
+    },
     {
       "ticker": "MTRS.ST",
       "company": "Munters Group AB (publ)",

@@ -1,7 +1,73 @@
 {
-  "generated_at": "2026-12-22T22:56:16+01:00",
+  "generated_at": "2026-12-23T22:57:13+01:00",
   "description": "Osäkra MFN-poster som inte visas automatiskt som N.",
   "items": [
+    {
+      "ticker": "KAMBI.ST",
+      "company": "Kambi Group plc",
+      "published_at": "2026-12-23T10:30:00+01:00",
+      "title": "Kambi Group plc and betPARX agree sportsbook partnership extension",
+      "link": "https://mfn.se/a/kambi-group/kambi-group-plc-and-betparx-agree-sportsbook-partnership-extension",
+      "source": "MFN",
+      "summary": "Kambi Group plc and betPARX agree sportsbook partnership extension 2026-12-23 10:30:00 Latest renewal strengthens a partnership first established in 2018 and will see Kambi’s Turnkey Sportsbook solution continue to support the operator across four states Kambi Group plc (“Kambi”), a leading provider of cutting-edge sports betting services, has signed a multi-year extension to its sportsbook agreement with Parx Online, Inc., owner and operator of the betPARX brand and Pennsylvania’s largest casino gaming complex, Parx Casino. Having first partnered in 2018, under the latest extension Parx Online, Inc. will continue to leverage Kambi’s Turnkey ",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "contract"
+      ],
+      "relevance": "review",
+      "relevance_reason": "commercial_needs_materiality_review:contract",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "f6754ef817b9bac7"
+    },
+    {
+      "ticker": "SAVE.ST",
+      "company": "Nordnet AB (publ)",
+      "published_at": "2026-12-23T10:30:00+01:00",
+      "title": "De mest köpta aktierna under 2026 - amerikansk teknik och svensk kvalitet i topp",
+      "link": "https://mfn.se/cis/a/nordnet/de-mest-kopta-aktierna-under-2026-amerikansk-teknik-och-svensk-kvalitet-i-topp-e4f7c573",
+      "source": "MFN",
+      "summary": "De mest köpta aktierna under 2026 - amerikansk teknik och svensk kvalitet i topp 2026-12-23 10:30:00 Amerikanska AI- och teknikbolag som SpaceX, Nvidia och Anthropic tar några av de högsta placeringarna på topplistan för mest köpta aktier under 2026, men spararna har samtidigt sökt sig till stora, stabila bolag inom bank, industri och läkemedel på hemmaplan. Det konstaterar Carl-Henrik Söderberg, sparekonom på Nordnet. - Vi har upplevt ett stundtals turbulent börsår, där amerikansk teknik och hajpade noteringar stått i centrum för privatspararnas intresse. SpaceX är årets mest nettoköpta aktie före Investor, medan AI-bolagen Nvidia och Anthro",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "0a02f4e18e8a5bb7"
+    },
+    {
+      "ticker": "PEAB-B.ST",
+      "company": "Peab AB (publ)",
+      "published_at": "2026-12-23T08:00:00+01:00",
+      "title": "Peab bygger om väg 26/47 mellan Mullsjö och Slättäng",
+      "link": "https://mfn.se/cis/a/peab/peab-bygger-om-vag-26-47-mellan-mullsjo-och-slattang-66cdd924",
+      "source": "MFN",
+      "summary": "Peab bygger om väg 26/47 mellan Mullsjö och Slättäng 2026-12-23 08:00:00 Peab har fått uppdraget att bygga om väg 26/47 mellan Mullsjö och Slättäng samt anlägga en ny vägsträckning. Beställare är Trafikverket och kontraktssumman uppgår till 327 miljoner svenska kronor. Projektet omfattar ombyggnad av befintlig väg 26/47 mellan Mullsjö och Slättäng samt en förbifart öster om Broholm. Sträckan blir en mötesfri väg med mitträcke. Uppdraget omfattar även byggnation av byggnadsverk och enskilda vägar. Hela sträckan motsvarar totalt cirka 15 kilometer, varav cirka två kilometer avser ny sträckning. Ombyggnationen ska öka trafiksäkerheten och förbät",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "e9b73677df82201c"
+    },
     {
       "ticker": "NIBE-B.ST",
       "company": "NIBE Industrier AB (publ)",
