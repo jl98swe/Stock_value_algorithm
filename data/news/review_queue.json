@@ -1,7 +1,117 @@
 {
-  "generated_at": "2026-12-29T02:00:39+01:00",
+  "generated_at": "2026-12-29T23:43:31+01:00",
   "description": "Osäkra MFN-poster som inte visas automatiskt som N.",
   "items": [
+    {
+      "ticker": "ASSA-B.ST",
+      "company": "Assa Abloy",
+      "published_at": "2026-12-29T22:00:00+01:00",
+      "title": "ASSA ABLOYs försäljning av affärsenhet PKI till Vista Equity Partners genomförd",
+      "link": "https://mfn.se/cis/a/assa-abloy/assa-abloys-forsaljning-av-affarsenhet-pki-till-vista-equity-partners-genomford-843d2e11",
+      "source": "MFN",
+      "summary": "ASSA ABLOYs försäljning av affärsenhet PKI till Vista Equity Partners genomförd 2026-12-29 22:00:00 ASSA ABLOYs försäljning av HID's affärsenhet PKI till Vista Equity Partners har genomförts. Försäljningen förväntas ge upphov till en realisationsvinst om totalt 850 MSEK före inkomstskatt. Realisationsvinsten kommer att bokföras under Q4 2026 i division Global Technologies. Affärsenheten PKI (Public Key Infrastructure) tillhandahåller lösningar för digital identitet, autentisering, kryptering och hantering av digitala certifikat. Affärsenheten omfattar PKI SaaS - IdenTrust och HydrantID - lösningar för autentiseringsuppgifter, samt ZeroSSL. Fö",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "89ed1c936b0de2f7"
+    },
+    {
+      "ticker": "EAST.ST",
+      "company": "Eastnine",
+      "published_at": "2026-12-29T14:43:40+01:00",
+      "title": "Eastnine AB (publ): Eastnine förlänger hyresavtal med Telia",
+      "link": "https://mfn.se/cis/a/eastnine/eastnine-ab-publ-eastnine-forlanger-hyresavtal-med-telia-3a4c60df",
+      "source": "MFN",
+      "summary": "Eastnine AB (publ): Eastnine förlänger hyresavtal med Telia 2026-12-29 14:43:40 Eastnine har förlängt ett befintligt hyresavtal med Telia avseende hela fastigheten S7-2 i Vilnius, Litauen. Avtalet omfattar 15 952 kvm och löper till februari 2037. \"Telias beslut att förlänga hyresavtalet till 2037 bekräftar styrkan i vårt erbjudande och det förtroende som finns för Eastnine som långsiktig partner. Hyresgästnöjdhet är centralt i vår affärsmodell, och denna förlängning visar att vi levererar lokaler och tjänster som möter våra kunders behov,\" säger Kestutis Sasnauskas, vd för Eastnine. \"Högkvalitativa lokaler är viktiga för att motivera våra ans",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "6f75fd247e958445"
+    },
+    {
+      "ticker": "EAST.ST",
+      "company": "Eastnine",
+      "published_at": "2026-12-29T14:43:40+01:00",
+      "title": "Eastnine AB (publ): Eastnine extends lease agreement with Telia",
+      "link": "https://mfn.se/cis/a/eastnine/eastnine-ab-publ-eastnine-extends-lease-agreement-with-telia-597afcf0",
+      "source": "MFN",
+      "summary": "Eastnine AB (publ): Eastnine extends lease agreement with Telia 2026-12-29 14:43:40 Eastnine has extended an existing lease agreement with Telia for the entire property S7-2 in Vilnius, Lithuania. The agreement covers 15,952 sq.m. and runs until February 2037. \"Telia's decision to extend its lease until 2037 confirms the strength of our offering and the confidence placed in Eastnine as a long-term partner. Tenant satisfaction is central to our business model, and this extension demonstrates that we deliver premises and service that meet our customers' needs,\" says Kestutis Sasnauskas, CEO of Eastnine. \"High-quality premises are important to m",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "contract"
+      ],
+      "relevance": "review",
+      "relevance_reason": "commercial_needs_materiality_review:contract",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "fbb9f7b1a941c100"
+    },
+    {
+      "ticker": "SWED-A.ST",
+      "company": "Swedbank AB (publ)",
+      "published_at": "2026-12-29T06:30:00+01:00",
+      "title": "Swedbank: Marginellt bättre ekonomi för hushållen 2027",
+      "link": "https://mfn.se/cis/a/swedbank/swedbank-marginellt-battre-ekonomi-for-hushallen-2027-0d97f264",
+      "source": "MFN",
+      "summary": "Swedbank: Marginellt bättre ekonomi för hushållen 2027 2026-12-29 06:30:00 De flesta hushåll får mellan 400 och 1 600 kronor mer i plånboken varje månad under 2027. Stigande bolåneräntor, högre inflation och utfasade stimulanser bromsar köpkraften. Det visar en ny rapport från Swedbank och sparbankerna. När de finanspolitiska stimulanserna löper ut vid årsskiftet väntar ett tuffare ekonomiskt läge för hushållen. Höginkomsttagare med låg skuldsättning gynnas mest, medan hushåll med små marginaler riskerar att halka efter. - Tiden när nästan alla fick mer pengar över ser ut att vara förbi. Mest klirr i kassan blir det för höginkomsttagare med l",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "b94849d72412cd36"
+    },
+    {
+      "ticker": "SAVE.ST",
+      "company": "Nordnet AB (publ)",
+      "published_at": "2026-12-29T06:00:00+01:00",
+      "title": "Fondsparande december: Sverige tar över köptoppen - trendbrott för småbolagsfonder",
+      "link": "https://mfn.se/cis/a/nordnet/fondsparande-december-sverige-tar-over-koptoppen-trendbrott-for-smabolagsfonder-b7ab42f4",
+      "source": "MFN",
+      "summary": "Fondsparande december: Sverige tar över köptoppen - trendbrott för småbolagsfonder 2026-12-29 06:00:00 - Fondspararna fortsätter att hålla fast vid en bred och kostnadseffektiv bas på köpsidan, samtidigt som vi ser ett intressant trendbrott på säljsidan. Efter flera månader i rad där småbolagsfonder varit nettosålda lyser de nu helt med sin frånvaro bland de mest sålda fonderna. Istället är det aktivt förvaltade globalfonder och flera blandfonder som spararna väljer att sälja av, konstaterar Carl-Henrik Söderberg, sparekonom på Nordnet. Aktivt förvaltat och blandfonder åker ut - småbolagsfonder får andrum På säljsidan i december syns tydliga ",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "f9212ed1b7cdc55e"
+    },
     {
       "ticker": "MTRS.ST",
       "company": "Munters Group AB (publ)",

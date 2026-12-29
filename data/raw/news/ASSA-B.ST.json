@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-29T01:57:13+01:00",
+  "generated_at": "2026-12-29T23:40:34+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/assa-abloy",
   "items": [
+    {
+      "ticker": "ASSA-B.ST",
+      "company": "Assa Abloy",
+      "published_at": "2026-12-29T22:01:00+01:00",
+      "title": "ASSA ABLOY rapporterar engångskostnader om 500 MSEK i division Global Technologies",
+      "link": "https://mfn.se/cis/a/assa-abloy/assa-abloy-rapporterar-engangskostnader-om-500-msek-i-division-global-technologies-7428649d",
+      "source": "MFN",
+      "summary": "ASSA ABLOY rapporterar engångskostnader om 500 MSEK i division Global Technologies 2026-12-29 22:01:00 ASSA ABLOY Global Technologies affärsenhet HID kommer under Q4 2026 att rapportera nedskrivningar av immateriella tillgångar, relaterade till tidigare års förvärv, och andra operationella engångskostnader om totalt cirka 350 MSEK. Härutöver kommer HID att rapportera en operationell engångsförlust om cirka 150 MSEK hänförlig till det nyligen genomförda köpet av ytterligare aktier i SwiftConnect. De totala engångskostnaderna uppgår till cirka 500 MSEK. Netto uppgår den positiva rörelseresultateffekten av den förväntade realisationsvinsten från",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "09c2ae59056cdce6"
+    },
+    {
+      "ticker": "ASSA-B.ST",
+      "company": "Assa Abloy",
+      "published_at": "2026-12-29T22:00:00+01:00",
+      "title": "ASSA ABLOY's sale of PKI business unit to Vista Equity Partners completed",
+      "link": "https://mfn.se/cis/a/assa-abloy/assa-abloys-sale-of-pki-business-unit-to-vista-equity-partners-completed-2455ae27",
+      "source": "MFN",
+      "summary": "ASSA ABLOY's sale of PKI business unit to Vista Equity Partners completed 2026-12-29 22:00:00 ASSA ABLOY's sale of HID's PKI business unit to Vista Equity Partners has been completed. The sale is expected to result in a divestment gain totaling about MSEK 850 before income taxes. The divestment gain will be booked in Q4 2026 in the Global Technologies division. The PKI business unit (Public Key Infrastructure) provides digital trust, identity, authentication, encryption, and certificate management solutions. The business unit includes PKI SaaS - IdenTrust and HydrantID - credential management, and ZeroSSL. The divested business had sales in 2",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "67053d25ccb6dafb"
+    },
     {
       "ticker": "ASSA-B.ST",
       "company": "Assa Abloy",
