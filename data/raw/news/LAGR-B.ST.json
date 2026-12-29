@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-25T22:57:15+01:00",
+  "generated_at": "2026-12-29T01:58:53+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/lagercrantz-group",
   "items": [
+    {
+      "ticker": "LAGR-B.ST",
+      "company": "Lagercrantz Group AB (publ)",
+      "published_at": "2026-12-28T08:15:00+01:00",
+      "title": "Lagercrantz förvärvar Niebling Technische Bürsten",
+      "link": "https://mfn.se/a/lagercrantz-group/lagercrantz-forvarvar-niebling-technische-bursten",
+      "source": "MFN",
+      "summary": "Lagercrantz förvärvar Niebling Technische Bürsten 2026-12-28 08:15:00 Lagercrantz har den 23 december förvärvat 100% av aktierna i Niebling Technische Bürsten GmbH, en ledande tysk tillverkare av tekniska borstar med säte i Burgbernheim, Bayern. Niebling utvecklar och tillverkar såväl standardiserade som kundanpassade tekniska borstar för ett brett spektrum av applikationer inom industri- och försvarssektorn, med Tyskland som huvudsaklig marknad. Niebling har en årlig omsättning om cirka 17 MEUR med god lönsamhet. Läs mer på www.niebling-buersten.de ”Niebling blir ett utmärkt tillskott till division Niche Products som stärker vårt borstkluste",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "4f184c05a4ceb887"
+    },
     {
       "ticker": "LAGR-B.ST",
       "company": "Lagercrantz Group AB (publ)",

@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-25T22:57:27+01:00",
+  "generated_at": "2026-12-29T01:59:11+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/munters-group",
   "items": [
+    {
+      "ticker": "MTRS.ST",
+      "company": "Munters Group AB (publ)",
+      "published_at": "2026-12-28T17:20:00+01:00",
+      "title": "Munters Group AB: Munters wins record orders for data center equipment with a total value of BSEK 4.7",
+      "link": "https://mfn.se/cis/a/munters-group/munters-group-ab-munters-wins-record-orders-for-data-center-equipment-with-a-total-value-of-bsek-4-7-8c519403",
+      "source": "MFN",
+      "summary": "Munters Group AB: Munters wins record orders for data center equipment with a total value of BSEK 4.7 2026-12-28 17:20:00 Munters business area Data Center Technologies (DCT) has received orders for chilled water computer room air handlers (CRAHs), coolant distribution units (CDUs) and high efficiency air cooled chillers with a total value of appr. 4.7 BSEK. The customer is a colocation data center company in the US, with deliveries scheduled to begin in Q1 2028 and continue through Q2 2029. Munters Group (MTRS), a global leader in energy-efficient air treatment and climate control solutions, has, through its DCT business area, received order",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "order"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material_commercial:order",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "866615952246fcec"
+    },
     {
       "ticker": "MTRS.ST",
       "company": "Munters Group AB (publ)",

@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-25T22:57:28+01:00",
+  "generated_at": "2026-12-29T01:59:13+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/mycronic",
   "items": [
+    {
+      "ticker": "MYCR.ST",
+      "company": "Mycronic AB (publ)",
+      "published_at": "2026-12-28T08:00:00+01:00",
+      "title": "Mycronic receives order for seven SLX mask writers",
+      "link": "https://mfn.se/a/mycronic/mycronic-receives-order-for-seven-slx-mask-writers",
+      "source": "MFN",
+      "summary": "Mycronic receives order for seven SLX mask writers 2026-12-28 08:00:00 Mycronic AB (publ) has received an order for seven SLX mask writers from an existing customer, for delivery to the US, Europe and Asia. The order value is in the range of USD 44-47 million. Two SLXs are scheduled for delivery in the fourth quarter of 2027, three SLXs in 2029 and two SLXs in 2030. Delivery quarters for the 2029 and 2030 systems will be communicated closer to delivery. The SLX laser mask writer meets rising demand for photomasks for the semiconductor industry and a need for replacement and modernization. Photomasks manufactured by laser mask writers are of h",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "order"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material_commercial:order",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "b0726396179d0221"
+    },
     {
       "ticker": "MYCR.ST",
       "company": "Mycronic AB (publ)",

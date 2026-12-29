@@ -1,7 +1,95 @@
 {
-  "generated_at": "2026-12-25T22:58:35+01:00",
+  "generated_at": "2026-12-29T02:00:39+01:00",
   "description": "Osäkra MFN-poster som inte visas automatiskt som N.",
   "items": [
+    {
+      "ticker": "MTRS.ST",
+      "company": "Munters Group AB (publ)",
+      "published_at": "2026-12-28T17:20:00+01:00",
+      "title": "Munters Group AB: Munters vinner rekordordrar på utrustning till datacenter till ett sammanlagt värde av BSEK 4,7",
+      "link": "https://mfn.se/cis/a/munters-group/munters-group-ab-munters-vinner-rekordordrar-pa-utrustning-till-datacenter-till-ett-sammanlagt-varde-av-bsek-4-7-cc4fad69",
+      "source": "MFN",
+      "summary": "Munters Group AB: Munters vinner rekordordrar på utrustning till datacenter till ett sammanlagt värde av BSEK 4,7 2026-12-28 17:20:00 Munters affärsområde Data Center Technologies (DCT) har mottagit ordrar på kylvattenbaserade CRAH-enheter (Computer Room Air Handlers), CDU:er (Coolant distribution units) och högeffektiva luftkylda chillers till ett totalt värde av cirka BSEK 4,7. Kunden är en colocation-leverantör av datacenter i USA. Leveranserna är planerade att inledas under första kvartalet 2028 och fortsätta till och med andra kvartalet 2029. Munters Group (MTRS), en global ledare inom energieffektiva lösningar för luftbehandling och kli",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "57524ebe258c234c"
+    },
+    {
+      "ticker": "TREL-B.ST",
+      "company": "Trelleborg AB (publ)",
+      "published_at": "2026-12-28T15:00:00+01:00",
+      "title": "Buybacks of shares of series B in Trelleborg during week 52, 2026",
+      "link": "https://mfn.se/a/trelleborg/buybacks-of-shares-of-series-b-in-trelleborg-during-week-52-2026",
+      "source": "MFN",
+      "summary": "Buybacks of shares of series B in Trelleborg during week 52, 2026 2026-12-28 15:00:00 During the period December 21, 2026, to December 23, 2026, Trelleborg AB (LEI code 213800XY16PAWG2PAD14) has repurchased in total 49,500 own shares of series B (ISIN: SE0000114837) as part of the buyback program initiated by the Board of Directors. The purpose is to adjust the company's capital structure and thereby contribute to increased shareholder value. Repurchases are also made to ensure the delivery of shares and related costs, such as social security contributions, for the Performance Share Program (PSP) 2026/2028. The share buybacks form part of the",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "570d301f9e3fc8ed"
+    },
+    {
+      "ticker": "EVO.ST",
+      "company": "Evolution",
+      "published_at": "2026-12-28T08:00:00+01:00",
+      "title": "Acquisitions of own shares in Evolution AB (publ)",
+      "link": "https://mfn.se/a/evolution/acquisitions-of-own-shares-in-evolution-ab-publ-25",
+      "source": "MFN",
+      "summary": "Acquisitions of own shares in Evolution AB (publ) 2026-12-28 08:00:00 Evolution AB (publ) (“Evolution”) has, during the period 21 December 2026 – 23 December 2026, acquired a total of 210,780 own shares within the framework of the repurchase program introduced by the board of directors to optimize the capital structure of Evolution by reducing the share capital, and thereby creating added shareholder value. The repurchases are part of the, in total, EUR 2 billion buyback programs initially announced by Evolution on 18 May 2026, and which continuation was announced on 8 November 2026. The repurchase program is being implemented in accordance w",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "27bbaed04ce71f48"
+    },
+    {
+      "ticker": "MYCR.ST",
+      "company": "Mycronic AB (publ)",
+      "published_at": "2026-12-28T08:00:00+01:00",
+      "title": "Mycronic erhåller order på sju SLX-maskritare",
+      "link": "https://mfn.se/a/mycronic/mycronic-erhaller-order-pa-sju-slx-maskritare",
+      "source": "MFN",
+      "summary": "Mycronic erhåller order på sju SLX-maskritare 2026-12-28 08:00:00 Mycronic AB (publ) har erhållit en order på sju SLX-maskritare från en befintlig kund, för leverans till USA, Europa och Asien. Ordervärdet ligger i intervallet 44-47 MUSD. Två SLX är planerade att levereras under det fjärde kvartalet 2027, tre SLX under 2029 och två SLX under 2030. Leveranskvartal för systemen som ska levereras under 2029 och 2030 kommer att kommuniceras närmare leveranstidpunkt. Den laserbaserade maskritaren SLX möter en stigande efterfrågan på fotomasker till halvledarindustrin, samt ett ersättnings- och moderniseringsbehov. Fotomasker tillverkade av laserba",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "order"
+      ],
+      "relevance": "review",
+      "relevance_reason": "commercial_needs_materiality_review:order",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "39d5d04cecba0d3e"
+    },
     {
       "ticker": "KAMBI.ST",
       "company": "Kambi Group plc",

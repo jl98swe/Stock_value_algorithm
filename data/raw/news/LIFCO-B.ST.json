@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-25T22:57:17+01:00",
+  "generated_at": "2026-12-29T01:58:57+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/lifco",
   "items": [
+    {
+      "ticker": "LIFCO-B.ST",
+      "company": "Lifco AB (publ)",
+      "published_at": "2026-12-28T08:00:00+01:00",
+      "title": "Lifco förvärvar Ravelli i Italien",
+      "link": "https://mfn.se/a/lifco/lifco-forvarvar-ravelli-i-italien",
+      "source": "MFN",
+      "summary": "Lifco förvärvar Ravelli i Italien 2026-12-28 08:00:00 Lifco har tecknat avtal om att förvärva majoriteten av aktierna i det italienska bolaget Ravelli S.p.A . Ravelli är en nischad distributör av dentalprodukter. Ravelli omsatte cirka 8,0 MEUR 2025. Bolaget är baserat i Settimo Milanese i Milano, Italien och har 13 anställda. Ravelli kommer att konsolideras i affärsområdet Dental. Konsolidering beräknas ske i första kvartalet 2027. Förvärvet kommer inte att ha någon väsentlig effekt på Lifcos resultat och finansiella ställning under 2027. Läs mer på ravellispa.it . För mer information kontakta gärna: Per Waldemarson VD och koncernchef E-post:",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "14969cc5164b7541"
+    },
     {
       "ticker": "LIFCO-B.ST",
       "company": "Lifco AB (publ)",
