@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-29T23:43:16+01:00",
+  "generated_at": "2026-12-30T23:48:14+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/trelleborg",
   "items": [
+    {
+      "ticker": "TREL-B.ST",
+      "company": "Trelleborg AB (publ)",
+      "published_at": "2026-12-30T16:30:00+01:00",
+      "title": "Trelleborg slutför förvärvet av Tri-Mack",
+      "link": "https://mfn.se/a/trelleborg/trelleborg-slutfor-forvarvet-av-tri-mack",
+      "source": "MFN",
+      "summary": "Trelleborg slutför förvärvet av Tri-Mack 2026-12-30 16:30:00 Trelleborgkoncernen har slutfört förvärvet av amerikanska Tri-Mack Plastics Manufacturing Corp., som tillverkar avancerade komposit- och plastkomponenter för flygplansstrukturer och flygmotorer. Förvärvet ökar Trelleborgs närvaro i den växande flygindustrin och stärker koncernens position inom högpresterande termoplastlösningar. Tri-Mack grundades 1974 och är en etablerad leverantör till flygindustrin med specialistkompetens inom högpresterande termoplaster och kompositmaterial. Bolagets vertikalt integrerade anläggning i Bristol, Rhode Island, USA, har en egen verktygsverkstad. Ava",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "acquisition"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:acquisition",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "f07a800db3ac5cbc"
+    },
     {
       "ticker": "TREL-B.ST",
       "company": "Trelleborg AB (publ)",

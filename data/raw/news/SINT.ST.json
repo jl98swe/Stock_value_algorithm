@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-29T23:43:02+01:00",
+  "generated_at": "2026-12-30T23:47:57+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/sintercast",
   "items": [
+    {
+      "ticker": "SINT.ST",
+      "company": "SinterCast AB (publ)",
+      "published_at": "2026-12-30T08:00:00+01:00",
+      "title": "New number of shares and votes in SinterCast",
+      "link": "https://mfn.se/a/sintercast/new-number-of-shares-and-votes-in-sintercast",
+      "source": "MFN",
+      "summary": "New number of shares and votes in SinterCast 2026-12-30 08:00:00 Press Release For Immediate Distribution [Stockholm, 30 December 2026] – The number of shares and votes in SinterCast AB (publ) increased by 785,300 during December 2026 as a result of the directed share issue to Daimler Truck AG approved by the Extraordinary General Meeting on 18 December 2026. As of 30 December 2026, the total number of shares and votes in SinterCast AB (publ) amounts to 7,852,832. SinterCast holds 25,223 treasury shares. For further information, please contact: Dr Vítor Anjos President & CEO SinterCast AB Mobile: +46 764 924 633 E-mail: vitor.anjos@sintercast",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "capital"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:capital",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "73a02b9fc4209035"
+    },
     {
       "ticker": "SINT.ST",
       "company": "SinterCast AB (publ)",

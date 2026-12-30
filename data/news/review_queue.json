@@ -1,7 +1,95 @@
 {
-  "generated_at": "2026-12-29T23:43:31+01:00",
+  "generated_at": "2026-12-30T23:48:31+01:00",
   "description": "Osäkra MFN-poster som inte visas automatiskt som N.",
   "items": [
+    {
+      "ticker": "INDU-A.ST",
+      "company": "AB Industrivärden (publ)",
+      "published_at": "2026-12-30T10:00:00+01:00",
+      "title": "Nytt antal röster och utestående aktier",
+      "link": "https://mfn.se/a/industrivarden/nytt-antal-roster-och-utestaende-aktier-14",
+      "source": "MFN",
+      "summary": "Nytt antal röster och utestående aktier 2026-12-30 10:00:00 Bolaget har en skyldighet enligt lag att offentliggöra uppgifter om en förändring i totala antalet aktier eller röster i bolaget. Vid årsstämman 2011 infördes ett omvandlingsförbehåll i Industrivärdens bolagsordning. Aktieägare har rätt att när som helst begära omvandling av A-aktier till C-aktier. Under december månad 2026 omvandlades 21 A-aktier till 21 C-aktier. Efter omvandlingarna uppgår antalet röster i bolaget till 232 756 785,7. Det totala antalet registrerade aktier i bolaget uppgår till 431 899 108, varav 210 629 861 A-aktier och 221 269 247 C-aktier. Stockholm den 30 decem",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "badd8424f3c13a8a"
+    },
+    {
+      "ticker": "TEL2-B.ST",
+      "company": "Tele2 AB (publ)",
+      "published_at": "2026-12-30T09:00:00+01:00",
+      "title": "Tele2 AB: Förändring av antalet röster i Tele2",
+      "link": "https://mfn.se/cis/a/tele2/tele2-ab-forandring-av-antalet-roster-i-tele2-a7f5116f",
+      "source": "MFN",
+      "summary": "Tele2 AB: Förändring av antalet röster i Tele2 2026-12-30 09:00:00 Stockholm - Tele2 AB (\"Tele2\" eller \"Bolaget\") (Nasdaq Stockholm: TEL2 A och TEL2 B) meddelade idag att det sammanlagda antalet röster i Tele2 har minskat. Ägare av 1 082 500 A-aktier i Tele2 har begärt omvandling av dessa till B-aktier i enlighet med det omvandlingsförbehåll som anges i § 5 i Bolagets bolagsordning. Antalet aktier i Tele2 uppgår per den 30 december 2026 till 697 721 597 aktier, varav 3 378 110 A-aktier med tio röster vardera och 691 743 487 B-aktier med en röst vardera samt 2 600 000 C-aktier med en röst vardera. Det totala antalet röster i Bolaget uppgår til",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "c135536748dc11f8"
+    },
+    {
+      "ticker": "ESSITY-B.ST",
+      "company": "Essity B",
+      "published_at": "2026-12-30T08:00:00+01:00",
+      "title": "Essity: Conversion of shares",
+      "link": "https://mfn.se/cis/a/essity/essity-conversion-of-shares-b8d1b7bb",
+      "source": "MFN",
+      "summary": "Essity: Conversion of shares 2026-12-30 08:00:00 According to Essity's articles of association, owners of Class A shares have the right to have such shares converted to Class B shares. Conversion reduces the total number of votes in the company. When such a conversion has occurred, the company is obligated by law to disclose any such changes in this manner. In December, at the request of shareholders, 3,660,000 Class A shares were converted to Class B shares. The total number of votes in the company thereafter amounts to 1,127,670,810. The total number of registered shares in the company amounts to 681,945,171 of which 49,525,071 are Class A ",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "65441325325a9e2c"
+    },
+    {
+      "ticker": "SAVE.ST",
+      "company": "Nordnet AB (publ)",
+      "published_at": "2026-12-30T06:00:00+01:00",
+      "title": "Aktiehandel december: Storbanker och gruvjättar i topp när Nvidia behöll greppet",
+      "link": "https://mfn.se/cis/a/nordnet/aktiehandel-december-storbanker-och-gruvjattar-i-topp-nar-nvidia-beholl-greppet-01f9153a",
+      "source": "MFN",
+      "summary": "Aktiehandel december: Storbanker och gruvjättar i topp när Nvidia behöll greppet 2026-12-30 06:00:00 - Efter november månads stora fokus på amerikanska teknikjättar såg vi ett skifte i spararnas köpmönster under december. Tre storbanker tog plats i toppen samtidigt som gruvrelaterade aktier lockade köpare. Nvidia behöll dock sin roll som storfavorit och klev högst upp på köplistan, konstaterar Carl-Henrik Söderberg, sparekonom på Nordnet. Bottenfiske i pressade banker och råvarubolag - Efter höstens intensiva USA- och AI-fokus sökte sig svenska privatsparare hemåt igen mot slutet av året. Intresset riktades då främst mot storbankerna efter en",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "bd1b9d81969fa3a8"
+    },
     {
       "ticker": "ASSA-B.ST",
       "company": "Assa Abloy",
