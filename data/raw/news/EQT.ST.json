@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-30T23:46:12+01:00",
+  "generated_at": "2026-12-31T23:37:35+01:00",
   "source": "MFN",
   "source_url": "https://mfn.se/all/a/eqt",
   "items": [
+    {
+      "ticker": "EQT.ST",
+      "company": "EQT",
+      "published_at": "2026-12-31T16:13:14+01:00",
+      "title": "EQT portfolio company Cerba HealthCare to change ownership",
+      "link": "https://mfn.se/cis/a/eqt/eqt-portfolio-company-cerba-healthcare-to-change-ownership-c4ad597a",
+      "source": "MFN",
+      "summary": "EQT portfolio company Cerba HealthCare to change ownership 2026-12-31 16:13:14 Cerba HealthCare (\"Cerba\" or \"the Company\"), a European provider of routine, specialty and research medical lab testing, today announced the signing of a lock-up agreement as part of a financial restructuring, resulting in a transition of ownership. Under the agreement, first-lien lenders will become the majority shareholders in Cerba, with EQT IX (\"EQT\") retaining a small minority stake in the Company. The Company's biologists and managers will remain shareholders. EQT acquired a majority stake in Cerba in 2021, attracted by the Company's scientific expertise and ",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "restructuring"
+      ],
+      "relevance": "keep",
+      "relevance_reason": "material:restructuring",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "05f073ba77bba585"
+    },
     {
       "ticker": "EQT.ST",
       "company": "EQT",

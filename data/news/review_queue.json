@@ -1,7 +1,51 @@
 {
-  "generated_at": "2026-12-30T23:48:31+01:00",
+  "generated_at": "2026-12-31T23:39:25+01:00",
   "description": "Osäkra MFN-poster som inte visas automatiskt som N.",
   "items": [
+    {
+      "ticker": "ZZ-B.ST",
+      "company": "Zinzino AB (publ)",
+      "published_at": "2026-12-31T16:00:00+01:00",
+      "title": "Zinzino når två miljoner genomförda BalanceTest globalt - en fördubbling sedan 2023",
+      "link": "https://mfn.se/cis/a/zinzino/zinzino-nar-tva-miljoner-genomforda-balancetest-globalt-en-fordubbling-sedan-2023-0ed940e4",
+      "source": "MFN",
+      "summary": "Zinzino når två miljoner genomförda BalanceTest globalt - en fördubbling sedan 2023 2026-12-31 16:00:00 Milstolpen visar omfattningen av Zinzinos testbaserade näringskoncept. I Sverige äter en minskande andel fisk och skaldjur regelbundet, samtidigt som många redan följer sina egna hälsodata digitalt. GÖTEBORG, 31 december 2026 - Zinzino har nått två miljoner genomförda BalanceTest världen över, dubbelt så många som när bolaget passerade en miljon tester 2023. Testet är utgångspunkten i Zinzinos Balance Concept: kunden mäter sin fettsyraprofil, kan använda kosttillskottet BalanceOil+, en unik blandning av omega-3 från små, vildfångade fiskar,",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "7d2d2c1e03fcfb2d"
+    },
+    {
+      "ticker": "SAVE.ST",
+      "company": "Nordnet AB (publ)",
+      "published_at": "2026-12-31T08:01:09+01:00",
+      "title": "Nordnet Pulssi Q4: Sijoittajien luottamus nousi vuoden korkeimmalle tasolle",
+      "link": "https://mfn.se/cis/a/nordnet/nordnet-pulssi-q4-sijoittajien-luottamus-nousi-vuoden-korkeimmalle-tasolle-82747d22",
+      "source": "MFN",
+      "summary": "Nordnet Pulssi Q4: Sijoittajien luottamus nousi vuoden korkeimmalle tasolle 2026-12-31 08:01:09 Suomalaissijoittajien usko omiin kykyihinsä vahvistui vuoden loppua kohti. Säästömahdollisuuksiinsa sijoittajat suhtautuvat edelleen myönteisesti. Jos sijoittajille annettaisiin nyt 1 000 euroa, kotimaiset osakkeet houkuttelisivat edelleen eniten. Sijoittamisen kuumin ilmiö on yhä tekoäly, mutta vastauksissa näkyy myös uusia teemoja. Tiedot selviävät Nordnet Pulssi -kyselyn neljännen vuosineljänneksen tuloksista, joihin vastasi noin 1 400 sijoittajaa. Minne 1 000 euroa sijoitettaisiin nyt? Naiset suosivat rahastoja, miehet ETF:iä Kysyttäessä, mihin",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "552089c2510c058c"
+    },
     {
       "ticker": "INDU-A.ST",
       "company": "AB Industrivärden (publ)",
