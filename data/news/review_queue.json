@@ -1,7 +1,29 @@
 {
-  "generated_at": "2026-12-31T23:39:25+01:00",
+  "generated_at": "2027-01-01T23:42:28+01:00",
   "description": "Osäkra MFN-poster som inte visas automatiskt som N.",
   "items": [
+    {
+      "ticker": "SAVE.ST",
+      "company": "Nordnet AB (publ)",
+      "published_at": "2027-01-01T07:30:00+01:00",
+      "title": "Nordnets kunder økte aksjeeksponeringen i desember - Nvidia mest kjøpt og Frontline mest solgt",
+      "link": "https://mfn.se/cis/a/nordnet/nordnets-kunder-okte-aksjeeksponeringen-i-desember-nvidia-mest-kjopt-og-frontline-mest-solgt-9c03595c",
+      "source": "MFN",
+      "summary": "Nordnets kunder økte aksjeeksponeringen i desember - Nvidia mest kjøpt og Frontline mest solgt 2027-01-01 07:30:00 Oslo Børs steg rundt 5 prosent i desember og satte ny rekord i romjulen, selv om rentene holdt seg høye og Nvidia svingte kraftig. Nordnet-kundene nettokjøpte Nvidia mest, og var samtidig selektive, med både kjøp og salg i teknologi, shipping og forsvar. Nvidia på toppen av kjøpslisten Nvidia svingte kraftig i desember. Aksjen var på det meste ned rundt 50 prosent fra toppen i oktober, men steg nesten 12 prosent den 17. desember. Kundene nettokjøpte aller mest av Nvidia i desember, foran DNB, Vår Energi og Norsk Hydro. Kundene va",
+      "is_regulatory": false,
+      "categories": [
+        "news",
+        "other"
+      ],
+      "relevance": "review",
+      "relevance_reason": "no_high_confidence_rule",
+      "review_status": "unreviewed",
+      "classification": "unreviewed",
+      "lock_action": "none",
+      "review_note": "",
+      "event_type": "news",
+      "event_id": "117fd12163a5a7cb"
+    },
     {
       "ticker": "ZZ-B.ST",
       "company": "Zinzino AB (publ)",
