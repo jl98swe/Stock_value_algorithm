@@ -1,333 +1,332 @@
 ticker,report_date_start,report_date_end,date_status,expected_eps,expected_eps_low,expected_eps_high,expected_eps_currency,expected_eps_metric,expected_eps_verified,source,observed_date
-AAK.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-AAK.ST,2027-02-05,2027-02-05,confirmed,3.2775,3.15,3.45,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
 AAK.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-ABB.ST,2027-01-28,2027-01-28,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-ABB.ST,2027-01-28,2027-01-28,confirmed,1.02,0.94,1.1,USD,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+AAK.ST,2027-02-05,2027-02-05,confirmed,3.2775,3.15,3.45,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+AAK.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 ABB.ST,2027-01-28,2027-01-28,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-ADDT-B.ST,2027-02-02,2027-02-02,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-ADDT-B.ST,2027-02-02,2027-02-02,confirmed,2.43866,2.22597,2.8,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+ABB.ST,2027-01-28,2027-01-28,confirmed,1.02,0.94,1.1,USD,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+ABB.ST,2027-01-28,2027-01-28,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 ADDT-B.ST,2027-02-02,2027-02-02,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-ALIG.ST,2027-02-10,2027-02-10,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-ALIG.ST,2027-02-10,2027-02-10,confirmed,,,,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+ADDT-B.ST,2027-02-02,2027-02-02,confirmed,2.43866,2.22597,2.8,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+ADDT-B.ST,2027-02-02,2027-02-02,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 ALIG.ST,2027-02-10,2027-02-10,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-ALIV-SDB.ST,2027-01-29,2027-01-29,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-ALIV-SDB.ST,2027-01-29,2027-01-29,confirmed,3.409,3.307,3.58,USD,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+ALIG.ST,2027-02-10,2027-02-10,confirmed,,,,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+ALIG.ST,2027-02-10,2027-02-10,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 ALIV-SDB.ST,2027-01-29,2027-01-29,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-ALLEI.ST,2027-01-27,2027-01-27,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-ALLEI.ST,2027-01-27,2027-01-27,confirmed,1.3125,1.18,1.43,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+ALIV-SDB.ST,2027-01-29,2027-01-29,confirmed,3.409,3.307,3.58,USD,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+ALIV-SDB.ST,2027-01-29,2027-01-29,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 ALLEI.ST,2027-01-27,2027-01-27,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-ANOD-B.ST,2027-02-09,2027-02-09,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-ANOD-B.ST,2027-02-09,2027-02-09,confirmed,1.03377,0.97,1.13,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+ALLEI.ST,2027-01-27,2027-01-27,confirmed,1.3125,1.18,1.43,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+ALLEI.ST,2027-01-27,2027-01-27,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 ANOD-B.ST,2027-02-09,2027-02-09,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-ARJO-B.ST,2027-01-28,2027-01-28,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-ARJO-B.ST,2027-01-28,2027-01-28,confirmed,0.6616,0.64479,0.68,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+ANOD-B.ST,2027-02-09,2027-02-09,confirmed,1.03377,0.97,1.13,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+ANOD-B.ST,2027-02-09,2027-02-09,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 ARJO-B.ST,2027-01-28,2027-01-28,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-ASSA-B.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-ASSA-B.ST,2027-02-04,2027-02-04,confirmed,4.54724,4.25393,5.13,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+ARJO-B.ST,2027-01-28,2027-01-28,confirmed,0.6616,0.64479,0.68,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+ARJO-B.ST,2027-01-28,2027-01-28,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 ASSA-B.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-ATCO-A.ST,2027-01-28,2027-01-28,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-ATCO-A.ST,2027-01-28,2027-01-28,confirmed,1.81678,1.73713,1.9,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+ASSA-B.ST,2027-02-04,2027-02-04,confirmed,4.54724,4.25393,5.13,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+ASSA-B.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 ATCO-A.ST,2027-01-28,2027-01-28,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-ATCO-B.ST,2027-01-28,2027-01-28,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-ATCO-B.ST,2027-01-28,2027-01-28,confirmed,,,,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+ATCO-A.ST,2027-01-28,2027-01-28,confirmed,1.81678,1.73713,1.9,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+ATCO-A.ST,2027-01-28,2027-01-28,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 ATCO-B.ST,2027-01-28,2027-01-28,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-ATRLJ-B.ST,2027-01-27,2027-01-27,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-ATRLJ-B.ST,2027-01-27,2027-01-27,confirmed,0.42,0.42,0.42,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+ATCO-B.ST,2027-01-28,2027-01-28,confirmed,,,,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+ATCO-B.ST,2027-01-28,2027-01-28,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 ATRLJ-B.ST,2027-01-27,2027-01-27,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-ATT.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-ATT.ST,2027-02-04,2027-02-04,confirmed,1.85,1.85,1.85,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+ATRLJ-B.ST,2027-01-27,2027-01-27,confirmed,0.42,0.42,0.42,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+ATRLJ-B.ST,2027-01-27,2027-01-27,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 ATT.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-AXFO.ST,2027-01-28,2027-01-28,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-AXFO.ST,2027-01-28,2027-01-28,confirmed,2.8025,2.72,2.92,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+ATT.ST,2027-02-04,2027-02-04,confirmed,1.85,1.85,1.85,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+ATT.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 AXFO.ST,2027-01-28,2027-01-28,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-AZA.ST,2027-01-22,2027-01-22,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
+AXFO.ST,2027-01-28,2027-01-28,confirmed,2.8025,2.72,2.92,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+AXFO.ST,2027-01-28,2027-01-28,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 AZA.ST,2027-01-22,2027-01-22,confirmed,4.70038,4.48,4.80553,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
-AZN.ST,2027-02-09,2027-02-09,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-AZN.ST,2027-02-09,2027-02-09,confirmed,2.37,2.33,2.45,USD,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+AZA.ST,2027-01-22,2027-01-22,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 AZN.ST,2027-02-09,2027-02-09,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-BAHN-B.ST,2027-02-16,2027-02-16,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
+AZN.ST,2027-02-09,2027-02-09,confirmed,2.37,2.33,2.45,USD,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+AZN.ST,2027-02-09,2027-02-09,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 BAHN-B.ST,2027-02-16,2027-02-16,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-BALD-B.ST,2027-02-12,2027-02-12,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
 BALD-B.ST,2027-02-12,2027-02-12,confirmed,1.14,1.14,1.14,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
-BEIA-B.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-BEIA-B.ST,2027-02-04,2027-02-04,confirmed,3.46333,3.3,3.6,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+BALD-B.ST,2027-02-12,2027-02-12,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 BEIA-B.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-BEIJ-B.ST,2027-01-29,2027-01-29,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-BEIJ-B.ST,2027-01-29,2027-01-29,confirmed,1.14667,1.05,1.24,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+BEIA-B.ST,2027-02-04,2027-02-04,confirmed,3.46333,3.3,3.6,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+BEIA-B.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 BEIJ-B.ST,2027-01-29,2027-01-29,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-BERG-B.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-BERG-B.ST,2027-02-05,2027-02-05,confirmed,2.35,2.3,2.4,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+BEIJ-B.ST,2027-01-29,2027-01-29,confirmed,1.14667,1.05,1.24,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+BEIJ-B.ST,2027-01-29,2027-01-29,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 BERG-B.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-BETS-B.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-BETS-B.ST,2027-02-04,2027-02-04,confirmed,2.8235,2.668,2.979,EUR,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+BERG-B.ST,2027-02-05,2027-02-05,confirmed,2.35,2.3,2.4,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+BERG-B.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 BETS-B.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-BILI-A.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-BILI-A.ST,2027-02-05,2027-02-05,confirmed,3.445,3.38,3.51,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+BETS-B.ST,2027-02-04,2027-02-04,confirmed,2.8235,2.668,2.979,EUR,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+BETS-B.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 BILI-A.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-BIOG-B.ST,2027-02-12,2027-02-12,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-BIOG-B.ST,2027-02-12,2027-02-12,confirmed,1.205,1.0,1.41,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+BILI-A.ST,2027-02-05,2027-02-05,confirmed,3.445,3.38,3.51,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+BILI-A.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 BIOG-B.ST,2027-02-12,2027-02-12,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-BOL.ST,2027-02-03,2027-02-03,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-BOL.ST,2027-02-03,2027-02-03,confirmed,9.6625,6.8,13.37,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+BIOG-B.ST,2027-02-12,2027-02-12,confirmed,1.205,1.0,1.41,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+BIOG-B.ST,2027-02-12,2027-02-12,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 BOL.ST,2027-02-03,2027-02-03,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-BORG.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
+BOL.ST,2027-02-03,2027-02-03,confirmed,9.6625,6.8,13.37,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+BOL.ST,2027-02-03,2027-02-03,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 BORG.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-BRAV.ST,2027-02-10,2027-02-10,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-BRAV.ST,2027-02-10,2027-02-10,confirmed,2.83333,2.62,2.98,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+BORG.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 BRAV.ST,2027-02-10,2027-02-10,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-BTS-B.ST,2027-02-19,2027-02-19,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-BTS-B.ST,2027-02-19,2027-02-19,confirmed,,,,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+BRAV.ST,2027-02-10,2027-02-10,confirmed,2.83333,2.62,2.98,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+BRAV.ST,2027-02-10,2027-02-10,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 BTS-B.ST,2027-02-19,2027-02-19,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-CAST.ST,2027-02-12,2027-02-12,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-CAST.ST,2027-02-12,2027-02-12,confirmed,2.24804,2.11,2.4,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+BTS-B.ST,2027-02-19,2027-02-19,confirmed,,,,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+BTS-B.ST,2027-02-19,2027-02-19,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 CAST.ST,2027-02-12,2027-02-12,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-CATE.ST,2027-02-19,2027-02-19,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-CATE.ST,2027-02-19,2027-02-19,confirmed,7.07,7.03,7.11,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+CAST.ST,2027-02-12,2027-02-12,confirmed,2.24804,2.11,2.4,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+CAST.ST,2027-02-12,2027-02-12,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 CATE.ST,2027-02-19,2027-02-19,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-CIBUS.ST,2027-02-18,2027-02-18,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-CIBUS.ST,2027-02-18,2027-02-18,confirmed,,,,EUR,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+CATE.ST,2027-02-19,2027-02-19,confirmed,7.07,7.03,7.11,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+CATE.ST,2027-02-19,2027-02-19,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 CIBUS.ST,2027-02-18,2027-02-18,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-CLA-B.ST,2027-02-03,2027-02-03,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-CLA-B.ST,2027-02-03,2027-02-03,confirmed,0.695,0.66,0.73,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+CIBUS.ST,2027-02-18,2027-02-18,confirmed,,,,EUR,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+CIBUS.ST,2027-02-18,2027-02-18,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 CLA-B.ST,2027-02-03,2027-02-03,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-CLAS-B.ST,2027-03-10,2027-03-10,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-CLAS-B.ST,2027-03-10,2027-03-10,confirmed,9.93928,9.75,10.41714,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+CLA-B.ST,2027-02-03,2027-02-03,confirmed,0.695,0.66,0.73,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+CLA-B.ST,2027-02-03,2027-02-03,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 CLAS-B.ST,2027-03-10,2027-03-10,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-COOR.ST,2027-02-11,2027-02-11,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-COOR.ST,2027-02-11,2027-02-11,confirmed,1.1649,1.12979,1.2,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+CLAS-B.ST,2027-03-10,2027-03-10,confirmed,9.93928,9.75,10.41714,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+CLAS-B.ST,2027-03-10,2027-03-10,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 COOR.ST,2027-02-11,2027-02-11,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-CTT.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-CTT.ST,2027-02-05,2027-02-05,confirmed,,,,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+COOR.ST,2027-02-11,2027-02-11,confirmed,1.1649,1.12979,1.2,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+COOR.ST,2027-02-11,2027-02-11,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 CTT.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-DIOS.ST,2027-02-12,2027-02-12,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-DIOS.ST,2027-02-12,2027-02-12,confirmed,,,,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+CTT.ST,2027-02-05,2027-02-05,confirmed,,,,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+CTT.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 DIOS.ST,2027-02-12,2027-02-12,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-DOM.ST,2027-01-28,2027-01-28,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-DOM.ST,2027-01-28,2027-01-28,confirmed,1.14242,-0.0603,4.4,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+DIOS.ST,2027-02-12,2027-02-12,confirmed,,,,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+DIOS.ST,2027-02-12,2027-02-12,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 DOM.ST,2027-01-28,2027-01-28,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-DUNI.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-DUNI.ST,2027-02-05,2027-02-05,confirmed,,,,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+DOM.ST,2027-01-28,2027-01-28,confirmed,1.14242,-0.0603,4.4,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+DOM.ST,2027-01-28,2027-01-28,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 DUNI.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-DYVOX.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-DYVOX.ST,2027-02-04,2027-02-04,confirmed,1.21,1.21,1.21,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+DUNI.ST,2027-02-05,2027-02-05,confirmed,,,,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+DUNI.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 DYVOX.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-EAST.ST,2027-02-09,2027-02-09,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-EAST.ST,2027-02-09,2027-02-09,confirmed,0.774,0.774,0.774,EUR,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+DYVOX.ST,2027-02-04,2027-02-04,confirmed,1.21,1.21,1.21,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+DYVOX.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 EAST.ST,2027-02-09,2027-02-09,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-EKTA-B.ST,2027-02-25,2027-02-25,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-EKTA-B.ST,2027-02-25,2027-02-25,confirmed,0.98495,0.92088,1.05,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+EAST.ST,2027-02-09,2027-02-09,confirmed,0.774,0.774,0.774,EUR,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+EAST.ST,2027-02-09,2027-02-09,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 EKTA-B.ST,2027-02-25,2027-02-25,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-EMBRAC-B.ST,2027-02-11,2027-02-11,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-EMBRAC-B.ST,2027-02-11,2027-02-11,confirmed,1.67516,1.4,1.81549,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+EKTA-B.ST,2027-02-25,2027-02-25,confirmed,0.98495,0.92088,1.05,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+EKTA-B.ST,2027-02-25,2027-02-25,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 EMBRAC-B.ST,2027-02-11,2027-02-11,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-EPI-A.ST,2027-01-26,2027-01-26,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-EPI-A.ST,2027-01-26,2027-01-26,confirmed,2.45043,2.37,2.57,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+EMBRAC-B.ST,2027-02-11,2027-02-11,confirmed,1.67516,1.4,1.81549,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+EMBRAC-B.ST,2027-02-11,2027-02-11,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 EPI-A.ST,2027-01-26,2027-01-26,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-EPI-B.ST,2027-01-26,2027-01-26,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-EPI-B.ST,2027-01-26,2027-01-26,confirmed,,,,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+EPI-A.ST,2027-01-26,2027-01-26,confirmed,2.45043,2.37,2.57,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+EPI-A.ST,2027-01-26,2027-01-26,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 EPI-B.ST,2027-01-26,2027-01-26,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-EQL.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
+EPI-B.ST,2027-01-26,2027-01-26,confirmed,,,,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+EPI-B.ST,2027-01-26,2027-01-26,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 EQL.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-EQT.ST,2027-01-26,2027-01-26,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-EQT.ST,2027-01-26,2027-01-26,confirmed,,,,EUR,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+EQL.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 EQT.ST,2027-01-26,2027-01-26,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-ERIC-B.ST,2027-01-22,2027-01-22,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-ERIC-B.ST,2027-01-22,2027-01-22,confirmed,2.84466,2.35864,3.27,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+EQT.ST,2027-01-26,2027-01-26,confirmed,,,,EUR,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+EQT.ST,2027-01-26,2027-01-26,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 ERIC-B.ST,2027-01-22,2027-01-22,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-ESSITY-B.ST,2027-01-21,2027-01-21,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-ESSITY-B.ST,2027-01-21,2027-01-21,confirmed,4.58236,4.31182,5.02,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+ERIC-B.ST,2027-01-22,2027-01-22,confirmed,2.84466,2.35864,3.27,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+ERIC-B.ST,2027-01-22,2027-01-22,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 ESSITY-B.ST,2027-01-21,2027-01-21,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-EVO.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-EVO.ST,2027-02-04,2027-02-04,confirmed,1.41565,1.4,1.49,EUR,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+ESSITY-B.ST,2027-01-21,2027-01-21,confirmed,4.58236,4.31182,5.02,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+ESSITY-B.ST,2027-01-21,2027-01-21,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 EVO.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-FABG.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-FABG.ST,2027-02-05,2027-02-05,confirmed,1.09067,1.08,1.10134,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+EVO.ST,2027-02-04,2027-02-04,confirmed,1.41565,1.4,1.49,EUR,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+EVO.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 FABG.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-FOI-B.ST,2027-02-09,2027-02-09,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-FOI-B.ST,2027-02-09,2027-02-09,confirmed,,,,EUR,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+FABG.ST,2027-02-05,2027-02-05,confirmed,1.09067,1.08,1.10134,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+FABG.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 FOI-B.ST,2027-02-09,2027-02-09,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-GENO.ST,2027-02-11,2027-02-11,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
+FOI-B.ST,2027-02-09,2027-02-09,confirmed,,,,EUR,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+FOI-B.ST,2027-02-09,2027-02-09,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 GENO.ST,2027-02-11,2027-02-11,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-GETI-B.ST,2027-01-26,2027-01-26,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-GETI-B.ST,2027-01-26,2027-01-26,confirmed,4.74867,4.34637,5.29,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+GENO.ST,2027-02-11,2027-02-11,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 GETI-B.ST,2027-01-26,2027-01-26,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-HANZA.ST,2027-02-23,2027-02-23,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-HANZA.ST,2027-02-23,2027-02-23,confirmed,2.61,2.59,2.63,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+GETI-B.ST,2027-01-26,2027-01-26,confirmed,4.74867,4.34637,5.29,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+GETI-B.ST,2027-01-26,2027-01-26,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 HANZA.ST,2027-02-23,2027-02-23,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-HEXA-B.ST,2027-01-28,2027-01-28,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-HEXA-B.ST,2027-01-28,2027-01-28,confirmed,0.08839,0.07137,0.1,EUR,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+HANZA.ST,2027-02-23,2027-02-23,confirmed,2.61,2.59,2.63,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+HANZA.ST,2027-02-23,2027-02-23,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 HEXA-B.ST,2027-01-28,2027-01-28,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-HMS.ST,2027-01-28,2027-01-28,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-HMS.ST,2027-01-28,2027-01-28,confirmed,4.17229,3.76,4.49,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+HEXA-B.ST,2027-01-28,2027-01-28,confirmed,0.08839,0.07137,0.1,EUR,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+HEXA-B.ST,2027-01-28,2027-01-28,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 HMS.ST,2027-01-28,2027-01-28,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-HOLM-A.ST,2027-02-02,2027-02-02,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
+HMS.ST,2027-01-28,2027-01-28,confirmed,4.17229,3.76,4.49,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+HMS.ST,2027-01-28,2027-01-28,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 HOLM-A.ST,2027-02-02,2027-02-02,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-HPOL-B.ST,2027-02-01,2027-02-01,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-HPOL-B.ST,2027-02-01,2027-02-01,confirmed,1.522,1.23,1.99,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+HOLM-A.ST,2027-02-02,2027-02-02,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 HPOL-B.ST,2027-02-01,2027-02-01,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-HTRO.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-HTRO.ST,2027-02-04,2027-02-04,confirmed,0.525,0.5,0.55,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+HPOL-B.ST,2027-02-01,2027-02-01,confirmed,1.522,1.23,1.99,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+HPOL-B.ST,2027-02-01,2027-02-01,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 HTRO.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-HUFV-A.ST,2027-02-11,2027-02-11,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-HUFV-A.ST,2027-02-11,2027-02-11,confirmed,1.31144,1.22,1.40288,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+HTRO.ST,2027-02-04,2027-02-04,confirmed,0.525,0.5,0.55,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+HTRO.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 HUFV-A.ST,2027-02-11,2027-02-11,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-INDT.ST,2027-01-27,2027-01-27,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-INDT.ST,2027-01-27,2027-01-27,confirmed,,,,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+HUFV-A.ST,2027-02-11,2027-02-11,confirmed,1.31144,1.22,1.40288,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+HUFV-A.ST,2027-02-11,2027-02-11,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 INDT.ST,2027-01-27,2027-01-27,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-INDU-A.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
+INDT.ST,2027-01-27,2027-01-27,confirmed,,,,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+INDT.ST,2027-01-27,2027-01-27,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 INDU-A.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-INTRUM.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-INTRUM.ST,2027-02-04,2027-02-04,confirmed,,,,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+INDU-A.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 INTRUM.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-INVE-A.ST,2027-01-22,2027-01-22,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
+INTRUM.ST,2027-02-04,2027-02-04,confirmed,,,,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+INTRUM.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 INVE-A.ST,2027-01-22,2027-01-22,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-INWI.ST,2027-02-09,2027-02-09,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-INWI.ST,2027-02-09,2027-02-09,confirmed,3.65,3.65,3.65,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+INVE-A.ST,2027-01-22,2027-01-22,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 INWI.ST,2027-02-09,2027-02-09,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-KAMBI.ST,2027-02-17,2027-02-17,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-KAMBI.ST,2027-02-17,2027-02-17,confirmed,0.19,0.19,0.19,EUR,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+INWI.ST,2027-02-09,2027-02-09,confirmed,3.65,3.65,3.65,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+INWI.ST,2027-02-09,2027-02-09,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 KAMBI.ST,2027-02-17,2027-02-17,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-KNOW.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-KNOW.ST,2027-02-05,2027-02-05,confirmed,2.36086,2.36086,2.36086,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+KAMBI.ST,2027-02-17,2027-02-17,confirmed,0.19,0.19,0.19,EUR,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+KAMBI.ST,2027-02-17,2027-02-17,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 KNOW.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-LAGR-B.ST,2027-02-03,2027-02-03,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-LAGR-B.ST,2027-02-03,2027-02-03,confirmed,1.90528,1.86056,1.95,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+KNOW.ST,2027-02-05,2027-02-05,confirmed,2.36086,2.36086,2.36086,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+KNOW.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 LAGR-B.ST,2027-02-03,2027-02-03,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-LIFCO-B.ST,2027-01-29,2027-01-29,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-LIFCO-B.ST,2027-01-29,2027-01-29,confirmed,2.67333,2.38,3.08,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+LAGR-B.ST,2027-02-03,2027-02-03,confirmed,1.90528,1.86056,1.95,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+LAGR-B.ST,2027-02-03,2027-02-03,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 LIFCO-B.ST,2027-01-29,2027-01-29,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-LIME.ST,2027-02-11,2027-02-11,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-LIME.ST,2027-02-11,2027-02-11,confirmed,2.645,2.6,2.69,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+LIFCO-B.ST,2027-01-29,2027-01-29,confirmed,2.67333,2.38,3.08,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+LIFCO-B.ST,2027-01-29,2027-01-29,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 LIME.ST,2027-02-11,2027-02-11,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-LOOMIS.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-LOOMIS.ST,2027-02-05,2027-02-05,confirmed,12.49,12.49,12.49,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+LIME.ST,2027-02-11,2027-02-11,confirmed,2.645,2.6,2.69,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+LIME.ST,2027-02-11,2027-02-11,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 LOOMIS.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-LUMI.ST,2027-02-18,2027-02-18,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
+LOOMIS.ST,2027-02-05,2027-02-05,confirmed,12.49,12.49,12.49,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+LOOMIS.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 LUMI.ST,2027-02-18,2027-02-18,confirmed,0.345,0.3,0.39,USD,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
-MCAP.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-MCAP.ST,2027-02-05,2027-02-05,confirmed,,,,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+LUMI.ST,2027-02-18,2027-02-18,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 MCAP.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-MCOV-B.ST,2027-02-10,2027-02-10,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-MCOV-B.ST,2027-02-10,2027-02-10,confirmed,,,,EUR,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+MCAP.ST,2027-02-05,2027-02-05,confirmed,,,,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+MCAP.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 MCOV-B.ST,2027-02-10,2027-02-10,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-MSAB-B.ST,2027-01-26,2027-01-26,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
+MCOV-B.ST,2027-02-10,2027-02-10,confirmed,,,,EUR,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+MCOV-B.ST,2027-02-10,2027-02-10,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 MSAB-B.ST,2027-01-26,2027-01-26,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-MTG-B.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-MTG-B.ST,2027-02-04,2027-02-04,confirmed,4.53,4.34,4.72,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+MSAB-B.ST,2027-01-26,2027-01-26,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 MTG-B.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-MTRS.ST,2027-01-28,2027-01-28,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-MTRS.ST,2027-01-28,2027-01-28,confirmed,1.67786,1.58106,1.77252,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+MTG-B.ST,2027-02-04,2027-02-04,confirmed,4.53,4.34,4.72,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+MTG-B.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 MTRS.ST,2027-01-28,2027-01-28,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-MYCR.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-MYCR.ST,2027-02-04,2027-02-04,confirmed,1.97492,1.62477,2.16,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+MTRS.ST,2027-01-28,2027-01-28,confirmed,1.67786,1.58106,1.77252,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+MTRS.ST,2027-01-28,2027-01-28,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 MYCR.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-NDA-SE.ST,2027-01-28,2027-01-28,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
+MYCR.ST,2027-02-04,2027-02-04,confirmed,1.97492,1.62477,2.16,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+MYCR.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 NDA-SE.ST,2027-01-28,2027-01-28,confirmed,0.36189,0.35757,0.37,EUR,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+NDA-SE.ST,2027-01-28,2027-01-28,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 NDA-SE.ST,2027-02-02,2027-02-02,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-NEWA-B.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-NEWA-B.ST,2027-02-04,2027-02-04,confirmed,2.56333,2.43,2.8,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
 NEWA-B.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-NIBE-B.ST,2027-02-17,2027-02-17,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-NIBE-B.ST,2027-02-17,2027-02-17,confirmed,0.59991,0.56,0.65,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+NEWA-B.ST,2027-02-04,2027-02-04,confirmed,2.56333,2.43,2.8,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+NEWA-B.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 NIBE-B.ST,2027-02-17,2027-02-17,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-NMAN.ST,2027-02-12,2027-02-12,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-NMAN.ST,2027-02-12,2027-02-12,confirmed,,,,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+NIBE-B.ST,2027-02-17,2027-02-17,confirmed,0.59991,0.56,0.65,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+NIBE-B.ST,2027-02-17,2027-02-17,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 NMAN.ST,2027-02-12,2027-02-12,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-NOLA-B.ST,2027-02-08,2027-02-08,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-NOLA-B.ST,2027-02-08,2027-02-08,confirmed,0.795,0.79,0.8,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+NMAN.ST,2027-02-12,2027-02-12,confirmed,,,,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+NMAN.ST,2027-02-12,2027-02-12,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 NOLA-B.ST,2027-02-08,2027-02-08,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-NORION.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
+NOLA-B.ST,2027-02-08,2027-02-08,confirmed,0.795,0.79,0.8,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+NOLA-B.ST,2027-02-08,2027-02-08,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 NORION.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
+NORION.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 PACT.ST,2027-02-12,2027-02-12,confirmed,,,,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
-PACT.ST,2027-02-16,2027-02-16,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
 PACT.ST,2027-02-16,2027-02-16,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-PEAB-B.ST,2027-02-03,2027-02-03,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-PEAB-B.ST,2027-02-03,2027-02-03,confirmed,3.84333,2.96,5.57,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+PACT.ST,2027-02-16,2027-02-16,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 PEAB-B.ST,2027-02-03,2027-02-03,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-PLAZ-B.ST,2027-01-29,2027-01-29,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-PLAZ-B.ST,2027-01-29,2027-01-29,confirmed,1.62,1.62,1.62,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+PEAB-B.ST,2027-02-03,2027-02-03,confirmed,3.84333,2.96,5.57,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+PEAB-B.ST,2027-02-03,2027-02-03,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 PLAZ-B.ST,2027-01-29,2027-01-29,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-PNDX-B.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-PNDX-B.ST,2027-02-04,2027-02-04,confirmed,4.76682,3.75,5.78363,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+PLAZ-B.ST,2027-01-29,2027-01-29,confirmed,1.62,1.62,1.62,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+PLAZ-B.ST,2027-01-29,2027-01-29,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 PNDX-B.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-REJL-B.ST,2027-02-11,2027-02-11,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-REJL-B.ST,2027-02-11,2027-02-11,confirmed,5.58,5.58,5.58,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+PNDX-B.ST,2027-02-04,2027-02-04,confirmed,4.76682,3.75,5.78363,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+PNDX-B.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 REJL-B.ST,2027-02-11,2027-02-11,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-SAAB-B.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-SAAB-B.ST,2027-02-05,2027-02-05,confirmed,5.79468,5.38,6.41644,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+REJL-B.ST,2027-02-11,2027-02-11,confirmed,5.58,5.58,5.58,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+REJL-B.ST,2027-02-11,2027-02-11,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 SAAB-B.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-SAGA-A.ST,2027-02-10,2027-02-10,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
+SAAB-B.ST,2027-02-05,2027-02-05,confirmed,5.79468,5.38,6.41644,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+SAAB-B.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 SAGA-A.ST,2027-02-10,2027-02-10,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-SAVE.ST,2027-01-27,2027-01-27,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-SAVE.ST,2027-01-27,2027-01-27,confirmed,3.67987,3.4527,3.84,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+SAGA-A.ST,2027-02-10,2027-02-10,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 SAVE.ST,2027-01-27,2027-01-27,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-SCA-B.ST,2027-01-29,2027-01-29,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
+SAVE.ST,2027-01-27,2027-01-27,confirmed,3.67987,3.4527,3.84,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+SAVE.ST,2027-01-27,2027-01-27,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 SCA-B.ST,2027-01-29,2027-01-29,confirmed,1.10905,0.92,1.34,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
-SCST.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-SCST.ST,2027-02-04,2027-02-04,confirmed,1.9,1.9,1.9,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+SCA-B.ST,2027-01-29,2027-01-29,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 SCST.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-SEB-A.ST,2027-01-27,2027-01-27,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
+SCST.ST,2027-02-04,2027-02-04,confirmed,1.9,1.9,1.9,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+SCST.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 SEB-A.ST,2027-01-27,2027-01-27,confirmed,4.00049,3.46301,4.3,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
-SECARE.ST,2027-02-11,2027-02-11,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-SECARE.ST,2027-02-11,2027-02-11,confirmed,0.30717,0.29434,0.32,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+SEB-A.ST,2027-01-27,2027-01-27,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 SECARE.ST,2027-02-11,2027-02-11,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-SECT-B.ST,2027-03-03,2027-03-03,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-SECT-B.ST,2027-03-03,2027-03-03,confirmed,1.03,1.02,1.04,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+SECARE.ST,2027-02-11,2027-02-11,confirmed,0.30717,0.29434,0.32,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+SECARE.ST,2027-02-11,2027-02-11,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 SECT-B.ST,2027-03-03,2027-03-03,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-SECU-B.ST,2027-01-27,2027-01-27,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-SECU-B.ST,2027-01-27,2027-01-27,confirmed,3.00726,1.89,3.56,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+SECT-B.ST,2027-03-03,2027-03-03,confirmed,1.03,1.02,1.04,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+SECT-B.ST,2027-03-03,2027-03-03,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 SECU-B.ST,2027-01-27,2027-01-27,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-SFAST.ST,2027-02-25,2027-02-25,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
+SECU-B.ST,2027-01-27,2027-01-27,confirmed,3.00726,1.89,3.56,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+SECU-B.ST,2027-01-27,2027-01-27,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 SFAST.ST,2027-02-25,2027-02-25,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-SHB-A.ST,2027-02-03,2027-02-03,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
+SFAST.ST,2027-02-25,2027-02-25,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 SHB-A.ST,2027-02-03,2027-02-03,confirmed,2.93948,2.89,3.0,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
-SHOT.ST,2027-02-17,2027-02-17,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-SHOT.ST,2027-02-17,2027-02-17,confirmed,1.7,1.7,1.7,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+SHB-A.ST,2027-02-03,2027-02-03,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 SHOT.ST,2027-02-17,2027-02-17,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-SINT.ST,2027-02-17,2027-02-17,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
+SHOT.ST,2027-02-17,2027-02-17,confirmed,1.7,1.7,1.7,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+SHOT.ST,2027-02-17,2027-02-17,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 SINT.ST,2027-02-17,2027-02-17,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-SOBI.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-SOBI.ST,2027-02-04,2027-02-04,confirmed,5.72,5.59,5.85,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+SINT.ST,2027-02-17,2027-02-17,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 SOBI.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-SVED-B.ST,2027-02-03,2027-02-03,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
+SOBI.ST,2027-02-04,2027-02-04,confirmed,5.72,5.59,5.85,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+SOBI.ST,2027-02-04,2027-02-04,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 SVED-B.ST,2027-02-03,2027-02-03,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-SWEC-A.ST,2027-02-11,2027-02-11,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
+SVED-B.ST,2027-02-03,2027-02-03,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 SWEC-A.ST,2027-02-11,2027-02-11,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-SWEC-B.ST,2027-02-11,2027-02-11,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-SWEC-B.ST,2027-02-11,2027-02-11,confirmed,2.34,2.3,2.4,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+SWEC-A.ST,2027-02-11,2027-02-11,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 SWEC-B.ST,2027-02-11,2027-02-11,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-SWED-A.ST,2027-01-27,2027-01-27,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-SWED-A.ST,2027-01-27,2027-01-27,confirmed,7.27675,6.95,7.5,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+SWEC-B.ST,2027-02-11,2027-02-11,confirmed,2.34,2.3,2.4,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+SWEC-B.ST,2027-02-11,2027-02-11,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 SWED-A.ST,2027-01-27,2027-01-27,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-SYSR.ST,2027-03-04,2027-03-04,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-SYSR.ST,2027-03-04,2027-03-04,confirmed,1.5,1.5,1.5,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+SWED-A.ST,2027-01-27,2027-01-27,confirmed,7.27675,6.95,7.5,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+SWED-A.ST,2027-01-27,2027-01-27,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 SYSR.ST,2027-03-04,2027-03-04,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-TEL2-B.ST,2027-01-27,2027-01-27,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-TEL2-B.ST,2027-01-27,2027-01-27,confirmed,-1.61,-5.61,2.39,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+SYSR.ST,2027-03-04,2027-03-04,confirmed,1.5,1.5,1.5,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+SYSR.ST,2027-03-04,2027-03-04,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 TEL2-B.ST,2027-01-27,2027-01-27,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-THULE.ST,2027-02-10,2027-02-10,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-THULE.ST,2027-02-10,2027-02-10,confirmed,0.43275,0.24,0.66,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+TEL2-B.ST,2027-01-27,2027-01-27,confirmed,-1.61,-5.61,2.39,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+TEL2-B.ST,2027-01-27,2027-01-27,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 THULE.ST,2027-02-10,2027-02-10,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
+THULE.ST,2027-02-10,2027-02-10,confirmed,0.43275,0.24,0.66,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+THULE.ST,2027-02-10,2027-02-10,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 TREL-B.ST,2027-01-28,2027-01-28,confirmed,5.57281,5.21404,6.37,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
-TREL-B.ST,2027-01-29,2027-01-29,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
 TREL-B.ST,2027-01-29,2027-01-29,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-VBG-B.ST,2027-02-17,2027-02-17,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-VBG-B.ST,2027-02-17,2027-02-17,confirmed,,,,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+TREL-B.ST,2027-01-29,2027-01-29,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 VBG-B.ST,2027-02-17,2027-02-17,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-VIT-B.ST,2027-02-10,2027-02-10,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-VIT-B.ST,2027-02-10,2027-02-10,confirmed,3.76338,3.76338,3.76338,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+VBG-B.ST,2027-02-17,2027-02-17,confirmed,,,,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+VBG-B.ST,2027-02-17,2027-02-17,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 VIT-B.ST,2027-02-10,2027-02-10,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-VITR.ST,2027-01-28,2027-01-28,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-VITR.ST,2027-01-28,2027-01-28,confirmed,1.03,1.03,1.03,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+VIT-B.ST,2027-02-10,2027-02-10,confirmed,3.76338,3.76338,3.76338,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+VIT-B.ST,2027-02-10,2027-02-10,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 VITR.ST,2027-01-28,2027-01-28,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-VOLV-A.ST,2027-01-27,2027-01-27,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
+VITR.ST,2027-01-28,2027-01-28,confirmed,1.03,1.03,1.03,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+VITR.ST,2027-01-28,2027-01-28,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 VOLV-A.ST,2027-01-27,2027-01-27,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-WALL-B.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-WALL-B.ST,2027-02-05,2027-02-05,confirmed,0.42,0.4,0.44,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+VOLV-A.ST,2027-01-27,2027-01-27,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 WALL-B.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-WIHL.ST,2027-02-16,2027-02-16,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
-WIHL.ST,2027-02-16,2027-02-16,confirmed,1.71,1.71,1.71,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+WALL-B.ST,2027-02-05,2027-02-05,confirmed,0.42,0.4,0.44,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+WALL-B.ST,2027-02-05,2027-02-05,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 WIHL.ST,2027-02-16,2027-02-16,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
-ZZ-B.ST,2027-02-25,2027-02-25,confirmed,,,,,,False,Börskollen / rapportkalender,2026-12-26
+WIHL.ST,2027-02-16,2027-02-16,confirmed,1.71,1.71,1.71,SEK,Yahoo EPS Estimate (definition unverified),False,Yahoo Finance / calendarEvents,2026-12-27
+WIHL.ST,2027-02-16,2027-02-16,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
 ZZ-B.ST,2027-02-25,2027-02-25,confirmed,,,,,,False,MFN / bolagets rapportkalender,2026-12-27
+ZZ-B.ST,2027-02-25,2027-02-25,confirmed,,,,,,False,Börskollen / rapportkalender,2027-01-02
